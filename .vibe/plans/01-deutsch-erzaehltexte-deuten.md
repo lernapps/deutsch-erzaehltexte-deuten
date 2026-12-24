@@ -259,14 +259,15 @@ Nicht prüfbar: eigene Texte und Vermutungen (dafür Checkliste und Musterlösun
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+      Creator: Alles darf nach den letzten Überarbeitungen nach Fable Review Live gehen
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] (skipped: übernimmt der Orchestrator (Katalogeintrag)) Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] (skipped: kein Push auf main durch diese Session; der Plan kommt mit einem kleinen PR nach main) Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -284,11 +285,11 @@ Nicht prüfbar: eigene Texte und Vermutungen (dafür Checkliste und Musterlösun
 
 ### Phases reached
 
-Commit, bis vor „Veröffentlichen“. Checkpoints Recherche, Plan, Musterseite beantwortet (Orchestrator).
+Commit; veröffentlicht. Checkpoints Recherche, Plan, Musterseite, Veröffentlichen beantwortet (Orchestrator, für die Freigabe mit den Worten des Creators). Merge durch den Orchestrator, die App ist online. Katalogeintrag: übernimmt der Orchestrator.
 
 ### Creator turns after the plan
 
-0 Nachrichten des Creators; eine Antwort des Orchestrators (Musterseite).
+0 direkte Nachrichten des Creators; zwei Antworten des Orchestrators (Musterseite, Veröffentlichen mit der stehenden Freigabe des Creators).
 
 ### Where I had to guess
 
