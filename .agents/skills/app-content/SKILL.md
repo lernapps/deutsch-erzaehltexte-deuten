@@ -23,7 +23,7 @@ Wiederholt (nicht geübt): erzaehlform, figur-charakterisieren, basissatz, zitie
 
 ## Content structure
 
-Kapitel: Wiederholungsseite (`das-brauchst-du`), wo eine Voraussetzung von außen kommt; dann Seiten von leicht zu schwer; am Ende eine offene Aufgabe (`open-task`) mit Checkliste und Musterlösung. Seitenliste im Plan (`.vibe/plans/01-*.md`, „Content method“). Seite: `prinzip` (Ich-Satz, Modell), `text` (Text lesen), Übungsabschnitte, `eigene` (offen). Jede Seite außer einer Wiederholung braucht eine Frage oder `generated` als Pflichtübung.
+Fünf Kapitel in `src/app.yaml`: verhalten (das-brauchst-du, drei-arten, einstellen, wirkung), zeit (zeit-und-text, tempo, rueckblende, ganzer-text), deutung (das-brauchst-du, treppe, hypothese, eigene), kontext (aussen, stuetzen, text-zuerst), interpretation (das-brauchst-du, aufbau, hauptteil, schreiben). Wiederholungsseiten (`das-brauchst-du`), wo eine Voraussetzung von außen kommt. Seiten von leicht zu schwer; jedes Kapitel endet mit `open-task` mit Checkliste und Beispiellösung. Jede Seite außer einer Wiederholung braucht eine Frage oder `generated` als Pflichtübung. Jedes `chapter.yaml` hat `scope`.
 
 ## Terminology
 
@@ -32,10 +32,12 @@ Kapitel: Wiederholungsseite (`das-brauchst-du`), wo eine Voraussetzung von auße
 ## Exercise patterns
 
 Komponenten in `src/components/`, Texte über Props, Daten in `src/data/`, Herkunft im Dateikopf:
-- `Deutungstreppe` (K-09, Kopie aus `deutsch-figuren-und-innere-welt`): `bauen`, `pruefen`, vier Stufen. Bausteine je Text in `src/data/deutungen-<text>.yaml`.
-- `ErzaehlerKamera`, `ErzaehlerKameraAnzeige`, `KameraBild` (K-08, Kopie aus `deutsch-erzaehler-kurzgeschichte-ballade`): Regler `verhalten` und `tempo` sind Daten.
-- `Zeitstrahl` (K-12, Modus `erzaehlung`, hier gebaut).
-- `Schreibfahrplan` und Anzeige (K-01, Kopie aus `deutsch-schule-und-beruf`); `Sortieren`, `Textbaukasten`, `Zufall` (Kopie aus E21); `TextReader`, `MarkingExercise` (K-16).
+- `Deutungstreppe` (K-09, aus `deutsch-figuren-und-innere-welt`; hier Prop `numberEvery`): `bauen`, `pruefen`. Daten `deutungen-fabel.yaml`, `deutungen-hypothesen.yaml`, `deutungen-zelt.yaml`. `pruefen` braucht auch alle `bauen`-Texte (dort leere Strings).
+- `ErzaehlerKamera`, `ErzaehlerKameraAnzeige`, `KameraBild` (K-08, aus E22; Bild reagiert hier auch auf `verhalten`): Regler `form`, `verhalten` in `regler.yaml` mit `szenen.yaml`; Regler `tempo` in `regler-tempo.yaml` mit `szenen-tempo.yaml`. Fassungen einer Tempo-Szene haben gleich viele Sätze.
+- `Zeitstrahl` (K-12, nur Modus `erzaehlung`, hier gebaut): `zeitstrahl.yaml`. Neue Geschichte: Ereignisse in zeitlicher Folge, jeder Satz mit eigener absoluter Zeitangabe, `rueck` und `voraus` sind optionale Varianten.
+- `Schreibfahrplan` und Anzeige (K-01, aus `deutsch-schule-und-beruf`): `schreibformen-interpretation.yaml`.
+- `Sortieren` (E21): `sortieren-{verhalten,zeit,kontext,interpretation}.yaml`; jede Runde braucht Karten mit `grenzfall`. `Textbaukasten`: `textbausteine-verhalten.yaml`.
+- `TextReader`, `MarkingExercise` (K-16).
 
 ## Figures
 
@@ -43,9 +45,10 @@ Treppe, Kamera, Zeitstrahl und Fahrplan zeichnen die Komponenten selbst; keine B
 
 ## Sources
 
-- Kafka, „Kleine Fabel“: Beim Bau der Chinesischen Mauer, Berlin 1931, S. 59, Abschrift de.wikisource (zweimal gegen den Scan gelesen). Schreibung heutig, Wörter unverändert.
-- Übrige Quellen: Front Matter der Dateien in `src/texts/`; Kontextangaben mit Quelle auf der Seite.
-- Eigene Texte: CC BY 4.0.
+- Kafka, „Kleine Fabel“ (`kleine-fabel.md`): Beim Bau der Chinesischen Mauer, Berlin 1931, S. 59, Abschrift de.wikisource (gegen den Scan korrekturgelesen). Schreibung heutig, Wörter unverändert.
+- Borchert, „Nachts schlafen die Ratten doch“: zwei Abschriften verglichen, nicht an der gedruckten Ausgabe und an keinem Scan geprüft; Stand im Front Matter.
+- Kontextangaben (LeMO/hdg.de, Wikipedia): Links auf den Seiten.
+- Eigene Texte (`unser-zelt.md`, `zeit-der-sprung.md`, alle Szenen): CC BY 4.0, im Front Matter als `CC-BY-4.0`.
 
 ## Adding a chapter or round
 
@@ -58,3 +61,5 @@ Treppe, Kamera, Zeitstrahl und Fahrplan zeichnen die Komponenten selbst; keine B
 - Rückmeldung nach „Prüfen“ nennt nie die Lösung.
 - Markieraufträge nennen das Merkmal, nie den Inhalt der Stelle.
 - Ein Werkzeug erscheint erst auf der Seite, die es einführt. Komponenten speichern nichts.
+- Ein `: ` oder ein Komma in ungequoteten YAML-Flow-Texten bricht den Build („is not a language code“): Texte quoten.
+- `ordering`-Einträge kurz halten; bei 360 px bricht die Vorlage lange Wörter.
