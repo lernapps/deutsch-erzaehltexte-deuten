@@ -73,6 +73,8 @@ Drin: die 5 Bausteine. Nicht drin: Erzählform, Charakterisierung, Basissatz, Zi
 ### Prüfungen (Code)
 Lerner-Check (Sub-Agent als Kind, alle Seiten bei 360 px): u. a. Übungen ohne Verstehen lösbar (längste Option, Signalwort, Autorenname auf der Karte), nie gezeigter Beispieltext, fehlende Erklärung zur Figurenrede. Fach-Check (Sub-Agent, Amtliches Regelwerk): u. a. zwei nicht eindeutige Zeit-Aufgaben, Tempusbruch und Zitierzeichen in Musterabsätzen. Behoben; offen nur Meldungen der Laufzeit beim Markieren („1 Stellen“, ohne Begründung) und schmale Spalte beim Ordnen.
 
+Fable-Prüfung (3 muss, 12 sollte, Kann-Liste): behoben, u. a. Treppe wertete Hypothesen, die nur eine von zwei Ketten tragen; richtige Teilmarkierungen galten als falsch; doppelte Aufgabe in der Selbsteinschätzung. Zweite Runde Fach (3 muss, 7 sollte) und Kind (6 sollte): behoben. Offen (Laufzeit): Rückmeldung beim Ordnen und Markieren ohne Grund; „1 von 1 richtig“ mit „Schau sie dir noch einmal an“ nicht geprüft, ob behoben durch dritte Aufgabe. Belege sind an der Form (Zitat mit Zeile) erkennbar, das ist die Definition. Borchert-Text nicht an der Ausgabe geprüft.
+
 ## Explore
 
 <!--
@@ -282,12 +284,15 @@ Nicht prüfbar: eigene Texte und Vermutungen (dafür Checkliste und Musterlösun
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit, bis vor „Veröffentlichen“. Checkpoints Recherche, Plan, Musterseite beantwortet (Orchestrator).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+0 Nachrichten des Creators; eine Antwort des Orchestrators (Musterseite).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Suchbegriffe unter „Finding the app“.
+- Texte: Borchert statt „Das Brot“ (Vorgabe), Hebel und „Der Nachbar“ weggelassen (Wortlaut nicht geprüft), dafür eigene Texte mit erfundenen Autorennamen.
+- Regel „ändern oder verwerfen“ in „Hypothese prüfen“ als Faustregel der Übung.
+- K-12 nur Modus `erzaehlung`, ohne Teilaufgabe Raffung je Stelle.
