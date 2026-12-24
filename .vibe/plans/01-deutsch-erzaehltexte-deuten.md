@@ -50,6 +50,15 @@ Die Deutungstreppe trägt die App: Beobachtung, Beleg, Deutung, Hypothese. Kapit
 - text-und-kontext: Kontext zuordnen, am Text gegenprüfen. Fehlvorstellung: Erzähler = Autor; Kontext ersetzt den Beleg.
 - interpretation-schreiben: Teile ordnen, Stufen erkennen, Zitat einbauen, eigener Text mit Checkliste. Fehlvorstellung: nacherzählen statt deuten.
 
+### Seiten (Vorschlag)
+1. `verhalten`: Wiederholung Erzählform; Signale; Kamera einstellen; Wirkung (`erzaehlverhalten`)
+2. `zeit`: Zeit und Text; raffen, decken, dehnen; Strahl und Rückblende; ganzer Text (`erzaehlzeit-und-erzaehlte-zeit`)
+3. `deutung`: Wiederholung Charakterisierung; Treppe bauen; Hypothese wählen und prüfen; eigene Hypothese (`deutungshypothese`)
+4. `kontext`: Kontext sortieren; stützt oder nicht; Text oder nur Leben; eigene Begründung (`text-und-kontext`)
+5. `interpretation`: Wiederholung Basissatz und Zitieren; Teile; Hauptteil; Zitat einbauen; eigener Text (`interpretation-schreiben`)
+
+Voraussetzungen, die die App nicht übt: erzaehlform, figur-charakterisieren, basissatz, zitieren (Wiederholungsseiten).
+
 ### Texte und Quellen
 - Eigene Texte für die generierten Übungen (Kapitel 1, 2).
 - Kafka, „Kleine Fabel“ (gest. 1924): Wortlaut und Scan auf de.wikisource (Beim Bau der Chinesischen Mauer, 1931). Seite gefunden, Scan noch nicht verglichen.
