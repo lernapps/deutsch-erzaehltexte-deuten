@@ -5,3 +5,9 @@ scope: |
   Eine Interpretation hat eine Einleitung (Basissatz und Deutungshypothese), einen Hauptteil (je Kette ein Absatz mit
   Beobachtung, Zitat mit Zeile und Deutung) und einen Schluss (Hypothese prüfen und bewerten). Sie steht im Präsens.
   Nacherzählen ist nicht deuten.
+selfAssessment:
+  pages:
+    - exercises:
+        - /interpretation/aufbau/#einleitung-waehlen
+        - /interpretation/hauptteil/#saetze-sortieren
+        - /interpretation/hauptteil/#zitat-grammatik

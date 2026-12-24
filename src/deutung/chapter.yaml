@@ -2,3 +2,9 @@ title: Deutungshypothese
 summary: Du deutest einen Erzähltext Stufe für Stufe und prüfst deine Hypothese an den Belegen.
 pages: [das-brauchst-du, treppe, hypothese, eigene]
 scope: Die Deutungstreppe hat die Stufen Beobachtung, Beleg, Deutung und Hypothese. Eine Deutung gilt nur mit einem Beleg am Text, und es gibt meist mehrere vertretbare Deutungen.
+selfAssessment:
+  pages:
+    - exercises:
+        - /deutung/treppe/#deutung-oder-nacherzaehlung
+        - /deutung/treppe/#treppe-eine
+        - /deutung/hypothese/#hypothese-pruefen

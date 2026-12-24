@@ -5,3 +5,11 @@ pages: [das-brauchst-du, drei-arten, einstellen, wirkung]
 scope: |
   Auktoriales, personales und neutrales Erzählverhalten unterscheiden und ihre Wirkung beschreiben. Die Erzählform
   (Ich oder Er/Sie) und das Erzählverhalten sind zwei verschiedene Dinge.
+selfAssessment:
+  pages:
+    - exercises:
+        - /verhalten/drei-arten/#er-form-falle
+        - /verhalten/drei-arten/#signale
+    - exercises:
+        - /verhalten/einstellen/#zwei-regler
+        - /verhalten/wirkung/#wirkung-zuordnen

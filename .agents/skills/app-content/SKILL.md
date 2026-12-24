@@ -53,7 +53,7 @@ Treppe, Kamera, Zeitstrahl und Fahrplan zeichnen die Komponenten selbst; keine B
 
 ## Adding a chapter or round
 
-1. Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` eintragen. 2. Texte nach `src/texts/`, Daten nach `src/data/`. 3. Komponenten nur in `src/components/`, Texte über Props. 4. `npx vp check --fix`, `npx vp test run`, `npx --no -- lernapps check`, bei 360 px und 1280 px ansehen. 5. 1 bis 3 Übungen in `selfAssessment` im `chapter.yaml` aufnehmen.
+1. Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` eintragen. 2. Texte nach `src/texts/`, Daten nach `src/data/`. 3. Komponenten nur in `src/components/`, Texte über Props. 4. `npx vp check --fix`, `npx vp test run`, `npx --no -- lernapps check`, bei 360 px und 1280 px ansehen. 5. 1 bis 3 ihrer Übungen in `selfAssessment` im `chapter.yaml` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt; jede muss ohne ihre Seite verständlich sein.
 
 ## Rules learned from mistakes
 
