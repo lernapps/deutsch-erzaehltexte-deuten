@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -103,9 +103,10 @@ Drin: die 5 Bausteine. Nicht drin: Erzählform, Charakterisierung, Basissatz, Zi
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator (beantwortet für den Creator): Nimm einen anderen Text als Das Brot, etwa Borcherts Nachts schlafen die Ratten doch oder Die Küchenuhr; zwei unabhängige Fassungen abgleichen. Ja, eine eigene schlanke Komponente Zeitstrahl mit dem Modus erzaehlung. Weiter mit dem Plan.
 
 ### Answers
 
@@ -141,9 +142,9 @@ Drin: die 5 Bausteine. Nicht drin: Erzählform, Charakterisierung, Basissatz, Zi
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
 - [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
 - [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
@@ -182,12 +183,18 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite deutung/treppe mit Deutungstreppe (Kopie E21), Text Kleine Fabel an Scan geprüft, Vorschau auf work; zeigt Treppe bauen
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel verhalten: Wiederholung und drei Seiten mit Sortieren, ErzaehlerKamera (Regler verhalten) und Anzeige; zeigt Signale, Einstellen, Wirkung
+- [ ] Komponente Zeitstrahl (Modus erzaehlung) mit Test; Kapitel zeit mit vier Seiten; zeigt Zeit und Text, Tempo, Rückblende, ganzen Text
+- [ ] Kapitel deutung fertig: Wiederholung, Hypothese wählen und prüfen, eigene Hypothese
+- [ ] Kapitel kontext: Borchert-Text und geprüfte Kontextangaben, drei Seiten
+- [ ] Kapitel interpretation: Wiederholung, Aufbau, Hauptteil, Schreiben mit Schreibfahrplan und Checkliste
+<!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
