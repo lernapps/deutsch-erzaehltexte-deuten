@@ -268,9 +268,10 @@ Nicht prüfbar: eigene Texte und Vermutungen (dafür Checkliste und Musterlösun
       "Finding the app".
 - [x] Fill the retrospective.
 - [x] (skipped: kein Push auf main durch diese Session; der Plan kommt mit einem kleinen PR nach main) Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Orchestrator: Katalog übernimmt der Orchestrator
+- [x] (skipped: kein Push auf main durch diese Session; der Plan liegt in PR 2) If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
