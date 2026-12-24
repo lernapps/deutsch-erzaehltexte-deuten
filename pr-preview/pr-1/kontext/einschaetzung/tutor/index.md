@@ -65,9 +65,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Text und Kontext“
 
 - Selbsteinschätzung des Kapitels
-- „Wissen von außen“ · Aufgaben A1, A2
-- „Was trägt der Kontext bei?“ · nicht abgefragt
-- „Zuerst der Text“ · nicht abgefragt
+- „Wissen von außen“ · Aufgaben A1
+- „Was trägt der Kontext bei?“ · Aufgaben A2
+- „Zuerst der Text“ · Aufgaben A3
 
 ### Kapitel „Interpretation schreiben“
 
@@ -80,4 +80,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe art-sortieren der Seite „Wissen von außen“
-- A2: Aufgabe art-sortieren der Seite „Wissen von außen“
+- A2: Aufgabe ruine der Seite „Was trägt der Kontext bei?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe welche-begruendung der Seite „Zuerst der Text“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

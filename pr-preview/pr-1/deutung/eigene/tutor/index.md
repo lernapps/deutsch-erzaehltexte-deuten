@@ -56,9 +56,9 @@ zählt, ob dein Beleg sie trägt. Prüfe deinen Satz mit drei Fragen:
 
 ### Belege finden
 
-Zu vier Deutungen sucht dein Blick die passende Stelle. Markiere jeweils die Wörter, die die Deutung stützen. Mit „Neue Aufgabe“ kommt die nächste.
-
 - Aufgabe `ganzer-text` (unten)
+
+Jetzt suchst du zu vier Deutungen die Stelle, die sie belegt. Markiere die Wörter. Mit „Neue Aufgabe“ kommt die nächste.
 
 - Aufgabe `belege-markieren` (unten)
 

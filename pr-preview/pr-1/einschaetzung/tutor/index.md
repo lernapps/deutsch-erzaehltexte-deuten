@@ -49,32 +49,32 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Zeit im Erzählen“
 
 - Selbsteinschätzung des Kapitels
-- „Zeit und Text“ · Aufgaben A5
-- „Raffen, decken, dehnen“ · Aufgaben A6
-- „Rückblende und Vorausdeutung“ · Aufgaben A7, A8
+- „Zeit und Text“ · Aufgaben A5, A6
+- „Raffen, decken, dehnen“ · Aufgaben A7
+- „Rückblende und Vorausdeutung“ · Aufgaben A8, A9
 - „Ein ganzer Text“ · nicht abgefragt
 
 ### Kapitel „Deutungshypothese“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Die Deutungstreppe“ · Aufgaben A9, A10
-- „Hypothese prüfen“ · Aufgaben A11
+- „Die Deutungstreppe“ · Aufgaben A10, A11
+- „Hypothese prüfen“ · Aufgaben A12
 - „Deine eigene Hypothese“ · nicht abgefragt
 
 ### Kapitel „Text und Kontext“
 
 - Selbsteinschätzung des Kapitels
-- „Wissen von außen“ · Aufgaben A12, A13
-- „Was trägt der Kontext bei?“ · nicht abgefragt
-- „Zuerst der Text“ · nicht abgefragt
+- „Wissen von außen“ · Aufgaben A13
+- „Was trägt der Kontext bei?“ · Aufgaben A14
+- „Zuerst der Text“ · Aufgaben A15
 
 ### Kapitel „Interpretation schreiben“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „So ist eine Interpretation gebaut“ · Aufgaben A14
-- „Der Hauptteil“ · Aufgaben A15, A16
+- „So ist eine Interpretation gebaut“ · Aufgaben A16
+- „Der Hauptteil“ · Aufgaben A17, A18
 - „Deine Interpretation“ · nicht abgefragt
 
 ## Die Aufgaben dieser Selbsteinschätzung
@@ -84,14 +84,16 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A3: Aufgabe zwei-regler der Seite „Stell die Kamera ein“
 - A4: Aufgabe wirkung-zuordnen der Seite „Was das Verhalten bewirkt“
 - A5: Aufgabe staerkste-raffung der Seite „Zeit und Text“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe tempo-bestimmen der Seite „Raffen, decken, dehnen“
-- A7: Aufgabe sprung-sortieren der Seite „Rückblende und Vorausdeutung“
-- A8: Aufgabe zeitstrahl der Seite „Rückblende und Vorausdeutung“
-- A9: Aufgabe deutung-oder-nacherzaehlung der Seite „Die Deutungstreppe“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A10: Aufgabe treppe-eine der Seite „Die Deutungstreppe“
-- A11: Aufgabe hypothese-pruefen der Seite „Hypothese prüfen“
-- A12: Aufgabe art-sortieren der Seite „Wissen von außen“
+- A6: Aufgabe zwei-uhren der Seite „Zeit und Text“
+- A7: Aufgabe tempo-bestimmen der Seite „Raffen, decken, dehnen“
+- A8: Aufgabe sprung-sortieren der Seite „Rückblende und Vorausdeutung“
+- A9: Aufgabe zeitstrahl der Seite „Rückblende und Vorausdeutung“
+- A10: Aufgabe deutung-oder-nacherzaehlung der Seite „Die Deutungstreppe“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A11: Aufgabe treppe-eine der Seite „Die Deutungstreppe“
+- A12: Aufgabe hypothese-pruefen der Seite „Hypothese prüfen“
 - A13: Aufgabe art-sortieren der Seite „Wissen von außen“
-- A14: Aufgabe einleitung-waehlen der Seite „So ist eine Interpretation gebaut“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A15: Aufgabe saetze-sortieren der Seite „Der Hauptteil“
-- A16: Aufgabe zitat-grammatik der Seite „Der Hauptteil“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A14: Aufgabe ruine der Seite „Was trägt der Kontext bei?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A15: Aufgabe welche-begruendung der Seite „Zuerst der Text“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A16: Aufgabe einleitung-waehlen der Seite „So ist eine Interpretation gebaut“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A17: Aufgabe saetze-sortieren der Seite „Der Hauptteil“
+- A18: Aufgabe zitat-grammatik der Seite „Der Hauptteil“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

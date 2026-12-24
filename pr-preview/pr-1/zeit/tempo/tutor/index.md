@@ -49,15 +49,25 @@ Nach dieser Seite kannst du sagen: **Ich kann Zeitraffung, Zeitdeckung und Zeitd
 
 Vergleiche immer die beiden Uhren: die erzählte Zeit in der Geschichte und die Erzählzeit beim Lesen.
 
-Wie verhalten sich die beiden Zeiten zueinander?:
-- Tempo | Verhältnis und Beispiel
-- **Zeitraffung** | Erzählte Zeit ist länger als Erzählzeit: „Die Jahre vergingen.“
-- **Zeitdeckung** | Beide sind etwa gleich: „Komm her“, sagte sie.
-- **Zeitdehnung** | Erzählzeit ist länger als erzählte Zeit: ein Blinzeln in fünf Sätzen.
+Woran erkennst du die drei Tempos?:
+- Tempo | Beispiel
+- **Zeitraffung** | „Die Jahre vergingen.“
+- **Zeitdeckung** | „Komm her“, sagte sie.
+- **Zeitdehnung** | Ein Blinzeln in fünf Sätzen
+
+- **Zeitraffung**: Die erzählte Zeit ist länger als die Erzählzeit.
+
+- **Zeitdeckung**: Erzählte Zeit und Erzählzeit sind etwa gleich lang.
+
+- **Zeitdehnung**: Die Erzählzeit ist länger als die erzählte Zeit.
 
 **Merke: Die Probe**
 
 Spiel die Stelle nach und lies dabei laut mit. Bist du viel früher fertig als das Geschehen, ist es Raffung. Bist du gleichzeitig fertig, Deckung. Liest du noch, wenn alles schon passiert ist, Dehnung.
+
+### Das Tempo einstellen
+
+- Aufgabe `tempo-bestimmen` (unten)
 
 **Beispiel: Der typische Fehler**
 
@@ -65,10 +75,6 @@ Spiel die Stelle nach und lies dabei laut mit. Bist du viel früher fertig als d
 
 Falsch herum: Dehnung heißt, das **Erzählen** dauert länger als das Geschehen. Hier vergehen Jahre in einem Satz,
 das ist **Raffung**.
-
-### Das Tempo einstellen
-
-- Aufgabe `tempo-bestimmen` (unten)
 
 - Aufgabe `tempo-waehlen` (unten)
 
@@ -130,7 +136,8 @@ das ist **Raffung**.
   - Nr. 20: Der Regler steht fest. Wähle die Fassung, die zu diesem Tempo passt. Tempo: Zeitraffung **Fassung 1** 1. „Ist er fertig?“, fragte Ida. 2. „Noch nicht“, sagte Ole und öffnete die Ofentür. 3. Er stach mit einem Holzstab in die Mitte. 4. „Da klebt noch Teig dran.“ **Fassung 2** 1. Die Form glitt aus dem Lappen. 2. Ole sah, wie sie sich langsam drehte, wie ein Rand sich hob. 3. Er dachte an die Eier, an die Butter, an Idas Gesicht. 4. Noch hatte der Kuchen den Boden nicht berührt. **Fassung 3** 1. Drei Wochen lang probierte Ole jeden Samstag ein neues Rezept. 2. Zweimal brannte der Kuchen an, einmal fiel er zusammen. 3. Erst im Mai gelang ihm einer, den alle essen wollten. 4. Danach buk er das ganze Jahr über nichts anderes. → Lösung: Fassung 3
   - Nr. 21: Der Regler steht fest. Wähle die Fassung, die zu diesem Tempo passt. Tempo: Zeitdehnung **Fassung 1** 1. Drei Wochen lang probierte Ole jeden Samstag ein neues Rezept. 2. Zweimal brannte der Kuchen an, einmal fiel er zusammen. 3. Erst im Mai gelang ihm einer, den alle essen wollten. 4. Danach buk er das ganze Jahr über nichts anderes. **Fassung 2** 1. „Ist er fertig?“, fragte Ida. 2. „Noch nicht“, sagte Ole und öffnete die Ofentür. 3. Er stach mit einem Holzstab in die Mitte. 4. „Da klebt noch Teig dran.“ **Fassung 3** 1. Die Form glitt aus dem Lappen. 2. Ole sah, wie sie sich langsam drehte, wie ein Rand sich hob. 3. Er dachte an die Eier, an die Butter, an Idas Gesicht. 4. Noch hatte der Kuchen den Boden nicht berührt. → Lösung: Fassung 3
   - Nr. 22: Der Regler steht fest. Wähle die Fassung, die zu diesem Tempo passt. Tempo: Zeitdehnung **Fassung 1** 1. Nuri schob das Boot ins Wasser. 2. „Halt das Seil fest!“, rief er. 3. Mia wickelte es zweimal um ihre Hand. 4. „Ich hab es. Steig ein.“ **Fassung 2** 1. Den ganzen Winter über baute Nuri an dem Boot. 2. Er sägte, schliff und strich, Abend für Abend. 3. Im Frühling war der Rumpf dicht. 4. Im Sommer fuhr er damit bis ans Ende des Sees. **Fassung 3** 1. Sein Fuß rutschte auf dem nassen Brett. 2. Der Himmel kippte, weiß und sehr weit. 3. Er konnte jeden Tropfen sehen, der von seinem Schuh flog. 4. Er überlegte in aller Ruhe, ob das Wasser wohl kalt sei. → Lösung: Fassung 3
-- Hier stehen die Nummern 1 bis 22 von 54. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 23: Der Regler steht fest. Wähle die Fassung, die zu diesem Tempo passt. Tempo: Zeitraffung **Fassung 1** 1. Nuri schob das Boot ins Wasser. 2. „Halt das Seil fest!“, rief er. 3. Mia wickelte es zweimal um ihre Hand. 4. „Ich hab es. Steig ein.“ **Fassung 2** 1. Sein Fuß rutschte auf dem nassen Brett. 2. Der Himmel kippte, weiß und sehr weit. 3. Er konnte jeden Tropfen sehen, der von seinem Schuh flog. 4. Er überlegte in aller Ruhe, ob das Wasser wohl kalt sei. **Fassung 3** 1. Den ganzen Winter über baute Nuri an dem Boot. 2. Er sägte, schliff und strich, Abend für Abend. 3. Im Frühling war der Rumpf dicht. 4. Im Sommer fuhr er damit bis ans Ende des Sees. → Lösung: Fassung 3
+- Hier stehen die Nummern 1 bis 23 von 54. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe tempo-sortieren
 
@@ -163,8 +170,7 @@ das ist **Raffung**.
   - Nr. 20: Jede Karte ist eine Stelle aus einer Geschichte. Wie geht der Text mit der Zeit um? Zeitraffung · Zeitdeckung · Zeitdehnung - Ein Finger bewegte sich. Dann die Kuppe, dann das erste Glied, so langsam, dass sie jede Falte sah, und noch immer war die Sekunde nicht vorbei. - Im Laufe des Nachmittags füllte sich der Keller mit Wasser. - „Wo warst du?“, fragte er. „Beim Bäcker“, sagte sie. - In diesem einen Atemzug sah er die Küche, den Garten seiner Kindheit, den Hund von damals und das Gesicht seiner Schwester. - Sieben Jahre lang trug der Briefträger dieselben Schuhe. - Er zählte laut: „Eins, zwei, drei, vier, fünf.“ → Lösung: - Ein Finger bewegte sich. Dann die Kuppe, dann das erste Glied, so langsam, dass sie jede Falte sah, und noch immer war die Sekunde nicht vorbei. → Zeitdehnung - Im Laufe des Nachmittags füllte sich der Keller mit Wasser. → Zeitraffung - „Wo warst du?“, fragte er. „Beim Bäcker“, sagte sie. → Zeitdeckung - In diesem einen Atemzug sah er die Küche, den Garten seiner Kindheit, den Hund von damals und das Gesicht seiner Schwester. → Zeitdehnung - Sieben Jahre lang trug der Briefträger dieselben Schuhe. → Zeitraffung - Er zählte laut: „Eins, zwei, drei, vier, fünf.“ → Zeitdeckung
   - Nr. 21: Jede Karte ist eine Stelle aus einer Geschichte. Wie geht der Text mit der Zeit um? Zeitraffung · Zeitdeckung · Zeitdehnung - Ein Finger bewegte sich. Dann die Kuppe, dann das erste Glied, so langsam, dass sie jede Falte sah, und noch immer war die Sekunde nicht vorbei. - Sie klopfte dreimal, wartete kurz und klopfte noch einmal. - Sieben Jahre lang trug der Briefträger dieselben Schuhe. - In diesem einen Atemzug sah er die Küche, den Garten seiner Kindheit, den Hund von damals und das Gesicht seiner Schwester. - Er zählte laut: „Eins, zwei, drei, vier, fünf.“ - Im Laufe des Nachmittags füllte sich der Keller mit Wasser. → Lösung: - Ein Finger bewegte sich. Dann die Kuppe, dann das erste Glied, so langsam, dass sie jede Falte sah, und noch immer war die Sekunde nicht vorbei. → Zeitdehnung - Sie klopfte dreimal, wartete kurz und klopfte noch einmal. → Zeitdeckung - Sieben Jahre lang trug der Briefträger dieselben Schuhe. → Zeitraffung - In diesem einen Atemzug sah er die Küche, den Garten seiner Kindheit, den Hund von damals und das Gesicht seiner Schwester. → Zeitdehnung - Er zählte laut: „Eins, zwei, drei, vier, fünf.“ → Zeitdeckung - Im Laufe des Nachmittags füllte sich der Keller mit Wasser. → Zeitraffung
   - Nr. 22: Jede Karte ist eine Stelle aus einer Geschichte. Wie geht der Text mit der Zeit um? Zeitraffung · Zeitdeckung · Zeitdehnung - Er zählte laut: „Eins, zwei, drei, vier, fünf.“ - Sieben Jahre lang trug der Briefträger dieselben Schuhe. - Sie klopfte dreimal, wartete kurz und klopfte noch einmal. - Jeden Abend nahm er sich vor, den Brief auf dem Küchentisch endlich zu öffnen, und erst im Oktober tat er es. - Die Tasse kippte, und während der Kaffee noch in der Luft stand, dachte sie an das weiße Tischtuch, an die Gäste und an die Uhr. - „Wo warst du?“, fragte er. „Beim Bäcker“, sagte sie. → Lösung: - Er zählte laut: „Eins, zwei, drei, vier, fünf.“ → Zeitdeckung - Sieben Jahre lang trug der Briefträger dieselben Schuhe. → Zeitraffung - Sie klopfte dreimal, wartete kurz und klopfte noch einmal. → Zeitdeckung - Jeden Abend nahm er sich vor, den Brief auf dem Küchentisch endlich zu öffnen, und erst im Oktober tat er es. → Zeitraffung - Die Tasse kippte, und während der Kaffee noch in der Luft stand, dachte sie an das weiße Tischtuch, an die Gäste und an die Uhr. → Zeitdehnung - „Wo warst du?“, fragte er. „Beim Bäcker“, sagte sie. → Zeitdeckung
-  - Nr. 23: Jede Karte ist eine Stelle aus einer Geschichte. Wie geht der Text mit der Zeit um? Zeitraffung · Zeitdeckung · Zeitdehnung - Im Laufe des Nachmittags füllte sich der Keller mit Wasser. - Jeden Abend nahm er sich vor, den Brief auf dem Küchentisch endlich zu öffnen, und erst im Oktober tat er es. - „Wo warst du?“, fragte er. „Beim Bäcker“, sagte sie. - Ein Finger bewegte sich. Dann die Kuppe, dann das erste Glied, so langsam, dass sie jede Falte sah, und noch immer war die Sekunde nicht vorbei. - Er zählte laut: „Eins, zwei, drei, vier, fünf.“ - In diesem einen Atemzug sah er die Küche, den Garten seiner Kindheit, den Hund von damals und das Gesicht seiner Schwester. → Lösung: - Im Laufe des Nachmittags füllte sich der Keller mit Wasser. → Zeitraffung - Jeden Abend nahm er sich vor, den Brief auf dem Küchentisch endlich zu öffnen, und erst im Oktober tat er es. → Zeitraffung - „Wo warst du?“, fragte er. „Beim Bäcker“, sagte sie. → Zeitdeckung - Ein Finger bewegte sich. Dann die Kuppe, dann das erste Glied, so langsam, dass sie jede Falte sah, und noch immer war die Sekunde nicht vorbei. → Zeitdehnung - Er zählte laut: „Eins, zwei, drei, vier, fünf.“ → Zeitdeckung - In diesem einen Atemzug sah er die Küche, den Garten seiner Kindheit, den Hund von damals und das Gesicht seiner Schwester. → Zeitdehnung
-- Hier stehen die Nummern 1 bis 23 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 22 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe tempo-irrtum
 

@@ -72,13 +72,13 @@ Interaktiv: Das hohle Fenster in der vereinsamten Mauer gähnte blaurot voll fr�
 
 ### Aufgabe ruine
 
-- Aufgabe: Deutung: „Die Ruine und die ‚Schuttwüste‘ (Z. 1–3) zeigen eine zerstörte Welt.“ Welche Angabe trägt am meisten dazu bei?
+- Aufgabe: Borcherts „Nachts schlafen die Ratten doch“ beginnt an einer Ruine: „Die Schuttwüste döste.“ (Z. 3) Deutung: „Die Geschichte zeigt eine zerstörte Welt.“ Welche Angabe trägt am meisten dazu bei?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Nach 1945 waren viele Familien durch den Krieg auseinandergerissen. – Die Angabe stimmt, spricht aber von Menschen und nicht von zerstörten Häusern.
   - ✗ Die Trümmerliteratur klang in den frühen 1950er-Jahren wieder aus. – Die Angabe sagt, wann eine Richtung endete, und nichts über die Ruine.
-  - ✓ Als Borchert 1945 nach Hamburg zurückkam, war die Stadt stark zerstört. – Sie erklärt, warum Borchert und viele, die damals lasen, solche Trümmer kannten.
-- Lösung: Als Borchert 1945 nach Hamburg zurückkam, war die Stadt stark zerstört.
+  - ✓ Nach 1945 lagen viele Städte in Trümmern, und Wohnungen fehlten. – Sie erklärt, warum Menschen damals solche Ruinen kannten. Den Beleg liefert die Textstelle.
+- Lösung: Nach 1945 lagen viele Städte in Trümmern, und Wohnungen fehlten.
 - Erklärung: Ein passender Kontext erklärt genau das, was die Textstelle zeigt.
 - Link: [../?via=tutor#ruine](../?via=tutor#ruine)
 
@@ -158,7 +158,7 @@ Interaktiv: Das hohle Fenster in der vereinsamten Mauer gähnte blaurot voll fr�
 
 ### Aufgabe stelle-und-angabe
 
-- Aufgabe: Welche Angabe erklärt welche Textstelle? Eine Angabe bleibt übrig.
+- Aufgabe: Welche Angabe erklärt welche Textstelle? Zwei Angaben bleiben übrig.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: „Die Schuttwüste döste.“ (Z. 3) – Nach 1945 lagen viele Städte in Trümmern.; „Da lag ein halbes Brot.“ (Z. 51) – Nach dem Krieg war der Hunger groß.; „Mein Bruder, der liegt nämlich da unten.“ (Z. 71–72) – Der Krieg hat viele Familien auseinandergerissen.
 - Erklärung: Eine Angabe passt zu einer Stelle, wenn sie erklärt, was diese Stelle zeigt.

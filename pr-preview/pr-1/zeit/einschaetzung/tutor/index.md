@@ -49,9 +49,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Zeit im Erzählen“
 
 - Selbsteinschätzung des Kapitels
-- „Zeit und Text“ · Aufgaben A1
-- „Raffen, decken, dehnen“ · Aufgaben A2
-- „Rückblende und Vorausdeutung“ · Aufgaben A3, A4
+- „Zeit und Text“ · Aufgaben A1, A2
+- „Raffen, decken, dehnen“ · Aufgaben A3
+- „Rückblende und Vorausdeutung“ · Aufgaben A4, A5
 - „Ein ganzer Text“ · nicht abgefragt
 
 ### Kapitel „Deutungshypothese“
@@ -80,6 +80,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe staerkste-raffung der Seite „Zeit und Text“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe tempo-bestimmen der Seite „Raffen, decken, dehnen“
-- A3: Aufgabe sprung-sortieren der Seite „Rückblende und Vorausdeutung“
-- A4: Aufgabe zeitstrahl der Seite „Rückblende und Vorausdeutung“
+- A2: Aufgabe zwei-uhren der Seite „Zeit und Text“
+- A3: Aufgabe tempo-bestimmen der Seite „Raffen, decken, dehnen“
+- A4: Aufgabe sprung-sortieren der Seite „Rückblende und Vorausdeutung“
+- A5: Aufgabe zeitstrahl der Seite „Rückblende und Vorausdeutung“
