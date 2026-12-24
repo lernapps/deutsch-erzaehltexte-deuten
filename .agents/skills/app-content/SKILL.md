@@ -5,59 +5,56 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Kein Lehrplan: die Lernlandkarte Deutsch gibt die Reihenfolge (deutsch.json). Vorlage: Issue lernapps/apps#1505 und die gemeinsamen Regeln des Epics (Spiegel in `lernapps/app-templates`, Branch `konzepte/deutsch`, `docs/konzepte/epic/`). Keine Klassenstufe in Texten der App.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+| Kapitel (Ordner) | Baustein | Strang | Ich kann … |
+|---|---|---|---|
+| `verhalten` | erzaehlverhalten | texte-medien | auktoriales, personales und neutrales Erzählverhalten unterscheiden. |
+| `zeit` | erzaehlzeit-und-erzaehlte-zeit | texte-medien | Erzählzeit und erzählte Zeit unterscheiden und Raffung, Dehnung und Rückblende erkennen. |
+| `deutung` | deutungshypothese | texte-medien | zu einem literarischen Text eine Deutungshypothese formulieren und am Text überprüfen. |
+| `kontext` | text-und-kontext | texte-medien | einen Text mit Entstehungszeit und Leben der Autorin oder des Autors in Beziehung setzen. |
+| `interpretation` | interpretation-schreiben | schreiben | zu einem kurzen Text eine Interpretation mit Einleitung, Hauptteil und Schluss schreiben. |
+
+Wiederholt (nicht geübt): erzaehlform, figur-charakterisieren, basissatz, zitieren.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Kapitel: Wiederholungsseite (`das-brauchst-du`), wo eine Voraussetzung von außen kommt; dann Seiten von leicht zu schwer; am Ende eine offene Aufgabe (`open-task`) mit Checkliste und Musterlösung. Seitenliste im Plan (`.vibe/plans/01-*.md`, „Content method“). Seite: `prinzip` (Ich-Satz, Modell), `text` (Text lesen), Übungsabschnitte, `eigene` (offen). Jede Seite außer einer Wiederholung braucht eine Frage oder `generated` als Pflichtübung.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+„du“. KMK-Fachausdrücke: Erzählform (Ich, Er/Sie), Erzählverhalten (auktorial, personal, neutral), Erzählzeit, erzählte Zeit, Zeitraffung, Zeitdeckung, Zeitdehnung, Rückblende, Vorausdeutung. Treppe: Beobachtung, Beleg, Deutung, Hypothese. Zitate in „…“, Zeile als „(Z. 3)“. Deutungen: es gibt nie nur eine richtige; am Text belegte gegensätzliche Deutungen sind vertretbar.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Komponenten in `src/components/`, Texte über Props, Daten in `src/data/`, Herkunft im Dateikopf:
+- `Deutungstreppe` (K-09, Kopie aus `deutsch-figuren-und-innere-welt`): `bauen`, `pruefen`, vier Stufen. Bausteine je Text in `src/data/deutungen-<text>.yaml`.
+- `ErzaehlerKamera`, `ErzaehlerKameraAnzeige`, `KameraBild` (K-08, Kopie aus `deutsch-erzaehler-kurzgeschichte-ballade`): Regler `verhalten` und `tempo` sind Daten.
+- `Zeitstrahl` (K-12, Modus `erzaehlung`, hier gebaut).
+- `Schreibfahrplan` und Anzeige (K-01, Kopie aus `deutsch-schule-und-beruf`); `Sortieren`, `Textbaukasten`, `Zufall` (Kopie aus E21); `TextReader`, `MarkingExercise` (K-16).
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Treppe, Kamera, Zeitstrahl und Fahrplan zeichnen die Komponenten selbst; keine Bilddateien. Texte mit Zeilennummern wie in K-16.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+- Kafka, „Kleine Fabel“: Beim Bau der Chinesischen Mauer, Berlin 1931, S. 59, Abschrift de.wikisource (zweimal gegen den Scan gelesen). Schreibung heutig, Wörter unverändert.
+- Übrige Quellen: Front Matter der Dateien in `src/texts/`; Kontextangaben mit Quelle auf der Seite.
+- Eigene Texte: CC BY 4.0.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` eintragen. 2. Texte nach `src/texts/`, Daten nach `src/data/`. 3. Komponenten nur in `src/components/`, Texte über Props. 4. `npx vp check --fix`, `npx vp test run`, `npx --no -- lernapps check`, bei 360 px und 1280 px ansehen. 5. 1 bis 3 Übungen in `selfAssessment` im `chapter.yaml` aufnehmen.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Die richtige Option steht nicht immer an derselben Stelle; gleich viele Optionen; Ablenker aus demselben Text.
+- Absurde Sätze nur in generierten Übungen, selten.
+- Rückmeldung nach „Prüfen“ nennt nie die Lösung.
+- Markieraufträge nennen das Merkmal, nie den Inhalt der Stelle.
+- Ein Werkzeug erscheint erst auf der Seite, die es einführt. Komponenten speichern nichts.
