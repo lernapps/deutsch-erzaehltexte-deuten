@@ -45,7 +45,7 @@ In Szenen das Erzählverhalten bestimmen und zu einer Einstellung die passende F
 
 ### Die Kamera bekommt einen Regler
 
-Stell dir die Erzählstimme als Kamera vor. Sie steht in der erzählten Welt. Wer die Geschichte geschrieben hat, steht draußen.
+Stell dir die Erzählstimme als Kamera vor. Sie gehört zum Text. Wer die Geschichte geschrieben hat, steht draußen.
 
 Wo die Kamera beim Erzählverhalten steht:
 - Erzählverhalten | Bild zum Merken
@@ -78,9 +78,9 @@ Jetzt steht die Kamera schon. Drei Fassungen derselben Szene stehen darunter. Nu
 - Aufgabe: Wohin gehört die Kamera? „Pia stand vor der Tür des Musikraums. Ob die anderen schon alle drinnen waren? Von innen klang ein Lachen, und Pia war sicher, dass es ihr galt.“
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie schwebt über allem, denn sie weiß, was hinter der Tür geschieht. – Von drinnen kommt nur ein Lachen an, und das hört auch Pia. Was dort geschieht, erfährst du nicht.
+  - ✗ Sie schwebt über allem, denn sie weiß genau, was hinter der geschlossenen Tür geschieht. – Von drinnen kommt nur ein Lachen an, und das hört auch Pia. Was dort geschieht, erfährst du nicht.
   - ✓ Sie sitzt auf Pias Schulter, denn du erfährst nur, was Pia hört und vermutet. – Die Frage und die Vermutung sind Pias Gedanken. Mehr als sie weißt du nicht.
-  - ✗ Sie steht auf einem Stativ, denn sie zeigt Pia vor einer Tür. – Eine Kamera auf dem Stativ könnte Pias Frage und ihre Vermutung nicht aufnehmen.
+  - ✗ Sie steht auf einem Stativ, denn sie zeigt nur, wie Pia vor der Tür steht und wartet. – Eine Kamera auf dem Stativ könnte Pias Frage und ihre Vermutung nicht aufnehmen.
 - Lösung: Sie sitzt auf Pias Schulter, denn du erfährst nur, was Pia hört und vermutet.
 - Erklärung: Entscheidend ist, wessen Wissen und wessen Gedanken der Text zeigt.
 - Link: [../?via=tutor#schulter-oder-stativ](../?via=tutor#schulter-oder-stativ)
@@ -195,10 +195,10 @@ Jetzt steht die Kamera schon. Drei Fassungen derselben Szene stehen darunter. Nu
 - Aufgabe: Neutral erzählt ist: „Herr Sommer stellte zwei Tassen auf den Tisch und sah zur Uhr.“ Welcher zweite Satz macht daraus einen personalen Text?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Er müsste längst da sein“, sagte Herr Sommer laut in die leere Küche. – Das ist wörtliche Rede. Man kann sie hören, also bleibt die Kamera außen.
-  - ✗ Er ahnte nicht, dass der zweite Stuhl an diesem Abend leer bleiben würde. – Hier weiß die Stimme mehr als Herr Sommer. Das führt zu einem anderen Verhalten.
-  - ✗ Dann nahm er ein Tuch vom Haken und wischte den Tisch sorgfältig ab. – Auch das kann man von außen sehen.
-  - ✓ Hatte er sich etwa im Tag geirrt? – Die Frage kommt aus seinem Kopf. Jetzt erlebst du die Lage mit ihm.
-- Lösung: Hatte er sich etwa im Tag geirrt?
+  - ✗ „Er müsste längst da sein, ich warte schon ewig“, sagte Herr Sommer in die Küche. – Das ist wörtliche Rede. Man kann sie hören, also bleibt die Kamera außen.
+  - ✗ Er ahnte noch nicht, dass der zweite Stuhl an diesem Abend leer bleiben würde. – Hier weiß die Stimme mehr als Herr Sommer. Das führt zu einem anderen Verhalten.
+  - ✗ Dann nahm er ein Tuch vom Haken und wischte den ganzen Tisch sehr sorgfältig ab. – Auch das kann man von außen sehen.
+  - ✓ Hatte er sich etwa im Tag geirrt, oder war am Ende der Zug ausgefallen? – Die Frage kommt aus seinem Kopf. Jetzt erlebst du die Lage mit ihm.
+- Lösung: Hatte er sich etwa im Tag geirrt, oder war am Ende der Zug ausgefallen?
 - Erklärung: Personal wird ein Text, wenn du Gedanken oder Wahrnehmungen einer Figur miterlebst, ohne mehr zu wissen als sie.
 - Link: [../?via=tutor#satz-dazu](../?via=tutor#satz-dazu)

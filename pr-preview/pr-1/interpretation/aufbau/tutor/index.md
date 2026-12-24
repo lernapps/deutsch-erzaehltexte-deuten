@@ -61,6 +61,14 @@ Welcher Teil hat welche Aufgabe?:
 
 Schreibe im **Präsens**: „Die Maus sucht Halt“, nicht „Die Maus suchte Halt“. Der Text ist immer noch so, wie du ihn liest.
 
+Im Basissatz steht das **Erscheinungsjahr**. Die „Kleine Fabel“ ist um 1920 entstanden und 1931 erschienen, also steht dort 1931.
+
+### Bauteile ordnen
+
+Lies zuerst die Geschichte „Der Schal“. Sie ist für diese App geschrieben, Autorin und Figuren sind erfunden.
+
+Interaktiv: Den Schal hatte seine Schwester Nele gestrickt, bevor sie zum Studium wegzog. Jonas trug ihn noch im Juni, als alle anderen kurze Hosen anhatten. „Schwitzt du nicht?“, fragte Ben auf dem Schulhof. Jonas schüttelte den Kopf und zog den Schal ein Stück höher. Abends setzte er sich in Neles Zimmer, in dem nur noch das Bett stand. Die Wolle roch schon lange nicht mehr nach ihr. Er legte den Schal trotzdem nicht in den Schrank. Wenn das Telefon klingelte, war er als Erster dran. Er hatte den Schal nie mehr abgelegt, als Nele im Dezember heimkam. „Du hast ihn ja noch an“, sagte sie, und Jonas wurde rot.
+
 - Aufgabe `teile-ordnen` (unten)
 
 ### Ein Beispiel
@@ -69,11 +77,11 @@ Die „Kleine Fabel“ von Franz Kafka kennst du aus dem Kapitel Deutungshypothe
 
 **Beispiel: Kurz und vollständig**
 
-**Einleitung:** In der Fabel „Kleine Fabel“ von Franz Kafka (1931 erschienen) geht es um eine Maus, deren
+**Einleitung:** In der Fabel „Kleine Fabel“ von Franz Kafka (1931) geht es um eine Maus, deren
 Welt immer enger wird. Die Fabel zeigt, wie jemand aus Angst vor der Weite selbst in die Enge gerät.
 
-**Hauptteil:** Zu Beginn ist die Maus froh über die Mauern. Sie „war glücklich“ (Z. 3), endlich Mauern zu
-sehen. Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht.
+**Hauptteil:** Zu Beginn ist die Maus froh über die Mauern. Sie sagt, sie sei „glücklich“ gewesen (Z. 3), als sie
+endlich Mauern sah. Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht.
 
 **Schluss:** Die Hypothese hält, denn die Mauern führen die Maus in die Falle. Ich finde das Ende hart,
 weil es keinen Ausweg lässt.
@@ -83,9 +91,9 @@ weil es keinen Ausweg lässt.
 
 ### Übung
 
-- Aufgabe `schluss-waehlen` (unten)
-
 - Aufgabe `einleitung-waehlen` (unten)
+
+- Aufgabe `schluss-waehlen` (unten)
 
 ### Der Schreibfahrplan
 
@@ -98,35 +106,35 @@ Adressat, planst (hier mit der Deutungstreppe), schreibst und überarbeitest. Ti
 
 - Aufgabe: Diese Sätze aus einer Interpretation zu „Der Schal“ sind durcheinander. Ordne sie nach dem Bauplan.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. „Der Schal“ (2024) ist eine Kurzgeschichte von Ina Holm über einen Abschied., 2. Die Geschichte zeigt, dass Erinnerung trösten kann., 3. Zu Beginn trägt Jonas den Schal im Sommer (vgl. Z. 2)., 4. Am Ende legt er ihn nie mehr ab (vgl. Z. 9): Er hält an ihr fest., 5. Die Hypothese hält. Ich finde das Ende berührend.
-- Erklärung: Basissatz und Hypothese bilden die Einleitung, dann folgt der Hauptteil in der Reihenfolge der Stellen, zuletzt der Schluss.
+- Lösung: 1. „Der Schal“ (2026) ist eine Kurzgeschichte von Ina Holm über das Vermissen., 2. Die Geschichte zeigt, dass ein Geschenk Halt geben kann., 3. Jonas trägt den Schal noch im Juni (vgl. Z. 2). Er will Nele nah sein., 4. Auch ohne ihren Geruch räumt er ihn nicht weg (vgl. Z. 7). Er hält an ihr fest., 5. Der Schal gibt Jonas also Halt. Ich finde das fein erzählt.
+- Erklärung: Basissatz und Hypothese bilden die Einleitung. Der Hauptteil folgt den Stellen im Text, der Schluss prüft die Hypothese und wertet.
 - Link: [../?via=tutor#teile-ordnen](../?via=tutor#teile-ordnen)
-
-### Aufgabe schluss-waehlen
-
-- Aufgabe: Welcher Satz gehört in den Schluss einer Interpretation zu „Der Schal“?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied. – Das ist der Basissatz. Er steht ganz am Anfang.
-  - ✗ Jonas trägt den Schal auch im Sommer (vgl. Z. 2), das zeigt, wie sehr er seine Schwester vermisst. – Das ist ein Absatz aus dem Hauptteil mit Stelle und Deutung.
-  - ✓ Die Hypothese lässt sich halten, weil auch die letzte Zeile Trost zeigt; ich halte die Geschichte für gelungen. – Hier wird die Hypothese geprüft und der Text bewertet.
-  - ✗ Jonas zieht den Schal an und geht in die Schule, wo ihn alle fragen. – Das erzählt nur nach.
-- Lösung: Die Hypothese lässt sich halten, weil auch die letzte Zeile Trost zeigt; ich halte die Geschichte für gelungen.
-- Erklärung: Im Schluss prüfst du die Hypothese und bewertest den Text. Neue Belege kommen nicht mehr dazu.
-- Link: [../?via=tutor#schluss-waehlen](../?via=tutor#schluss-waehlen)
 
 ### Aufgabe einleitung-waehlen
 
-- Aufgabe: Welche Einleitung zu „Der Schal“ ist vollständig?
+- Aufgabe: Ein Entwurf zu „Der Schal“: „In der Kurzgeschichte ‚Der Schal‘ (2026) von Ina Holm geht es um einen Jungen, der seine Schwester vermisst. Die Geschichte zeigt, dass Jonas den Schal noch im Juni trägt.“ Was muss besser werden?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied. Die Geschichte zeigt, dass Erinnerungen Trost geben. – Basissatz mit allen Angaben und eine Hypothese.
-  - ✗ In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied. Jonas hat eine Schwester und eine Katze. – Der zweite Satz ist eine Einzelheit, keine Hypothese über den ganzen Text.
-  - ✗ „Der Schal“ ist eine schöne Geschichte. Die Geschichte zeigt, dass Erinnerungen Trost geben. – Es gibt eine Hypothese, aber kein Basissatz mit Autorin, Textsorte und Jahr.
-  - ✗ In „Der Schal“ von Ina Holm nimmt Jonas Abschied. Die Geschichte zeigt, dass Erinnerungen Trost geben. – Im Basissatz fehlen Textsorte und Erscheinungsjahr.
-- Lösung: In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied. Die Geschichte zeigt, dass Erinnerungen Trost geben.
-- Erklärung: Die Einleitung braucht beides, den Basissatz und die Hypothese.
+  - ✗ Im Basissatz fehlt die Textsorte. – Die Textsorte steht da, es ist die „Kurzgeschichte“.
+  - ✗ Im Basissatz fehlt das Thema. – Das Thema steht da, ein Junge vermisst seine Schwester.
+  - ✓ Der zweite Satz ist keine Hypothese, er nennt nur eine Einzelheit. – Eine Hypothese sagt, worum es im ganzen Text geht.
+  - ✗ Im Basissatz fehlt das Erscheinungsjahr. – Das Jahr steht in der Klammer hinter dem Titel.
+- Lösung: Der zweite Satz ist keine Hypothese, er nennt nur eine Einzelheit.
+- Erklärung: Die Einleitung braucht einen vollständigen Basissatz und eine Hypothese zum ganzen Text.
 - Link: [../?via=tutor#einleitung-waehlen](../?via=tutor#einleitung-waehlen)
+
+### Aufgabe schluss-waehlen
+
+- Aufgabe: Ein Schluss zu „Der Schal“: „Die Hypothese hält, denn Jonas legt den Schal bis zu Neles Rückkehr nicht ab (vgl. Z. 9). Das Geschenk gibt ihm also Halt.“ Was fehlt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Prüfung der Hypothese fehlt. – Der erste Satz sagt, dass die Hypothese hält, und begründet es.
+  - ✓ Die Bewertung des Textes fehlt. – Nirgends steht, wie du den Text findest und warum.
+  - ✗ Die Begründung mit einer Textstelle fehlt. – Der erste Satz nennt Zeile 9.
+  - ✗ Der Basissatz fehlt am Anfang des Schlusses. – Der Basissatz steht nur in der Einleitung.
+- Lösung: Die Bewertung des Textes fehlt.
+- Erklärung: Im Schluss prüfst du die Hypothese und bewertest den Text.
+- Link: [../?via=tutor#schluss-waehlen](../?via=tutor#schluss-waehlen)
 
 ### Aufgabe fahrplan-interpretation
 
@@ -177,5 +185,4 @@ Adressat, planst (hier mit der Deutungstreppe), schreibst und überarbeitest. Ti
   - Nr. 37: An welche Station gehört jede Karte? Anlass: Die Klasse liest Kafkas „Kleine Fabel“ und du sollst sie deuten. Adressat: Mitschülerinnen und Mitschüler, die den Text kennen, aber deine Deutung noch nicht Schreibform: Interpretation 1. Ziel und Adressat: Was sollen die anderen an deiner Deutung verstehen? 2. Plan: Deine Deutungstreppe 3. Schreiben: Einleitung, Hauptteil, Schluss 4. Überarbeiten: Die Checkliste - „Ich mache aus jeder Kette einen Absatz in ganzen Sätzen.“ - „Ich lese den Text zweimal und markiere Stellen.“ - „Ich gehe die fünf Fragen der Checkliste durch.“ - „Ich lege fest, was die Leserinnen und Leser am Ende verstehen sollen.“ - „Ich vergleiche jedes Zitat Wort für Wort mit dem Text.“ → Lösung: - „Ich mache aus jeder Kette einen Absatz in ganzen Sätzen.“ → 3 Schreiben - „Ich lese den Text zweimal und markiere Stellen.“ → 2 Plan - „Ich gehe die fünf Fragen der Checkliste durch.“ → 4 Überarbeiten - „Ich lege fest, was die Leserinnen und Leser am Ende verstehen sollen.“ → 1 Ziel und Adressat - „Ich vergleiche jedes Zitat Wort für Wort mit dem Text.“ → 4 Überarbeiten
   - Nr. 38: An welche Station gehört jede Karte? Anlass: Die Klasse liest Kafkas „Kleine Fabel“ und du sollst sie deuten. Adressat: Mitschülerinnen und Mitschüler, die den Text kennen, aber deine Deutung noch nicht Schreibform: Interpretation 1. Ziel und Adressat: Was sollen die anderen an deiner Deutung verstehen? 2. Plan: Deine Deutungstreppe 3. Schreiben: Einleitung, Hauptteil, Schluss 4. Überarbeiten: Die Checkliste - „Ich mache aus jeder Kette einen Absatz in ganzen Sätzen.“ - „Ich lege fest, was die Leserinnen und Leser am Ende verstehen sollen.“ - „Ich formuliere eine Deutungshypothese zu meinen Ketten.“ - „Ich suche in meinem Text nach Verben in der Vergangenheit und ändere sie.“ - „Ich gehe die fünf Fragen der Checkliste durch.“ → Lösung: - „Ich mache aus jeder Kette einen Absatz in ganzen Sätzen.“ → 3 Schreiben - „Ich lege fest, was die Leserinnen und Leser am Ende verstehen sollen.“ → 1 Ziel und Adressat - „Ich formuliere eine Deutungshypothese zu meinen Ketten.“ → 2 Plan - „Ich suche in meinem Text nach Verben in der Vergangenheit und ändere sie.“ → 4 Überarbeiten - „Ich gehe die fünf Fragen der Checkliste durch.“ → 4 Überarbeiten
   - Nr. 39: An welche Station gehört jede Karte? Anlass: Die Klasse liest Kafkas „Kleine Fabel“ und du sollst sie deuten. Adressat: Mitschülerinnen und Mitschüler, die den Text kennen, aber deine Deutung noch nicht Schreibform: Interpretation 1. Ziel und Adressat: Was sollen die anderen an deiner Deutung verstehen? 2. Plan: Deine Deutungstreppe 3. Schreiben: Einleitung, Hauptteil, Schluss 4. Überarbeiten: Die Checkliste - „Ich gehe die fünf Fragen der Checkliste durch.“ - „Ich mache aus jeder Kette einen Absatz in ganzen Sätzen.“ - „Ich baue zu jeder Stelle Beobachtung, Beleg und Deutung.“ - „Ich lese den Text zweimal und markiere Stellen.“ - „Ich lege fest, was die Leserinnen und Leser am Ende verstehen sollen.“ → Lösung: - „Ich gehe die fünf Fragen der Checkliste durch.“ → 4 Überarbeiten - „Ich mache aus jeder Kette einen Absatz in ganzen Sätzen.“ → 3 Schreiben - „Ich baue zu jeder Stelle Beobachtung, Beleg und Deutung.“ → 2 Plan - „Ich lese den Text zweimal und markiere Stellen.“ → 2 Plan - „Ich lege fest, was die Leserinnen und Leser am Ende verstehen sollen.“ → 1 Ziel und Adressat
-  - Nr. 40: An welche Station gehört jede Karte? Anlass: Die Klasse liest Kafkas „Kleine Fabel“ und du sollst sie deuten. Adressat: Mitschülerinnen und Mitschüler, die den Text kennen, aber deine Deutung noch nicht Schreibform: Interpretation 1. Ziel und Adressat: Was sollen die anderen an deiner Deutung verstehen? 2. Plan: Deine Deutungstreppe 3. Schreiben: Einleitung, Hauptteil, Schluss 4. Überarbeiten: Die Checkliste - „Ich lese den Text zweimal und markiere Stellen.“ - „Ich suche in meinem Text nach Verben in der Vergangenheit und ändere sie.“ - „Ich lege fest, was die Leserinnen und Leser am Ende verstehen sollen.“ - „Ich schreibe die Einleitung mit Basissatz und Hypothese als Sätze aus.“ - „Ich schreibe den Schluss und sage, ob die Hypothese hält.“ → Lösung: - „Ich lese den Text zweimal und markiere Stellen.“ → 2 Plan - „Ich suche in meinem Text nach Verben in der Vergangenheit und ändere sie.“ → 4 Überarbeiten - „Ich lege fest, was die Leserinnen und Leser am Ende verstehen sollen.“ → 1 Ziel und Adressat - „Ich schreibe die Einleitung mit Basissatz und Hypothese als Sätze aus.“ → 3 Schreiben - „Ich schreibe den Schluss und sage, ob die Hypothese hält.“ → 3 Schreiben
-- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.

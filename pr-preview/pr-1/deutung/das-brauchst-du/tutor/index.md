@@ -64,7 +64,7 @@ Ein Beispiel aus einer erfundenen Geschichte über Ole:
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ole ist gründlich. – Er zählt ein zweites Mal. Das stützt „gründlich“.
   - ✗ Ole ist geizig. – Dass er zählt, sagt nicht, dass er nichts abgeben will.
-  - ✗ Ole ist kurzsichtig. – Er schiebt die Brille hoch, aber daraus folgt keine Eigenschaft seiner Figur, die das Zählen erklärt.
+  - ✗ Ole ist kurzsichtig. – Kurzsichtig ist keine Charaktereigenschaft, und das Nachzählen belegt es nicht.
 - Lösung: Ole ist gründlich.
 - Erklärung: Die Eigenschaft muss zu dem passen, was die Stelle zeigt, hier das Nachzählen.
 - Link: [../?via=tutor#figur-beleg](../?via=tutor#figur-beleg)

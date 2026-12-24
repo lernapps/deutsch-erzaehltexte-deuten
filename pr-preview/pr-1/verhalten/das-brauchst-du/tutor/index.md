@@ -51,8 +51,8 @@ So findest du die **Erzählform**: Lass in Gedanken alles weg, was in Anführung
 
 Dieselbe Sekunde in zwei Erzählformen:
 - Erzählform | Satz | Wirkung
-- Ich-Form | Ich drückte auf die Klingel und wartete. | Du bist nah dran und erlebst alles mit dieser Person.
-- Er-/Sie-Form | Maja drückte auf die Klingel und wartete. | Du schaust eher von außen auf die Person.
+- Ich-Form | Ich drückte auf die Klingel und wartete. | Die Figur erzählt selbst. Das wirkt oft nah.
+- Er-/Sie-Form | Maja drückte auf die Klingel und wartete. | Eine Erzählstimme nennt die Figur. Wie nah du ihr bist, sagt die Form allein noch nicht.
 
 - Aufgabe `rede-ich` (unten)
 
@@ -61,9 +61,9 @@ Dieselbe Sekunde in zwei Erzählformen:
 - Aufgabe: „Ich komme gleich“, rief Ben und suchte weiter nach seinem Schlüssel. In welcher Erzählform steht der Satz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ich-Form, denn das erste Wort ist „Ich“. – Dieses „Ich“ steht in wörtlicher Rede. Es gehört zu dem, was Ben ruft.
+  - ✗ Ich-Form, denn das erste Wort in den Anführungszeichen heißt ganz deutlich „Ich“. – Dieses „Ich“ steht in wörtlicher Rede. Es gehört zu dem, was Ben ruft.
   - ✓ Er-/Sie-Form, denn außerhalb der Anführungszeichen wird von Ben erzählt. – Außerhalb der wörtlichen Rede heißt die Figur „Ben“.
-  - ✗ Ich-Form, denn Ben spricht über sich selbst. – Figuren sprechen oft über sich selbst. Für die Erzählform zählt nur, was außerhalb der Rede steht.
+  - ✗ Ich-Form, denn Ben spricht in diesem Satz über sich selbst und darüber, was er tut. – Figuren sprechen oft über sich selbst. Für die Erzählform zählt nur, was außerhalb der Rede steht.
 - Lösung: Er-/Sie-Form, denn außerhalb der Anführungszeichen wird von Ben erzählt.
 - Erklärung: Für die Erzählform zählen nur die Sätze außerhalb der wörtlichen Rede.
 - Link: [../?via=tutor#rede-ich](../?via=tutor#rede-ich)

@@ -82,8 +82,8 @@ So baust du ein Zitat ein:
 - Regel | Beispiel
 - **Wortgetreu** in „…“, die Zeile in Klammern, der Punkt danach | Die Maus klagt, „die Welt wird enger mit jedem Tag“ (Z. 1).
 - **Grammatisch passend:** Dein Satz und das Zitat ergeben zusammen einen richtigen Satz | Die Maus merkt, dass „die Welt […] enger mit jedem Tag“ wird (Z. 1).
-- **Weglassen** zeigst du mit […], den Sinn änderst du nicht | Die Katze rät: „Du musst nur die Laufrichtung […]“ (Z. 8).
-- **Eigene Änderung** an der Wortform in [eckigen Klammern] | Die Maus läuft in „die[se] Falle“ (Z. 7).
+- **Weglassen** zeigst du mit […], den Sinn änderst du nicht | Die Katze rät: „Du musst […] die Laufrichtung ändern“ (Z. 8).
+- **Eigene Änderung** an der Wortform in [eckigen Klammern] | Die Maus sagt, dass sie „schon im letzten Zimmer [ist]“ (Z. 6).
 
 - Aufgabe `zitat-wortlaut` (unten)
 
@@ -171,14 +171,14 @@ So baust du ein Zitat ein:
 
 ### Aufgabe zitat-wortlaut
 
-- Aufgabe: Welcher Satz zitiert die Zeile 9 („sagte die Katze und fraß sie.“) richtig?
+- Aufgabe: Welcher Satz zitiert die Zeile 9 („sagte die Katze und fraß sie“) richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Am Ende „frisst die Katze sie“ (Z. 9). – Im Text steht „fraß“, und die Wortfolge ist anders. Was in Anführungszeichen steht, muss genau so dastehen.
   - ✗ Am Ende heißt es von der Katze, dass sie „fraß sie“ (Z. 9). – Der Satz ergibt grammatisch keinen Sinn, denn „dass sie fraß sie“ ist nicht richtig.
-  - ✓ Der letzte Satz endet damit, dass die Katze die Maus „fraß“ (Z. 9). – „fraß“ steht so im Text und passt in deinen Satz.
-  - ✗ Der letzte Satz endet damit, dass die Katze die Maus „fraß.“ (Z. 9) – Der Punkt gehört hinter die Klammer, nicht vor das schließende Anführungszeichen.
-- Lösung: Der letzte Satz endet damit, dass die Katze die Maus „fraß“ (Z. 9).
+  - ✓ Die Fabel endet mit den Worten „sagte die Katze und fraß sie“ (Z. 9). – Die Wörter stehen so im Text, und der Punkt folgt nach der Klammer.
+  - ✗ Die Fabel endet mit den Worten „sagte die Katze und fraß sie.“ (Z. 9) – Der Punkt gehört hinter die Klammer, nicht vor das schließende Anführungszeichen.
+- Lösung: Die Fabel endet mit den Worten „sagte die Katze und fraß sie“ (Z. 9).
 - Erklärung: Das Zitat ist wortgetreu, passt in den Satz, und der Punkt steht nach der Zeilenangabe.
 - Link: [../?via=tutor#zitat-wortlaut](../?via=tutor#zitat-wortlaut)
 
@@ -197,13 +197,13 @@ So baust du ein Zitat ein:
 
 ### Aufgabe zitat-grammatik
 
-- Aufgabe: Die Stelle heißt: „die Welt wird enger mit jedem Tag“ (Z. 1). Welcher Satz baut sie grammatisch richtig ein?
+- Aufgabe: Die Stelle heißt: „dort im Winkel steht die Falle“ (Z. 7). Welcher Satz baut sie grammatisch richtig ein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Maus klagt darüber, dass „die Welt […] enger mit jedem Tag“ wird (Z. 1). – Das Verb „wird“ steht am Ende, und das Zitat passt in den Nebensatz.
-  - ✗ Die Maus klagt darüber, dass „die Welt wird enger mit jedem Tag“ (Z. 1). – Nach „dass“ steht das Verb am Ende. So ist der Satz falsch gebaut.
-  - ✗ Die Maus klagt über „die Welt wird enger“ (Z. 1). – Nach „über“ fehlt ein passendes Nomen. Der Satz ist nicht richtig gebaut.
-  - ✗ Die Maus klagt darüber, dass „die Welt enger mit jedem Tag“ wird (Z. 1). – Zwischen „Welt“ und „enger“ fehlt „wird“, und kein Zeichen zeigt das.
-- Lösung: Die Maus klagt darüber, dass „die Welt […] enger mit jedem Tag“ wird (Z. 1).
+  - ✗ Die Maus erkennt, dass „dort im Winkel steht die Falle“ (Z. 7). – Nach „dass“ steht das Verb am Ende. So ist der Satz falsch gebaut.
+  - ✗ Die Maus erkennt, dass „dort im Winkel die Falle“ steht (Z. 7). – Im Zitat fehlt „steht“, und kein Zeichen zeigt das.
+  - ✓ Die Maus erkennt, dass „dort im Winkel […] die Falle“ steht (Z. 7). – Das Weggelassene ist markiert, und das Verb steht am Ende des Nebensatzes.
+  - ✗ Die Maus warnt vor „dort im Winkel steht die Falle“ (Z. 7). – Nach „vor“ fehlt ein passendes Nomen. Der Satz ist nicht richtig gebaut.
+- Lösung: Die Maus erkennt, dass „dort im Winkel […] die Falle“ steht (Z. 7).
 - Erklärung: Passt dein Satz nicht zum Zitat, stellst du ihn um oder lässt ein Wort mit […] weg und setzt es selbst.
 - Link: [../?via=tutor#zitat-grammatik](../?via=tutor#zitat-grammatik)

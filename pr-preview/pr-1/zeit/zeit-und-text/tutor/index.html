@@ -30,11 +30,11 @@
 </ul>
 <h2>Wo das Kind gerade ist</h2>
 <ul>
-<li>Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. <code>?lesezeit=12</code>. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt <code>uebung=</code> die Aufgabe und <code>abschnitt=</code> ihren Abschnitt.</li>
+<li>Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. <code>?zwei-uhren=12</code>. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt <code>uebung=</code> die Aufgabe und <code>abschnitt=</code> ihren Abschnitt.</li>
 <li>Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.</li>
 <li>Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.</li>
 <li>„Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.</li>
-<li>Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne <code>tutor/</code> und ohne <code>?…</code>, mit der Nummer und <code>via=tutor</code>, z. B. <code>…/zeit/zeit-und-text/?lesezeit=12&amp;via=tutor#lesezeit</code>. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. <code>https://</code>). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“</li>
+<li>Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne <code>tutor/</code> und ohne <code>?…</code>, mit der Nummer und <code>via=tutor</code>, z. B. <code>…/zeit/zeit-und-text/?zwei-uhren=12&amp;via=tutor#zwei-uhren</code>. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. <code>https://</code>). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“</li>
 </ul>
 <h2>Besondere Anforderungen</h2>
 <p>Nennt die Adresse dieser Seite <code>bedarf=</code>, gilt jeder Abschnitt, den sie nennt, mehrere durch Komma getrennt. Er geht dem oben Gesagten vor; widersprechen sich zwei, gilt der strengere. Ohne <code>bedarf=</code> gilt keiner.</p>
@@ -72,11 +72,13 @@ andere läuft <strong>bei dir</strong>: Sie misst, wie lange du zum Lesen brauch
 <p>Viel erzählte Zeit heißt nicht viel Erzählzeit. Du musst beide Uhren einzeln ablesen.</p>
 <h3>Übung</h3>
 <ul>
-<li><p>Aufgabe <code>lesezeit</code> (unten)</p>
-</li>
 <li><p>Aufgabe <code>aussagen</code> (unten)</p>
 </li>
-<li><p>Aufgabe <code>groesster-unterschied</code> (unten)</p>
+<li><p>Aufgabe <code>staerkste-raffung</code> (unten)</p>
+</li>
+<li><p>Aufgabe <code>zwei-uhren</code> (unten)</p>
+</li>
+<li><p>Aufgabe <code>lesezeit</code> (unten)</p>
 </li>
 </ul>
 <h3>Aufgabe mehr-zeit</h3>
@@ -93,93 +95,6 @@ andere läuft <strong>bei dir</strong>: Sie misst, wie lange du zum Lesen brauch
 <li>Erklärung: Wie lange ein Satz ist und wie viel Zeit in ihm vergeht, sind zwei verschiedene Dinge.</li>
 <li>Link: <a href="../?via=tutor#mehr-zeit">../?via=tutor#mehr-zeit</a></li>
 </ul>
-<h3>Aufgabe lesezeit</h3>
-<ul>
-<li>Aufgabe: „Eine Erzählung hat {z} Zeilen und erzählt von {j} Jahren im Leben einer Frau. Du liest 10 Zeilen in einer Minute. Wie viele Minuten beträgt die Erzählzeit?“</li>
-<li>Antwortformat: eine Zahl eintippen</li>
-<li>Tipp der App: „Frag, welche Uhr gemeint ist, die in der Geschichte oder die bei dir.“</li>
-<li>Lösungsweg:<ul>
-<li>Die Erzählzeit ist die Zeit zum Lesen: {z} Zeilen geteilt durch 10 Zeilen pro Minute sind {answer} Minuten.</li>
-<li>Die {j} Jahre sind die erzählte Zeit. Sie spielen für die Rechnung keine Rolle.</li>
-</ul>
-</li>
-<li>Typische Fehler und was die App sagt:<ul>
-<li>F1: „Das ist die erzählte Zeit, also wie lange das Geschehen dauert. Gefragt ist, wie lange du liest.“</li>
-<li>F2: „Das ist die Zahl der Zeilen. Rechne aus, wie viele Minuten du dafür brauchst.“</li>
-</ul>
-</li>
-<li>Link zu Nummer n: <code>../?lesezeit=n&amp;via=tutor#lesezeit</code></li>
-<li>Aufgaben nach Nummer: die Werte für <code>{…}</code>, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. <code>{answer}</code> ist die Lösung.</li>
-</ul>
-<pre><code>Nr. | z | j | Lösung | F1 | F2
-1 | 200 | 40 | 20 | 40 | 200
-2 | 200 | 30 | 20 | 30 | 200
-3 | 100 | 80 | 10 | 80 | 100
-4 | 190 | 40 | 19 | 40 | 190
-5 | 70 | 50 | 7 | 50 | 70
-6 | 80 | 25 | 8 | 25 | 80
-7 | 20 | 50 | 2 | 50 | 20
-8 | 150 | 25 | 15 | 25 | 150
-9 | 30 | 50 | 3 | 50 | 30
-10 | 40 | 50 | 4 | 50 | 40
-11 | 100 | 60 | 10 | 60 | 100
-12 | 130 | 50 | 13 | 50 | 130
-13 | 100 | 30 | 10 | 30 | 100
-14 | 20 | 60 | 2 | 60 | 20
-15 | 80 | 60 | 8 | 60 | 80
-16 | 190 | 80 | 19 | 80 | 190
-17 | 40 | 60 | 4 | 60 | 40
-18 | 50 | 30 | 5 | 30 | 50
-19 | 50 | 80 | 5 | 80 | 50
-20 | 30 | 25 | 3 | 25 | 30
-21 | 80 | 40 | 8 | 40 | 80
-22 | 190 | 60 | 19 | 60 | 190
-23 | 160 | 30 | 16 | 30 | 160
-24 | 110 | 30 | 11 | 30 | 110
-25 | 110 | 60 | 11 | 60 | 110
-26 | 30 | 30 | 3 | 30 | 30
-27 | 190 | 50 | 19 | 50 | 190
-28 | 110 | 25 | 11 | 25 | 110
-29 | 120 | 25 | 12 | 25 | 120
-30 | 80 | 30 | 8 | 30 | 80
-31 | 170 | 60 | 17 | 60 | 170
-32 | 40 | 80 | 4 | 80 | 40
-33 | 80 | 80 | 8 | 80 | 80
-34 | 20 | 80 | 2 | 80 | 20
-35 | 130 | 25 | 13 | 25 | 130
-36 | 60 | 30 | 6 | 30 | 60
-37 | 50 | 40 | 5 | 40 | 50
-38 | 170 | 50 | 17 | 50 | 170
-39 | 200 | 80 | 20 | 80 | 200
-40 | 120 | 30 | 12 | 30 | 120
-41 | 70 | 30 | 7 | 30 | 70
-42 | 20 | 30 | 2 | 30 | 20
-43 | 110 | 40 | 11 | 40 | 110
-44 | 60 | 60 | 6 | 60 | 60
-45 | 160 | 25 | 16 | 25 | 160
-46 | 80 | 50 | 8 | 50 | 80
-47 | 180 | 30 | 18 | 30 | 180
-48 | 30 | 60 | 3 | 60 | 30
-49 | 20 | 25 | 2 | 25 | 20
-50 | 200 | 50 | 20 | 50 | 200
-51 | 120 | 40 | 12 | 40 | 120
-52 | 180 | 50 | 18 | 50 | 180
-53 | 30 | 40 | 3 | 40 | 30
-54 | 150 | 50 | 15 | 50 | 150
-55 | 180 | 80 | 18 | 80 | 180
-56 | 120 | 80 | 12 | 80 | 120
-57 | 90 | 30 | 9 | 30 | 90
-58 | 180 | 60 | 18 | 60 | 180
-59 | 140 | 80 | 14 | 80 | 140
-60 | 130 | 40 | 13 | 40 | 130
-61 | 50 | 25 | 5 | 25 | 50
-62 | 150 | 40 | 15 | 40 | 150
-63 | 150 | 80 | 15 | 80 | 150
-64 | 200 | 25 | 20 | 25 | 200
-65 | 140 | 30 | 14 | 30 | 140
-66 | 160 | 60 | 16 | 60 | 160
-67 | 180 | 25 | 18 | 25 | 180
-</code></pre>
 <h3>Aufgabe aussagen</h3>
 <ul>
 <li>Aufgabe: Welche Aussagen stimmen? Wähle alle aus.</li>
@@ -195,20 +110,160 @@ andere läuft <strong>bei dir</strong>: Sie misst, wie lange du zum Lesen brauch
 <li>Erklärung: Die erzählte Zeit gehört zur Geschichte, die Erzählzeit zum Erzählen und Lesen.</li>
 <li>Link: <a href="../?via=tutor#aussagen">../?via=tutor#aussagen</a></li>
 </ul>
-<h3>Aufgabe groesster-unterschied</h3>
+<h3>Aufgabe staerkste-raffung</h3>
 <ul>
-<li>Aufgabe: In welcher Stelle ist die erzählte Zeit im Vergleich zur Erzählzeit am längsten?</li>
+<li>Aufgabe: An welcher Stelle wird am stärksten gerafft?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✗ Stelle A – Zwei Stunden auf 40 Zeilen sind viel weniger Zeit je Zeile als bei einer anderen Stelle.</li>
-<li>✗ Stelle C – Eine Minute auf 30 Zeilen ist sehr wenig Zeit je Zeile.</li>
-<li>✓ Stelle B – Drei Jahre in zwei Zeilen. Je Zeile vergehen mehr als ein Jahr.</li>
+<li>✗ An Stelle A – Die drei Jahre verteilen sich auf 200 Zeilen. Je Zeile vergeht nur knapp eine Woche.</li>
+<li>✓ An Stelle B – In einer einzigen Zeile vergehen zwei Wochen, mehr als in jeder anderen.</li>
+<li>✗ An Stelle C – Ein Jahr auf 100 Zeilen sind nur wenige Tage je Zeile.</li>
+<li>✗ An Stelle D – Kurzer Text allein genügt nicht. In dieser Zeile vergeht nur eine Stunde.</li>
 </ul>
 </li>
-<li>Lösung: Stelle B</li>
-<li>Erklärung: Vergleiche immer beide Spalten miteinander, nicht nur eine.</li>
-<li>Link: <a href="../?via=tutor#groesster-unterschied">../?via=tutor#groesster-unterschied</a></li>
+<li>Lösung: An Stelle B</li>
+<li>Erklärung: Stark gerafft wird dort, wo auf eine Zeile besonders viel erzählte Zeit kommt.</li>
+<li>Link: <a href="../?via=tutor#staerkste-raffung">../?via=tutor#staerkste-raffung</a></li>
 </ul>
+<h3>Aufgabe zwei-uhren</h3>
+<ul>
+<li>Was zu tun ist: Unter einem Auftrag stehen Karten. Zu jeder Karte wählt das Kind ein Fach (zum Beispiel das Ziel eines Satzes). Dann drückt es „Prüfen“.</li>
+<li>Antwortformat: Je Karte ein Fach.</li>
+<li>Was als richtig zählt: Richtig, wenn jede Karte in ihrem Fach liegt.</li>
+<li>Typische Fehler (die Meldung der App passt zu einem davon):<ul>
+<li>F1: Eine Karte in das Fach gelegt, das nur äußerlich passt (Grenzfall).</li>
+</ul>
+</li>
+<li>Link zu Nummer n: <code>../?zwei-uhren=n&amp;via=tutor#zwei-uhren</code></li>
+<li>Aufgaben nach Nummer, mit Lösung:<ul>
+<li>Nr. 1: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → Lösung: - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 2: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → Lösung: - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 3: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → Lösung: - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 4: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → Lösung: - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 5: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → Lösung: - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 6: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → Lösung: - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 7: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → Lösung: - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 8: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → Lösung: - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 9: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → Lösung: - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 10: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → Lösung: - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 11: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → Lösung: - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 12: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → Lösung: - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 13: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → Lösung: - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 14: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → Lösung: - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 15: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → Lösung: - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 16: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → Lösung: - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 17: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → Lösung: - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 18: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → Lösung: - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 19: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → Lösung: - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 20: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → Lösung: - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 21: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → Lösung: - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 22: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → Lösung: - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 23: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → Lösung: - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 24: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → Lösung: - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 25: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → Lösung: - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 26: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → Lösung: - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 27: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → Lösung: - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 28: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → Lösung: - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 29: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → Lösung: - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 30: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → Lösung: - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 31: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → Lösung: - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 32: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → Lösung: - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 33: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → Lösung: - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht. → wenig erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 34: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → Lösung: - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit</li>
+<li>Nr. 35: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → Lösung: - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit</li>
+<li>Nr. 36: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab. viel erzählte Zeit, kurze Erzählzeit · wenig erzählte Zeit, lange Erzählzeit · viel erzählte Zeit, lange Erzählzeit · wenig erzählte Zeit, kurze Erzählzeit - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → Lösung: - „Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text. → wenig erzählte Zeit, kurze Erzählzeit - „Drei Winter vergingen.“ Dann beginnt das nächste Kapitel. → viel erzählte Zeit, kurze Erzählzeit - Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre. → viel erzählte Zeit, lange Erzählzeit - In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst. → viel erzählte Zeit, kurze Erzählzeit - Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt. → wenig erzählte Zeit, lange Erzählzeit</li>
+</ul>
+</li>
+<li>Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.</li>
+</ul>
+<h3>Aufgabe lesezeit</h3>
+<ul>
+<li>Aufgabe: „Stelle A hat {a} Zeilen und erzählt von {j} Jahren. Stelle B hat {b} Zeilen und erzählt von einer Minute. Du liest 10 Zeilen in einer Minute. Um wie viele Minuten ist die Erzählzeit von B länger als die von A?“</li>
+<li>Antwortformat: eine Zahl eintippen</li>
+<li>Tipp der App: „Bestimme für jede Stelle zuerst, wie lange du liest. Die Angaben zur Geschichte brauchst du dafür nicht.“</li>
+<li>Lösungsweg:<ul>
+<li>Erzählzeit: Teile bei jeder Stelle die Zeilen durch 10. A hat {a} Zeilen, B hat {b} Zeilen.</li>
+<li>Der Unterschied beider Lesezeiten ist {answer} Minuten. B erzählt trotzdem von viel weniger Zeit als A.</li>
+</ul>
+</li>
+<li>Typische Fehler und was die App sagt:<ul>
+<li>F1: „Du hast mit der erzählten Zeit gerechnet. Die Erzählzeit hängt nur davon ab, wie lange man liest.“</li>
+<li>F2: „Das ist die ganze Erzählzeit von B. Gefragt ist der Unterschied zu A.“</li>
+<li>F3: „Das ist der Unterschied in Zeilen. Rechne ihn in Lesezeit um.“</li>
+</ul>
+</li>
+<li>Link zu Nummer n: <code>../?lesezeit=n&amp;via=tutor#lesezeit</code></li>
+<li>Aufgaben nach Nummer: die Werte für <code>{…}</code>, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. <code>{answer}</code> ist die Lösung.</li>
+</ul>
+<pre><code>Nr. | a | j | b | Lösung | F1 | F2 | F3
+1 | 60 | 40 | 130 | 7 | 40 | 13 | 70
+2 | 60 | 40 | 110 | 5 | 40 | 11 | 50
+3 | 30 | 50 | 180 | 15 | 50 | 18 | 150
+4 | 60 | 40 | 140 | 8 | 40 | 14 | 80
+5 | 20 | 25 | 160 | 14 | 25 | 16 | 140
+6 | 30 | 30 | 80 | 5 | 30 | 8 | 50
+7 | 10 | 40 | 150 | 14 | 40 | 15 | 140
+8 | 50 | 30 | 90 | 4 | 30 | 9 | 40
+9 | 10 | 30 | 140 | 13 | 30 | 14 | 130
+10 | 10 | 50 | 160 | 15 | 50 | 16 | 150
+11 | 30 | 40 | 170 | 14 | 40 | 17 | 140
+12 | 40 | 30 | 150 | 11 | 30 | 15 | 110
+13 | 30 | 25 | 100 | 7 | 25 | 10 | 70
+14 | 10 | 50 | 180 | 17 | 50 | 18 | 170
+15 | 20 | 25 | 180 | 16 | 25 | 18 | 160
+16 | 60 | 25 | 130 | 7 | 25 | 13 | 70
+17 | 60 | 30 | 200 | 14 | 30 | 20 | 140
+18 | 10 | 25 | 170 | 16 | 25 | 17 | 160
+19 | 20 | 40 | 100 | 8 | 40 | 10 | 80
+20 | 20 | 30 | 200 | 18 | 30 | 20 | 180
+21 | 30 | 25 | 170 | 14 | 25 | 17 | 140
+22 | 10 | 25 | 90 | 8 | 25 | 9 | 80
+23 | 20 | 25 | 130 | 11 | 25 | 13 | 110
+24 | 60 | 50 | 170 | 11 | 50 | 17 | 110
+25 | 50 | 30 | 110 | 6 | 30 | 11 | 60
+26 | 30 | 30 | 120 | 9 | 30 | 12 | 90
+27 | 10 | 30 | 100 | 9 | 30 | 10 | 90
+28 | 60 | 40 | 150 | 9 | 40 | 15 | 90
+29 | 30 | 50 | 100 | 7 | 50 | 10 | 70
+30 | 40 | 30 | 80 | 4 | 30 | 8 | 40
+31 | 60 | 30 | 140 | 8 | 30 | 14 | 80
+32 | 10 | 25 | 150 | 14 | 25 | 15 | 140
+33 | 30 | 25 | 120 | 9 | 25 | 12 | 90
+34 | 50 | 30 | 160 | 11 | 30 | 16 | 110
+35 | 10 | 25 | 190 | 18 | 25 | 19 | 180
+36 | 30 | 30 | 190 | 16 | 30 | 19 | 160
+37 | 10 | 40 | 190 | 18 | 40 | 19 | 180
+38 | 60 | 50 | 190 | 13 | 50 | 19 | 130
+39 | 40 | 25 | 90 | 5 | 25 | 9 | 50
+40 | 20 | 25 | 100 | 8 | 25 | 10 | 80
+41 | 10 | 50 | 100 | 9 | 50 | 10 | 90
+42 | 20 | 40 | 130 | 11 | 40 | 13 | 110
+43 | 50 | 50 | 150 | 10 | 50 | 15 | 100
+44 | 60 | 30 | 190 | 13 | 30 | 19 | 130
+45 | 10 | 50 | 140 | 13 | 50 | 14 | 130
+46 | 60 | 50 | 200 | 14 | 50 | 20 | 140
+47 | 40 | 40 | 100 | 6 | 40 | 10 | 60
+48 | 20 | 50 | 100 | 8 | 50 | 10 | 80
+49 | 10 | 25 | 160 | 15 | 25 | 16 | 150
+50 | 10 | 30 | 90 | 8 | 30 | 9 | 80
+51 | 20 | 25 | 120 | 10 | 25 | 12 | 100
+52 | 10 | 40 | 110 | 10 | 40 | 11 | 100
+53 | 30 | 40 | 140 | 11 | 40 | 14 | 110
+54 | 10 | 30 | 170 | 16 | 30 | 17 | 160
+55 | 50 | 25 | 180 | 13 | 25 | 18 | 130
+56 | 20 | 40 | 180 | 16 | 40 | 18 | 160
+57 | 20 | 50 | 160 | 14 | 50 | 16 | 140
+58 | 30 | 50 | 150 | 12 | 50 | 15 | 120
+59 | 10 | 50 | 200 | 19 | 50 | 20 | 190
+60 | 40 | 25 | 140 | 10 | 25 | 14 | 100
+61 | 10 | 30 | 190 | 18 | 30 | 19 | 180
+62 | 40 | 30 | 90 | 5 | 30 | 9 | 50
+63 | 10 | 25 | 180 | 17 | 25 | 18 | 170
+64 | 10 | 40 | 170 | 16 | 40 | 17 | 160
+65 | 60 | 30 | 160 | 10 | 30 | 16 | 100
+66 | 40 | 30 | 130 | 9 | 30 | 13 | 90
+67 | 10 | 50 | 80 | 7 | 50 | 8 | 70
+</code></pre>
 </main>
 </body>
 </html>

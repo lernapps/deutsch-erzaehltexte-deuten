@@ -49,22 +49,22 @@ Kannst du das schon? Ich kann einen **Basissatz** mit Autorin oder Autor, Titel,
 Thema eines Textes formulieren. Ich kann Textstellen wörtlich **zitieren** und mit Anführungszeichen und
 Zeilenangabe richtig in meinen Text einbauen.
 
-Zwei Muster zu einer erfundenen Geschichte „Der Schal“:
+Zwei Muster zur Geschichte „Der Schal“, die du auf der nächsten Seite liest:
 - Was? | Beispiel
-- Basissatz | In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied.
+- Basissatz | In der Kurzgeschichte „Der Schal“ (2026) von Ina Holm geht es um das Vermissen.
 - Zitat mit Zeile | Der Erzähler sagt, Jonas habe „den Schal nie mehr abgelegt“ (Z. 9).
 
 - Aufgabe `basissatz-vollstaendig` (unten)
 
 ### Aufgabe basissatz-vollstaendig
 
-- Aufgabe: Welcher Basissatz zu „Der Schal“ nennt alle fünf Angaben?
+- Aufgabe: „Das Gartentor“ ist eine Kurzgeschichte von Mara Lind aus dem Jahr 2019 über einen Streit unter Nachbarn. Welcher Basissatz nennt alle fünf Angaben?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Der Schal“ ist eine schöne Kurzgeschichte von Ina Holm über einen Abschied. – Das Erscheinungsjahr fehlt, und „schön“ ist eine Wertung.
-  - ✓ In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied. – Autorin, Titel, Textsorte, Jahr und Thema stehen alle darin.
-  - ✗ In „Der Schal“ (2024) von Ina Holm nimmt Jonas Abschied von seiner Schwester. – Die Textsorte fehlt.
-  - ✗ In der Kurzgeschichte „Der Schal“ (2024) geht es um einen Abschied. – Die Autorin fehlt.
-- Lösung: In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied.
+  - ✗ „Das Gartentor“ von Mara Lind ist eine spannende Kurzgeschichte über einen Streit unter Nachbarn. – Das Erscheinungsjahr fehlt, und „spannend“ ist eine Wertung.
+  - ✓ Die Kurzgeschichte „Das Gartentor“ von Mara Lind (2019) handelt von einem Streit unter Nachbarn. – Autorin, Titel, Textsorte, Jahr und Thema stehen alle darin.
+  - ✗ Mara Lind erzählt in „Das Gartentor“ (2019) von einem Streit unter Nachbarn. – Die Textsorte fehlt.
+  - ✗ Die Kurzgeschichte „Das Gartentor“ aus dem Jahr 2019 handelt von einem Streit unter Nachbarn. – Die Autorin fehlt.
+- Lösung: Die Kurzgeschichte „Das Gartentor“ von Mara Lind (2019) handelt von einem Streit unter Nachbarn.
 - Erklärung: Im Basissatz stehen Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema, ohne Wertung.
 - Link: [../?via=tutor#basissatz-vollstaendig](../?via=tutor#basissatz-vollstaendig)
