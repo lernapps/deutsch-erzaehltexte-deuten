@@ -63,7 +63,7 @@ Voraussetzungen, die die App nicht übt: erzaehlform, figur-charakterisieren, ba
 - Eigene Texte für die generierten Übungen (Kapitel 1, 2).
 - Kafka, „Kleine Fabel“ (gest. 1924): Wortlaut und Scan auf de.wikisource (Beim Bau der Chinesischen Mauer, 1931). Seite gefunden, Scan noch nicht verglichen.
 - Hebel, „Unverhofftes Wiedersehen“ (gest. 1826), Kafka, „Der Nachbar“: Scan auf de.wikisource noch zu prüfen (Abruf wegen Ratenlimit offen).
-- Borchert, „Das Brot“ (gest. 1947, seit 2018 gemeinfrei): E22 nutzt den Wortlaut nach teachsam.de, nicht an Ausgabe oder Scan geprüft. Offen.
+- Borchert (gest. 1947, seit 2018 gemeinfrei): „Nachts schlafen die Ratten doch“ für Kapitel 4 statt „Das Brot“ (nutzt E22). Wortlaut an zwei unabhängigen Fassungen abgleichen, im PR als „nicht an der Ausgabe geprüft“ melden.
 - Kontextangaben: noch nicht recherchiert.
 
 ### Umfang
@@ -145,12 +145,12 @@ Drin: die 5 Bausteine. Nicht drin: Erzählform, Charakterisierung, Basissatz, Zi
 - [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
 - [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
@@ -164,6 +164,41 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
+
+Einheiten-App (`subject: deutsch`), 5 Kapitel, 19 Seiten (davon 3 Wiederholungsseiten). Ein Baustein je Kapitel; jedes Kapitel geht von leicht zu schwer und endet offen (`open-task` mit Checkliste und Musterlösung). Keine Rahmengeschichte (Issue). Voraussetzungen, die die App nicht übt, bekommen Wiederholungsseiten.
+
+| Seite | Lernende tun (Einstieg → Wechsel → Ertrag) | Muster und Bausteine |
+|---|---|---|
+| `verhalten/das-brauchst-du` | Erzählform an zwei Sätzen wiederholen (recap `erzaehlform`) | Fragen |
+| `verhalten/drei-arten` | Zwei Fassungen vergleichen → Signale zuordnen → drei Verhalten sicher trennen | `Sortieren` (generiert), Fragen |
+| `verhalten/einstellen` | Szene einschätzen → Regler stellen → Fassung zur Kamera wählen | `ErzaehlerKamera` (bestimmen, waehlen) |
+| `verhalten/wirkung` | Kamera drehen → Unterschied beschreiben → Beobachtung als Treppenbaustein | `ErzaehlerKameraAnzeige`, offene Aufgabe |
+| `zeit/zeit-und-text` | schätzen, welcher Satz mehr Zeit erzählt → Verhältnis bestimmen | `generated`, Fragen |
+| `zeit/tempo` | Raffung, Deckung, Dehnung an Szenen → sortieren | `ErzaehlerKamera` (Regler Tempo), `Sortieren` |
+| `zeit/rueckblende` | Ereignisse legen → Rückblende und Vorausdeutung markieren | `Zeitstrahl` (generiert) |
+| `zeit/ganzer-text` | stärkste Dehnung markieren → Vermutung begründen | `MarkingExercise`, offene Aufgabe |
+| `deutung/das-brauchst-du` | Beleg zu einer Eigenschaft (recap `figur-charakterisieren`) | Fragen |
+| `deutung/treppe` | erste Deutung raten → Treppe bauen → Fehlgriffe erkennen | `TextReader`, `Deutungstreppe` (bauen) |
+| `deutung/hypothese` | Hypothese wählen → gegen Belege prüfen → halten, ändern, verwerfen | Frage, `Deutungstreppe` (pruefen) |
+| `deutung/eigene` | Belege markieren → eigene Hypothese mit zwei Ketten | `MarkingExercise`, offene Aufgabe |
+| `kontext/aussen` | Angaben sortieren: Entstehungszeit, Epoche, Leben | `Sortieren`, Fragen |
+| `kontext/stuetzen` | zu einer Deutung stützenden und unpassenden Kontext wählen | Fragen |
+| `kontext/text-zuerst` | „Zeigt das der Text oder nur das Leben?“ → eigene Begründung | Fragen, offene Aufgabe |
+| `interpretation/das-brauchst-du` | Basissatz und Zitieren (recap `basissatz`, `zitieren`) | Fragen |
+| `interpretation/aufbau` | Teile ordnen → Schritte den Stationen zuordnen | `ordering`, `Schreibfahrplan` |
+| `interpretation/hauptteil` | Sätze den Stufen zuordnen → Nacherzählung finden → Zitat einbauen | `Sortieren`, Fragen |
+| `interpretation/schreiben` | Plan als Treppe → Text schreiben → mit Checkliste prüfen | `Deutungstreppe`, offene Aufgabe |
+
+Daten: `src/data/*.yaml` (Szenen, Ereignisse, Bausteine, Karten), Texte in `src/texts/*.md` mit Quelle.
+
+Komponenten (Vue, weil kein Block sie ausdrückt):
+- `Deutungstreppe`: Kopie E21 (`bauen`, `pruefen`), unverändert. Lernende legen Bausteine auf vier Stufen oder „passt nicht“, oder urteilen über Belege; geprüft werden Stufe, Urteil und Entscheidung.
+- `ErzaehlerKamera`, `ErzaehlerKameraAnzeige`, `KameraBild`: Kopie E22; die Regler `verhalten` und `tempo` sind nur Daten; `sicht` wird ausgeblendet, wo `verhalten` gefragt ist. Geprüft wird die Stellung je Regler.
+- `Zeitstrahl`: neu nach K-12, nur Modus `erzaehlung`. Lernende legen Ereignisse in zeitliche Folge (Rang, nicht Abstand) und markieren, was außer der Reihe erzählt wird; eine zweite Spur zeigt die Erzählzeit in Zeilen. Geprüft werden Folge und Markierungen, keine Begründungen.
+- `Schreibfahrplan` und Anzeige: Kopie E27; Daten: Checkliste „Interpretation“.
+- `Sortieren`, `Textbaukasten`, `Zufall`: Kopie E21. `TextReader`, `MarkingExercise`: Hüllen für K-16.
+
+Nicht prüfbar: eigene Texte und Vermutungen (dafür Checkliste und Musterlösung). Neues Kapitel: Ordner mit `chapter.yaml`, Seiten, Daten; in `src/app.yaml` eintragen.
 
 ## Code
 
