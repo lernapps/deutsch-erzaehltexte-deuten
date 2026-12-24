@@ -1,0 +1,113 @@
+# Bausteine für die Deutungstreppe zu Kafkas „Kleine Fabel“ (CC BY 4.0). Zeilen zählen ohne Leerzeilen.
+# Je Kette: Beobachtung (1), Beleg (2, wörtliches Zitat), Deutung (3, auch mehrere vertretbare). Hypothesen (4)
+# gehören zu den Ketten, die sie erklären. Es gibt gegensätzliche, am Text vertretbare Deutungen: Die Maus hat sich
+# die Enge selbst gesucht (angst) oder sie kann nichts tun (falle). Kein Nacherzählungs-Fehlgriff: Er ließe
+# sich auf „Beobachtung“ vertreten.
+- id: enge-b
+  kette: enge
+  stufe: 1
+  text: Die Welt der Maus wird immer enger.
+- id: enge-e
+  kette: enge
+  stufe: 2
+  zitat: die Welt wird enger mit jedem Tag
+  zeilen: [1]
+- id: enge-d1
+  kette: enge
+  stufe: 3
+  auchBelege: [falle-e]
+  text: Die Maus hat das Gefühl, dass ihr im Leben immer weniger Wege offenstehen.
+- id: enge-d2
+  kette: enge
+  stufe: 3
+  auchBelege: [falle-e]
+  text: Die Enge steht für ein Leben, das die Maus gefangen nimmt.
+- id: angst-b
+  kette: angst
+  stufe: 1
+  text: Am Anfang macht der Maus die Weite Angst, dann ist sie über Mauern froh.
+- id: angst-e
+  kette: angst
+  stufe: 2
+  zitat: war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah
+  zeilen: [3, 4]
+- id: angst-d1
+  kette: angst
+  stufe: 3
+  text: Die Maus sucht Halt und läuft dadurch selbst in die Enge.
+- id: angst-d2
+  kette: angst
+  stufe: 3
+  text: Die Mauern sind der Maus lieb, weil sie ihr die Angst vor der Weite nehmen.
+- id: falle-b
+  kette: falle
+  stufe: 1
+  text: Vor der Maus steht eine Falle, und dann frisst die Katze sie.
+- id: falle-e
+  kette: falle
+  stufe: 2
+  zitat: dort im Winkel steht die Falle, in die ich laufe
+  zeilen: [7]
+- id: falle-d1
+  kette: falle
+  stufe: 3
+  text: Für die Maus gibt es an dieser Stelle kein Entrinnen mehr.
+- id: falle-d2
+  kette: falle
+  stufe: 3
+  auchBelege: [enge-e]
+  text: Für die Maus ist jede Hoffnung auf Rettung vorbei.
+- id: rat-b
+  kette: rat
+  stufe: 1
+  text: Die Katze gibt der Maus einen Rat und frisst sie sofort danach.
+- id: rat-e
+  kette: rat
+  stufe: 2
+  zitat: Du musst nur die Laufrichtung ändern
+  zeilen: [8]
+- id: rat-d1
+  kette: rat
+  stufe: 3
+  text: Der Rat hilft nicht mehr und wirkt wie Spott.
+- id: rat-d2
+  kette: rat
+  stufe: 3
+  text: Der Rat der Katze klingt hilfreich und nützt doch nur ihr selbst.
+- id: h-ausweglos
+  stufe: 4
+  ketten: [enge, falle]
+  text: Die Fabel zeigt ein Leben, in dem am Ende jeder Weg ins Verderben führt.
+- id: h-selbst
+  stufe: 4
+  ketten: [angst]
+  text: Die Fabel zeigt, wie jemand aus Angst vor der Freiheit selbst in die Enge gerät.
+- id: h-rat
+  stufe: 4
+  ketten: [rat]
+  text: Die Fabel zeigt, dass gut klingende Ratschläge zu spät kommen oder täuschen können.
+- id: fehl-freunde
+  passt: false
+  fehler: ohne-grundlage
+  text: Die Maus und die Katze waren früher Freunde.
+- id: fehl-list
+  passt: false
+  fehler: ohne-grundlage
+  text: Die Maus will die Katze mit einer List überlisten.
+- id: fehl-mut
+  passt: false
+  fehler: ohne-grundlage
+  text: Die Maus ist mutig und kämpft gegen die Katze.
+- id: fehl-maus
+  passt: false
+  fehler: beleg-anderes
+  zitat: sagte die Maus
+  zeilen: [1]
+- id: fehl-eng
+  passt: false
+  fehler: hypothese-eng
+  text: Die Fabel will zeigen, dass Fallen in Zimmerecken gefährlich sind.
+- id: fehl-katze
+  passt: false
+  fehler: hypothese-eng
+  text: Die Fabel handelt davon, dass Katzen Mäuse fressen.

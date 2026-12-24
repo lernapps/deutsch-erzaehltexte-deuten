@@ -26,6 +26,7 @@ Kinder deuten Erzähltexte Stufe für Stufe: Sie bestimmen Erzählverhalten und 
 
 - Archetyp `explainer`, Format 2, `subject: deutsch`: Erklärseiten mit Übungen und eigenen Vue-Komponenten (Issue lernapps/apps#1505).
 - Einheit über zwei Stränge: Kapitel 1–4 `texte-medien`, Kapitel 5 `schreiben`; jede Seite übt nur einen Strang.
+- `scope`: ja, weil die App offene Aufgaben hat.
 - Nur Deutsch, keine Klassenstufe in Titeln und Texten (gemeinsame Regeln, Nachtrag 1).
 
 ## Notes
@@ -212,12 +213,12 @@ Nicht prüfbar: eigene Texte und Vermutungen (dafür Checkliste und Musterlösun
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Musterseite deutung/treppe mit Deutungstreppe (Kopie E21), Text Kleine Fabel an Scan geprüft, Vorschau auf work; zeigt Treppe bauen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

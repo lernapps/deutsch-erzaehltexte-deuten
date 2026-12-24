@@ -1,10 +1,12 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+subject: deutsch
+title: Erzähltexte deuten
+intro: Du beobachtest, wie erzählt wird, belegst es am Text, deutest es und prüfst deine Hypothese, bis du eine Interpretation schreiben kannst.
 languages: [de]
-chapters: [thema]
+chapters: [deutung]
+scope:
+  text: Erzähltexte deuten mit Erzählverhalten, Erzählzeit und erzählter Zeit, Deutungshypothese, Kontext und Interpretation.
+  out:
+    - Gedichte, Novellen und Dramen
+    - Stilmittel und rhetorische Figuren
