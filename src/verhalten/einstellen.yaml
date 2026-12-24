@@ -12,7 +12,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Stell dir die Erzählstimme als Kamera vor. Sie steht in der erzählten Welt. Wer die Geschichte geschrieben hat, steht draußen.
+          Stell dir die Erzählstimme als Kamera vor. Sie gehört zum Text. Wer die Geschichte geschrieben hat, steht draußen.
       - type: table
         caption: Wo die Kamera beim Erzählverhalten steht
         header: [Erzählverhalten, Bild zum Merken]
@@ -27,13 +27,13 @@ blocks:
         id: schulter-oder-stativ
         text: "Wohin gehört die Kamera? „Pia stand vor der Tür des Musikraums. Ob die anderen schon alle drinnen waren? Von innen klang ein Lachen, und Pia war sicher, dass es ihr galt.“"
         options:
-          - text: Sie schwebt über allem, denn sie weiß, was hinter der Tür geschieht.
+          - text: Sie schwebt über allem, denn sie weiß genau, was hinter der geschlossenen Tür geschieht.
             correct: false
             info: Von drinnen kommt nur ein Lachen an, und das hört auch Pia. Was dort geschieht, erfährst du nicht.
           - text: Sie sitzt auf Pias Schulter, denn du erfährst nur, was Pia hört und vermutet.
             correct: true
             info: Die Frage und die Vermutung sind Pias Gedanken. Mehr als sie weißt du nicht.
-          - text: Sie steht auf einem Stativ, denn sie zeigt Pia vor einer Tür.
+          - text: Sie steht auf einem Stativ, denn sie zeigt nur, wie Pia vor der Tür steht und wartet.
             correct: false
             info: Eine Kamera auf dem Stativ könnte Pias Frage und ihre Vermutung nicht aufnehmen.
         explanation: Entscheidend ist, wessen Wissen und wessen Gedanken der Text zeigt.
@@ -106,16 +106,16 @@ blocks:
         id: satz-dazu
         text: "Neutral erzählt ist: „Herr Sommer stellte zwei Tassen auf den Tisch und sah zur Uhr.“ Welcher zweite Satz macht daraus einen personalen Text?"
         options:
-          - text: "„Er müsste längst da sein“, sagte Herr Sommer laut in die leere Küche."
+          - text: "„Er müsste längst da sein, ich warte schon ewig“, sagte Herr Sommer in die Küche."
             correct: false
             info: Das ist wörtliche Rede. Man kann sie hören, also bleibt die Kamera außen.
-          - text: Er ahnte nicht, dass der zweite Stuhl an diesem Abend leer bleiben würde.
+          - text: Er ahnte noch nicht, dass der zweite Stuhl an diesem Abend leer bleiben würde.
             correct: false
             info: Hier weiß die Stimme mehr als Herr Sommer. Das führt zu einem anderen Verhalten.
-          - text: Dann nahm er ein Tuch vom Haken und wischte den Tisch sorgfältig ab.
+          - text: Dann nahm er ein Tuch vom Haken und wischte den ganzen Tisch sehr sorgfältig ab.
             correct: false
             info: Auch das kann man von außen sehen.
-          - text: Hatte er sich etwa im Tag geirrt?
+          - text: Hatte er sich etwa im Tag geirrt, oder war am Ende der Zug ausgefallen?
             correct: true
             info: Die Frage kommt aus seinem Kopf. Jetzt erlebst du die Lage mit ihm.
         explanation: Personal wird ein Text, wenn du Gedanken oder Wahrnehmungen einer Figur miterlebst, ohne mehr zu wissen als sie.

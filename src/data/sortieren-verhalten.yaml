@@ -72,3 +72,35 @@
       text: Er sah auf die Uhr, nahm seine Tasche und ging zur Tür.
       hinweis: Erfährst du, warum er das tut oder was er dabei fühlt?
       grenzfall: "Er-Form ist nicht auktorial: Hier siehst du nur, was der Mann tut."
+- id: wirkung
+  auftrag: Jeder Satz wirkt anders. Was erlebst du beim Lesen?
+  faecher:
+    - { id: raetseln, name: Ich muss selbst schließen }
+    - { id: miterleben, name: Ich erlebe mit der Figur }
+    - { id: vorwissen, name: Ich weiß mehr als die Figur }
+  karten:
+    - id: w-ruth-n
+      fach: raetseln
+      text: Ruth schloss die Schublade ab und steckte den Schlüssel in den Schuh.
+      hinweis: Steht hier ein Gedanke, ein Vorauswissen oder nur eine Handlung?
+    - id: w-ruth-p
+      fach: miterleben
+      text: Ruth schloss die Schublade ab. Niemand durfte den Brief je sehen, niemand!
+      hinweis: Wessen Gedanke steht im zweiten Satz?
+    - id: w-ruth-a
+      fach: vorwissen
+      text: Ruth schloss die Schublade ab, doch schon am Sonntag würde ihr Bruder den Schlüssel finden.
+      hinweis: Kann Ruth jetzt schon wissen, was am Sonntag geschieht?
+    - id: w-fenster
+      fach: raetseln
+      text: Er stand lange am Fenster und rührte sich nicht.
+      hinweis: Erfährst du, warum er dort steht?
+      grenzfall: "Er-Form heißt nicht Überblick: Du siehst nur, was der Mann tut, und musst den Grund selbst erschließen."
+    - id: w-zug
+      fach: miterleben
+      text: Noch drei Minuten! Wenn der Zug jetzt bloß nicht ohne ihn abfuhr.
+      hinweis: Wer bangt hier, und weiß die Stimme mehr als er?
+    - id: w-karte
+      fach: vorwissen
+      text: Fröhlich steckte Aylin die Karte ein, die sie später vergeblich suchen sollte.
+      hinweis: Weiß Aylin in diesem Augenblick, was mit der Karte geschieht?

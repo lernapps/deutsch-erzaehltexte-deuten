@@ -45,27 +45,53 @@ blocks:
         id: welche-wirkung
         text: "Du sollst früh wissen, dass ein Ausflug schiefgehen wird, während die Figur noch fröhlich packt. Welche Wahl passt?"
         options:
-          - text: personal, weil du dann die Vorfreude der Figur genau miterlebst
+          - text: personal, weil du dann die Vorfreude der Figur beim Packen ganz genau miterlebst
             correct: false
             info: Die Vorfreude erlebst du so mit. Aber woher sollte die Figur vom späteren Unglück wissen?
-          - text: neutral, weil die Stimme dann ohne Gefühle vom Packen berichtet
+          - text: neutral, weil die Stimme dann ganz sachlich und ohne Gefühle vom Packen berichtet
             correct: false
             info: Wer nur zeigt, was man sieht und hört, verrät nichts über das, was noch kommt.
           - text: auktorial, weil die Stimme vorausdeuten kann, was die Figur nicht weiß
             correct: true
             info: Die Vorausdeutung gibt dir Wissen, das die Figur nicht hat.
         explanation: Nur eine Stimme, die mehr weiß als die Figur, kann so vorausdeuten.
-      - type: matching
-        id: wirkung-zuordnen
+      - type: text
         text: Was erlebst du beim Lesen? Ordne jedem Satz die passende Wirkung zu.
-        pairs:
-          - left: Ruth schloss die Schublade ab und steckte den Schlüssel in den Schuh.
-            right: Ich rätsle selbst, warum sie das tut.
-          - left: Ruth schloss die Schublade ab. Niemand durfte den Brief je sehen, niemand!
-            right: Ich spüre mit ihr, wie dringend es ist.
-          - left: Ruth schloss die Schublade ab, doch schon am Sonntag würde ihr Bruder den Schlüssel finden.
-            right: Ich weiß mehr als sie und warte gespannt darauf.
-        explanation: Der erste Satz ist neutral, der zweite personal, der dritte auktorial erzählt.
+      - type: vue-component
+        id: wirkung-zuordnen
+        component: Sortieren
+        props:
+          runden: { data: sortieren-verhalten }
+          auswahl: wirkung
+          anzahl: 6
+          texte:
+            karte: Wähle für jeden Satz eine Wirkung.
+            falsch: "So viele Karten liegen noch nicht richtig: {n}. Sieh dir diese an: „{karte}“. Du hast „{gewaehlt}“ gewählt. {hinweis}"
+            unbeantwortet: Wähle erst für jeden Satz eine Wirkung.
+            grenzfall: Hier hätte man leicht danebenliegen können
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                {
+                  w-ruth-n: raetseln,
+                  w-fenster: raetseln,
+                  w-zug: miterleben,
+                  w-karte: vorwissen,
+                  w-ruth-a: vorwissen,
+                  w-ruth-p: miterleben,
+                }
+          rejected:
+            - seed: 1
+              answer:
+                {
+                  w-ruth-n: miterleben,
+                  w-fenster: raetseln,
+                  w-zug: miterleben,
+                  w-karte: vorwissen,
+                  w-ruth-a: vorwissen,
+                  w-ruth-p: miterleben,
+                }
   - type: section
     id: beobachtung
     title: Von der Erzählweise zur Beobachtung
@@ -88,15 +114,15 @@ blocks:
           - text: "In Zeile 2 steht Almas Gedanke, die Stimme erzählt also aus Alma heraus (personal)."
             correct: true
             info: Verhalten, Signal und Zeile sind genannt.
-          - text: "Alma bindet sich in Zeile 1 die Schuhe zu und will es heute schaffen."
+          - text: "In Zeile 1 bindet Alma die Schuhe zu, und in Zeile 2 will sie es heute unbedingt schaffen."
             correct: false
             info: Das erzählt nur nach. Vom Erzählverhalten steht darin nichts.
-          - text: "Weil in Zeile 1 nicht „ich“ steht, sondern „Alma“, ist der Text auktorial erzählt."
+          - text: "In Zeile 1 steht nicht „ich“, sondern „Alma“, die Stimme erzählt also von oben (auktorial)."
             correct: false
             info: Der Name zeigt nur die Erzählform. Er sagt nichts darüber, wie viel die Stimme weiß.
-          - text: "Alma ist sehr ehrgeizig, das merkt man dem ganzen Text sofort an."
+          - text: "In Zeile 2 zeigt sich, dass Alma sehr ehrgeizig ist und unbedingt gewinnen will."
             correct: false
-            info: Das deutet die Figur schon und nennt weder Erzählweise noch Zeile.
+            info: Das deutet schon die Figur und sagt nichts darüber, wie erzählt wird.
         explanation: Die Beobachtung sagt, wie erzählt wird, und zeigt, wo man das sieht.
   - type: section
     id: eigene

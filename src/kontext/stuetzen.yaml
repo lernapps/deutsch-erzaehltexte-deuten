@@ -35,21 +35,27 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: text
-        text: Du brauchst die Geschichte von der vorigen Seite. Du findest sie unter [Die Geschichte](/kontext/aussen/#text).
+      - type: vue-component
+        id: ratten-nachlesen
+        component: TextNachlesen
+        props:
+          titel: Die Geschichte zum Nachlesen aufklappen
+          text: { file: nachts-schlafen-die-ratten-doch }
+          credit: { file: nachts-schlafen-die-ratten-doch, as: credit }
+        nojs: { file: nachts-schlafen-die-ratten-doch, as: markdown }
       - type: single-choice
         id: ruine
         text: "Deutung: „Die Ruine und die ‚Schuttwüste‘ (Z. 1–3) zeigen eine zerstörte Welt.“ Welche Angabe trägt am meisten dazu bei?"
         options:
-          - text: Borchert veröffentlichte 1946 eine Sammlung von Gedichten.
+          - text: Nach 1945 waren viele Familien durch den Krieg auseinandergerissen.
             correct: false
-            info: Die Angabe stimmt, sagt aber nichts über zerstörte Städte.
-          - text: Borchert wurde in Hamburg als Sohn eines Lehrers geboren.
+            info: Die Angabe stimmt, spricht aber von Menschen und nicht von zerstörten Häusern.
+          - text: Die Trümmerliteratur klang in den frühen 1950er-Jahren wieder aus.
             correct: false
-            info: Ein Lehrer kommt zwar in der Geschichte vor. Über die Ruine sagt das nichts.
-          - text: Nach 1945 lagen viele Städte in Trümmern, und Wohnungen fehlten.
+            info: Die Angabe sagt, wann eine Richtung endete, und nichts über die Ruine.
+          - text: Als Borchert 1945 nach Hamburg zurückkam, war die Stadt stark zerstört.
             correct: true
-            info: Sie erklärt, warum eine Leserin oder ein Leser damals solche Trümmer kannte.
+            info: Sie erklärt, warum Borchert und viele, die damals lasen, solche Trümmer kannten.
         explanation: Ein passender Kontext erklärt genau das, was die Textstelle zeigt.
       - type: vue-component
         id: passt-oder-nicht
@@ -64,19 +70,32 @@ blocks:
             unbeantwortet: Entscheide bei jeder Angabe.
             grenzfall: Diese Angaben waren knifflig
         examples:
-          accepted: [{ seed: 1, answer: { h2: "ja", h5: nein, h3: nein, h4: nein } }]
-          rejected: [{ seed: 1, answer: { h2: nein, h5: nein, h3: nein, h4: nein } }]
+          accepted: [{ seed: 1, answer: { h2: "ja", h4: nein, h3: nein, h5: nein } }]
+          rejected: [{ seed: 1, answer: { h2: nein, h4: nein, h3: nein, h5: nein } }]
+      - type: matching
+        id: stelle-und-angabe
+        text: Welche Angabe erklärt welche Textstelle? Eine Angabe bleibt übrig.
+        pairs:
+          - left: „Die Schuttwüste döste.“ (Z. 3)
+            right: Nach 1945 lagen viele Städte in Trümmern.
+          - left: „Da lag ein halbes Brot.“ (Z. 51)
+            right: Nach dem Krieg war der Hunger groß.
+          - left: „Mein Bruder, der liegt nämlich da unten.“ (Z. 71–72)
+            right: Der Krieg hat viele Familien auseinandergerissen.
+        distractors:
+          - Die Trümmerliteratur klang in den frühen 1950er-Jahren aus.
+        explanation: Eine Angabe passt zu einer Stelle, wenn sie erklärt, was diese Stelle zeigt.
       - type: single-choice
         id: kaninchenfutter
         text: "Deutung: „Das grüne Kaninchenfutter, etwas grau vom Schutt (Z. 114–115), steht für Hoffnung mitten in der Zerstörung.“ Welcher Beitrag des Kontexts ist richtig beschrieben?"
         options:
-          - text: Weil nach 1945 viele Städte in Trümmern lagen, fällt etwas Grünes im Schutt besonders auf. Der Beleg bleibt die Textstelle.
+          - text: Weil nach 1945 viele Städte in Trümmern lagen, fällt etwas Grünes im Schutt auf. Ob es Hoffnung meint, zeigt der Text.
             correct: true
-            info: Der Kontext macht die Stelle verständlicher. Ob sie Hoffnung bedeutet, zeigt aber der Text.
-          - text: Der Kontext beweist, dass Grün Hoffnung bedeutet. Die Textstelle braucht man dann nicht mehr.
+            info: Der Kontext macht die Stelle verständlicher, die Deutung entscheidet sich aber am Text.
+          - text: Weil der Hunger damals groß war, steht das Futter vor allem für Nahrung. Die Farbe Grün ist deshalb nicht so wichtig.
             correct: false
-            info: Wissen über die Zeit beweist keine Deutung. Es ersetzt nie den Beleg.
-          - text: Weil 1947 viele hofften, muss das Grün in jeder Geschichte dieser Zeit Hoffnung heißen.
+            info: Hier bestimmt die Zeit, was wichtig ist. Der Text nennt die Farbe aber ausdrücklich.
+          - text: Weil Trümmerliteratur oft von Zerstörung erzählt, bleibt auch dieses Ende ohne Hoffnung. Das Grün ändert daran wenig.
             correct: false
-            info: Eine Zeit legt nicht fest, was ein Bild in einem Text bedeutet. Das Futter ist auch grau vom Schutt.
+            info: Eine Richtung legt nicht fest, wie ein einzelner Text endet. Dafür braucht es seine Zeilen.
         explanation: Kontext kann eine Stelle verständlicher machen, entschieden wird die Deutung aber am Text.

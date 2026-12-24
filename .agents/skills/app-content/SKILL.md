@@ -38,6 +38,7 @@ Komponenten in `src/components/`, Texte über Props, Daten in `src/data/`, Herku
 - `Schreibfahrplan` und Anzeige (K-01, aus `deutsch-schule-und-beruf`): `schreibformen-interpretation.yaml`.
 - `Sortieren` (E21): `sortieren-{verhalten,zeit,kontext,interpretation}.yaml`; jede Runde braucht Karten mit `grenzfall`. `Textbaukasten`: `textbausteine-verhalten.yaml`.
 - `TextReader`, `MarkingExercise` (K-16).
+- `TextNachlesen` (hier gebaut): langer Text zum Aufklappen mit Zeilennummern, auf den Kontextseiten; markiert und speichert nichts.
 
 ## Figures
 
@@ -48,7 +49,7 @@ Treppe, Kamera, Zeitstrahl und Fahrplan zeichnen die Komponenten selbst; keine B
 - Kafka, „Kleine Fabel“ (`kleine-fabel.md`): Beim Bau der Chinesischen Mauer, Berlin 1931, S. 59, Abschrift de.wikisource (gegen den Scan korrekturgelesen). Schreibung heutig, Wörter unverändert.
 - Borchert, „Nachts schlafen die Ratten doch“: zwei Abschriften verglichen, nicht an der gedruckten Ausgabe und an keinem Scan geprüft; Stand im Front Matter.
 - Kontextangaben (LeMO/hdg.de, Wikipedia): Links auf den Seiten.
-- Eigene Texte (`unser-zelt.md`, `zeit-der-sprung.md`, alle Szenen): CC BY 4.0, im Front Matter als `CC-BY-4.0`.
+- Eigene Texte (`unser-zelt.md`, `der-schal.md`, `zeit-der-sprung.md`, `zeit-das-fahrrad.md`, alle Szenen): CC BY 4.0, im Front Matter als `CC-BY-4.0`.
 
 ## Adding a chapter or round
 
@@ -63,3 +64,7 @@ Treppe, Kamera, Zeitstrahl und Fahrplan zeichnen die Komponenten selbst; keine B
 - Ein Werkzeug erscheint erst auf der Seite, die es einführt. Komponenten speichern nichts.
 - Ein `: ` oder ein Komma in ungequoteten YAML-Flow-Texten bricht den Build („is not a language code“): Texte quoten.
 - `ordering`-Einträge kurz halten; bei 360 px bricht die Vorlage lange Wörter.
+- Die richtige Antwort ist nicht die längste oder die einzige mit Begründung; Ablenker sind plausibel (zu eng, falscher Schluss), nicht albern.
+- Kein Wort einer Angabe oder Karte verrät allein das Fach (etwa ein Autorenname, „hatte“): Gegenkarten einbauen.
+- Zitierte Verben stehen im Deutungstext im Präsens; Zitate passen grammatisch in den Satz (Regelwerk § 76, § 78, § 79).
+- Jede Übung zu einem Text zeigt ihn oder lässt ihn aufklappen.

@@ -69,7 +69,7 @@ blocks:
               3. Sonst: Die Stimme zeigt nur, was man sehen und hören kann. Dann ist es **neutral**.
       - type: text
         text: |
-          Personales Erzählen braucht nicht immer „dachte“ oder „fühlte“. Manchmal steht der Gedanke einfach da, als käme er gerade aus dem Kopf der Figur: „Nicht schon wieder!“ Das nennt man **erlebte Rede**.
+          Personales Erzählen braucht nicht immer „dachte“ oder „fühlte“. Manchmal steht der Gedanke einfach da, als käme er gerade aus dem Kopf der Figur: „Hoffentlich war der Lehrer nicht sauer!“ Das nennt man **erlebte Rede**.
 
           Nachlesen: [Erzählperspektive (Wikipedia)](https://de.wikipedia.org/wiki/Erzählperspektive).
   - type: section
@@ -101,12 +101,12 @@ blocks:
         id: er-form-falle
         text: "Im Text steht: „Finn trat ans Fenster. Hoffentlich kam Oma bald!“ Mila sagt: „Da steht kein ich, also ist es auktorial.“ Was stimmt?"
         options:
-          - text: Mila hat recht, denn wer in der Er-Form erzählt, steht über allem.
+          - text: Mila hat recht, denn wer in der Er-Form erzählt, steht über den Figuren und weiß alles.
             correct: false
             info: Die Er-Form sagt nur, dass nicht „ich“ erzählt wird. Über das Wissen der Stimme sagt sie nichts.
-          - text: Mila irrt, denn der Text ist neutral, weil Oma noch nicht da ist.
+          - text: Mila irrt, denn der Text ist neutral, weil er nur zeigt, wie Finn ans Fenster tritt.
             correct: false
-            info: Wer anwesend ist, entscheidet nichts. Lies den zweiten Satz und frag, wer da hofft.
+            info: Das gilt für den ersten Satz. Lies auch den zweiten und frag, wer da hofft.
           - text: Mila irrt, denn der zweite Satz ist Finns Hoffnung, also erzählt der Text hier personal.
             correct: true
             info: Die Hoffnung steht als erlebte Rede da, und du weißt nicht mehr als Finn.
@@ -119,6 +119,7 @@ blocks:
         props:
           runden: { data: sortieren-verhalten }
           bausteine: { data: textbausteine-verhalten }
+          auswahl: signale
           anzahl: 6
           texte:
             karte: Wähle für jeden Ausschnitt das Erzählverhalten.
@@ -152,13 +153,13 @@ blocks:
         id: auktorial-finden
         text: "Welche Sätze zeigen ein auktoriales Erzählverhalten? Wähle alle aus."
         options:
-          - text: Frau Aydin öffnete den Briefkasten und zog drei Umschläge heraus.
+          - text: Frau Aydin öffnete den Briefkasten, zog drei Umschläge heraus und drehte sie um.
             correct: false
             info: Das kann man von außen sehen. Die Stimme weiß und wertet hier nichts darüber hinaus.
           - text: Frau Aydin öffnete den Briefkasten, und das sollte sie noch bereuen.
             correct: true
             info: "Die Stimme deutet voraus: Sie weiß, was später geschieht."
-          - text: Frau Aydin öffnete den Briefkasten. Bitte keine Rechnung, nicht heute!
+          - text: Frau Aydin öffnete den Briefkasten. Bitte bloß keine Rechnung, nicht ausgerechnet heute!
             correct: false
             info: Der zweite Satz ist Frau Aydins Wunsch in diesem Augenblick.
           - text: Frau Aydin öffnete den Briefkasten, neugierig wie alle Menschen, die auf gute Post hoffen.

@@ -37,7 +37,7 @@ blocks:
               category: Vorausdeutung
               passages:
                 - "Noch ahnte sie nicht, dass sie im nächsten Sommer jeden Tag von ganz oben springen würde."
-            - task: Markiere die Stelle, an der Erzählzeit und erzählte Zeit etwa gleich sind.
+            - task: Markiere das Gespräch, bei dem Erzählzeit und erzählte Zeit etwa gleich sind.
               category: Zeitdeckung
               passages:
                 - "„Na los!“, rief Kai. „Gleich“, sagte Lina."
@@ -45,23 +45,45 @@ blocks:
         examples:
           accepted: [{ seed: 1, answer: [{ "from": 51, "to": 105 }] }]
           rejected: [{ seed: 1, answer: [{ "from": 0, "to": 5 }] }]
-      - type: single-choice
-        id: sprung-zeit
-        text: Wie viel erzählte Zeit steckt in den Zeilen 4 und 5, und wie viel Erzählzeit brauchen sie?
-        options:
-          - text: Viel erzählte Zeit, viel Erzählzeit
-            correct: false
-            info: Es sind nur zwei Zeilen. Sie zu lesen dauert wenige Sekunden.
-          - text: Wenig erzählte Zeit, viel Erzählzeit
-            correct: false
-            info: Juni bis August sind drei Monate, das ist nicht wenig.
-          - text: Viel erzählte Zeit, wenig Erzählzeit
-            correct: true
-            info: Drei Monate stehen in zwei Zeilen. Das ist Zeitraffung.
-          - text: Wenig erzählte Zeit, wenig Erzählzeit
-            correct: false
-            info: Drei Monate vergehen in diesen Zeilen.
-        explanation: Die Rückblende rafft zugleich. Rückblende und Raffung sind also zwei verschiedene Dinge, die zusammen vorkommen können.
+      - type: ordering
+        id: sprung-folge
+        text: Bringe in die Reihenfolge, in der es in Linas Geschichte geschieht. Beginne mit dem Frühesten.
+        items:
+          - Lina traut sich zum ersten Mal auf das Einmeterbrett.
+          - Lina übt wochenlang vom Dreier.
+          - Lina übt vom Fünfer.
+          - Kai ruft ihr von unten zu.
+          - Ihre Zehen verlassen die Kante.
+          - Das Wasser schlägt über ihr zusammen.
+          - Lina springt täglich von ganz oben.
+        explanation: Die Geschichte beginnt auf dem Turm, holt den Sommer in einer Rückblende nach und deutet am Ende auf das nächste Jahr voraus.
+      - type: vue-component
+        id: sprung-tempo
+        component: Sortieren
+        props:
+          runden: { data: sortieren-zeit }
+          auswahl: sprungtext
+          anzahl: 5
+          texte:
+            karte: Wie ist das Tempo an jeder Stelle?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Stelle an: {karte} – „{gewaehlt}“ passt hier nicht. {hinweis}"
+            unbeantwortet: Ordne jede Stelle zu.
+            grenzfall: Gut gelöst. Diese Stellen waren knifflig
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer: { "s4": "dehnung", "s3": "deckung", "s1": "raffung", "s5": "dehnung", "s2": "deckung" },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer: { "s4": "deckung", "s3": "deckung", "s1": "raffung", "s5": "dehnung", "s2": "deckung" },
+              },
+            ]
   - type: section
     id: vermutung
     title: Wozu das Tempo?
@@ -69,9 +91,8 @@ blocks:
       - type: open-task
         id: tempo-wirkung
         task: |
-          Der Sprung selbst dauert nur etwa anderthalb Sekunden, der Text braucht dafür mehrere Zeilen. **Vermute**, warum
-          die Geschichte hier so langsam erzählt. Nenne mindestens eine Textstelle mit Zeile und sage in zwei bis vier
-          Sätzen, was die Dehnung bei dir bewirkt.
+          Such die Stelle, an der die Geschichte am langsamsten erzählt. **Vermute**, warum sie das gerade dort tut. Nenne
+          mindestens ein Zitat mit Zeile und sage in zwei bis vier Sätzen, was dieses Tempo bei dir bewirkt.
         points:
           - {
               text: "Du nennst das Tempo beim Namen (Zeitdehnung) und vergleichst beide Zeiten.",

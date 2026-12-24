@@ -49,7 +49,7 @@ blocks:
           die Checkliste unter der Aufgabe.
       - type: single-choice
         id: absatz-ueberarbeiten
-        text: "Vor dem Abgeben prüfst du diesen Absatz: „Die Maus sah Mauern und war froh. Sie sagte, sie sei „glücklich“ (Z. 3) gewesen.“ Was ändert die Überarbeitung?"
+        text: "Vor dem Abgeben prüfst du diesen Absatz: „Die Maus sah Mauern und war froh. Sie sagte, sie sei ‚glücklich‘ (Z. 3) gewesen.“ Was ändert die Überarbeitung?"
         options:
           - text: Die Verben kommen ins Präsens, und es fehlt noch die Deutung.
             correct: true
@@ -178,6 +178,15 @@ blocks:
         text: |
           Schreib deine Interpretation zu „Unser Zelt“. Du darfst andere Stellen und eine andere Hypothese wählen als in
           der Treppe. Es gibt nicht nur eine richtige Deutung, aber jede braucht einen Beleg.
+      - type: table
+        caption: Satzanfänge, wenn du nicht weiterweißt
+        header: [Teil, So kannst du anfangen]
+        rows:
+          - ["**Einleitung**", "In der Erzählung „…“ (Jahr) geht es um … Die Erzählung zeigt, dass …"]
+          - ["**Absatz**", "Zu Beginn … Im Text heißt es „…“ (Z. …). Das zeigt, dass …"]
+          - ["**Schluss**", "Die Hypothese hält (nicht), weil … Ich finde den Text …, weil …"]
+      - type: text
+        text: Tipp für den Start. Schreib zuerst nur einen Absatz und prüf ihn. Dann folgen Einleitung, zweiter Absatz und Schluss.
       - type: open-task
         id: eigene-interpretation
         task: |
@@ -201,11 +210,11 @@ blocks:
           Freundin Mira schreiben möchte. Die Erzählung zeigt, wie viel Mut der erste Schritt nach einer Trennung kosten
           kann.
 
-          **Hauptteil, Absatz 1:** Zu Beginn tippt Lena eine Frage und löscht sie wieder: Sie „las den Satz dreimal und
-          löschte ihn wieder“ (Z. 3). Das zeigt, dass ihr der erste Schritt schwerfällt, vielleicht weil sie nicht weiß,
-          wie Mira antwortet.
+          **Hauptteil, Absatz 1:** Zu Beginn tippt Lena eine Frage an Mira. Sie liest den Satz „dreimal“ und löscht ihn
+          wieder (Z. 3). Das zeigt, dass ihr der erste Schritt schwerfällt, vielleicht weil sie nicht weiß, wie Mira
+          antwortet.
 
-          **Hauptteil, Absatz 2:** Lena wischt das Foto ab und „stellte es etwas weiter nach vorn“ (Z. 5). Damit holt sie
+          **Hauptteil, Absatz 2:** Lena wischt das Foto ab und stellt es „etwas weiter nach vorn“ (Z. 5). Damit holt sie
           die alte Nähe hervor. Deshalb wagt sie einen zweiten Versuch.
 
           **Schluss:** Die Hypothese hält, denn Lena schickt die Nachricht nicht sofort ab, löscht sie aber auch nicht

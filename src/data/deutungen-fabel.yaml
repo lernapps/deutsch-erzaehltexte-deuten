@@ -85,7 +85,7 @@
 - id: h-rat
   stufe: 4
   ketten: [rat]
-  text: Die Fabel zeigt, dass gut klingende Ratschläge zu spät kommen oder täuschen können.
+  text: Die Fabel zeigt, dass für jemanden in der Enge auch ein gut klingender Rat keinen Ausweg mehr schafft.
 - id: fehl-freunde
   passt: false
   fehler: ohne-grundlage
@@ -106,11 +106,11 @@
 - id: fehl-eng
   passt: false
   fehler: hypothese-eng
-  text: Die Fabel will zeigen, dass Fallen in Zimmerecken gefährlich sind.
+  text: Die Fabel zeigt, dass man sich über Mauern rechts und links sehr freuen kann.
 - id: fehl-katze
   passt: false
   fehler: hypothese-eng
-  text: Die Fabel handelt davon, dass Katzen Mäuse fressen.
+  text: Die Fabel zeigt, dass man sich in einer breiten, offenen Welt ängstigen kann.
 # Belege für „Hypothese prüfen“ (ohne Kette: beim Bauen kommen sie nicht vor).
 - id: breit-e
   stufe: 2

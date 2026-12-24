@@ -16,8 +16,8 @@ blocks:
           Ich kann einen Erzähltext mit seiner **Entstehungszeit** und mit dem **Leben** seiner Autorin oder seines Autors
           in Beziehung setzen.
 
-          Bisher kamen alle Belege aus dem Text. Jetzt kommt eine Säule daneben: Wissen von außen, der **Kontext**. Er
-          hilft dir zu verstehen, warum eine Stelle so wirkt. Er ersetzt aber nie die Stelle im Text.
+          Neben die Belege aus dem Text kommt Wissen von außen, der **Kontext**. Er hilft dir zu verstehen, warum eine
+          Stelle so wirkt.
       - type: table
         caption: Welche Arten von Kontext gibt es?
         header: [Art, Frage]
@@ -27,20 +27,20 @@ blocks:
           - ["**Leben**", "Was weiß man über die Autorin oder den Autor?"]
       - type: definition
         term: Kontext
-        explanation: Wissen von außen, das zu einem Text gehört, zum Beispiel zur Entstehungszeit, zur Epoche oder zum Leben der Autorin oder des Autors. Er kann eine Deutung stützen, ersetzt aber keinen Beleg.
+        explanation: Wissen von außen zum Text, etwa zur Entstehungszeit, zur Epoche oder zum Leben. Er kann eine Deutung stützen, ersetzt aber keinen Beleg.
       - type: example
         title: Der typische Fehler
         blocks:
           - type: text
             text: |
-              „Der Autor war im Krieg, also war auch der Erzähler im Krieg.“ Der **Erzähler** gehört zur erzählten Welt, die
-              **Autorin** oder der **Autor** lebt in unserer Welt. Was im Leben geschah, muss nicht in der Geschichte stehen.
+              „Der Autor war im Krieg, also war auch der Erzähler im Krieg.“ Der **Erzähler** gehört zum Text, die
+              **Autorin** oder der **Autor** lebt in unserer Welt.
   - type: section
     id: text
     title: Die Geschichte
     blocks:
       - type: text
-        text: Lies zuerst die Geschichte, ohne Wissen über den Autor.
+        text: Lies zuerst die Geschichte, ohne Wissen über den Autor. Borchert setzt bei wörtlicher Rede keine Anführungszeichen.
       - type: vue-component
         id: ratten-lesen
         component: TextReader
@@ -60,11 +60,15 @@ blocks:
       - type: text
         text: |
           **Leben:** Wolfgang Borchert wurde am 20. Mai 1921 in Hamburg geboren, als einziges Kind eines
-          Volksschullehrers und einer Autorin, die in Mundart schrieb. Er schrieb früh Gedichte, lernte Buchhändler und Schauspieler. 1941 wurde er zum Kriegsdienst eingezogen. Er wurde verwundet, war krank und saß mehrmals im
-          Gefängnis, auch wegen seiner Äußerungen. 1945 floh er aus französischer Gefangenschaft und kam schwer krank nach
-          Hamburg zurück. Er starb am 20. November 1947 in Basel.
+          Volksschullehrers und einer Mundartautorin. Er schrieb früh Gedichte, begann eine
+          Buchhändlerlehre, brach sie ab und wurde Schauspieler. 1941 wurde er zum Kriegsdienst eingezogen. Er wurde
+          verwundet, war krank und saß mehrmals im Gefängnis, auch wegen seiner Äußerungen. 1945 floh er aus
+          französischer Gefangenschaft und kam schwer krank nach Hamburg zurück. Er starb am 20. November 1947 in Basel.
           ([LeMO, Biografie Wolfgang Borchert](https://www.hdg.de/lemo/biografie/wolfgang-borchert),
           [Wikipedia, Wolfgang Borchert](https://de.wikipedia.org/wiki/Wolfgang_Borchert))
+
+          Hamburg war seit 1943 durch Luftangriffe stark zerstört
+          ([Wikipedia, Operation Gomorrha](https://de.wikipedia.org/wiki/Operation_Gomorrha)).
 
           **Entstehungszeit:** Die Geschichte entstand im Januar 1947 und erschien im selben Jahr in dem Buch „An diesem
           Dienstag“ ([Wikipedia, Nachts schlafen die Ratten doch](https://de.wikipedia.org/wiki/Nachts_schlafen_die_Ratten_doch)).
@@ -113,13 +117,13 @@ blocks:
         id: fehlt-was
         text: "Jemand begründet: „Jürgen wacht, weil der Krieg viele Familien zerrissen hat.“ Was fehlt, damit die Begründung trägt?"
         options:
-          - text: Der Geburtsort des Autors.
+          - text: Eine zweite Angabe, die den Krieg und seine Folgen noch genauer beschreibt.
             correct: false
-            info: Wo Borchert geboren ist, sagt nichts darüber, warum Jürgen wacht.
-          - text: Eine genaue Jahreszahl zum Kriegsende.
+            info: Mehr Wissen von außen zeigt noch immer nichts am Text.
+          - text: Eine Angabe zum Leben des Autors, die zu Jürgens Alter und Lage passt.
             correct: false
-            info: Die Zahl macht den Kontext genauer, zeigt aber nichts am Text.
-          - text: Eine Textstelle, die zeigt, was Jürgen tut und warum.
+            info: Das Leben des Autors sagt nichts darüber, was die Figur tut.
+          - text: Eine Textstelle, die zeigt, was Jürgen tut und warum er es überhaupt tut.
             correct: true
             info: Der Kontext kann erklären, aber erst eine Stelle zeigt, was die Figur tut.
         explanation: Kontext steht neben dem Beleg und ersetzt ihn nie.

@@ -56,15 +56,15 @@ blocks:
         id: hypothese-waehlen
         text: Welche Hypothese lässt sich mit allen Teilen der Fabel vereinbaren, mit der Weite, den Mauern, der Falle und dem Rat?
         options:
-          - text: Die Fabel zeigt, dass Katzen gern gute Ratschläge geben.
+          - text: Die Fabel zeigt, wie jemand durch einen guten Rat doch noch aus einer engen Lage herausfindet.
             correct: false
-            info: Sie erklärt nur den Schluss. Weite, Mauern und Falle kommen darin nicht vor.
-          - text: Die Fabel zeigt, wie jemand in immer engere Grenzen gerät und am Ende keinen Ausweg hat.
+            info: Ein Rat kommt in Zeile 8 vor. In Zeile 9 frisst die Katze die Maus aber.
+          - text: Die Fabel zeigt, wie jemand in immer engere Grenzen gerät und am Ende keinen Ausweg mehr hat.
             correct: true
             info: Die Zeilen 1, 5, 7 und 9 passen dazu. Kein Beleg spricht dagegen.
-          - text: Die Fabel zeigt, wie jemand durch die Mauern endlich in Sicherheit ist.
+          - text: Die Fabel zeigt, wie jemand die offene Weite fürchtet und hinter Mauern endlich sicher ist.
             correct: false
-            info: Die Zeilen 3 und 4 klingen danach. Die Zeilen 7 bis 9 widersprechen aber.
+            info: Die Zeilen 2 bis 4 klingen danach. Die Zeilen 7 bis 9 widersprechen aber.
         explanation: Eine Hypothese gilt für den ganzen Text. Sie darf keiner Stelle widersprechen und muss mehr als eine erklären.
         hint: Prüfe jeden Satz zuerst am Ende der Fabel.
   - type: section
@@ -156,13 +156,13 @@ blocks:
         id: hypothese-aendern
         text: "Die Hypothese „Die Mauern retten die Maus.“ wird durch Zeile 9 widerlegt. Welche Änderung passt am besten zum Text?"
         options:
-          - text: Die Mauern sind der Maus zuerst lieb, werden aber am Ende zur Falle.
+          - text: Die Mauern geben der Maus zuerst Halt, werden für sie aber am Ende zur Falle.
             correct: true
             info: Die Freude in den Zeilen 3 und 4 bleibt, und das Ende in den Zeilen 7 bis 9 passt auch.
-          - text: Die Mauern retten die Maus, weil die Katze zu spät kommt.
+          - text: Die Mauern geben der Maus Halt, deshalb ist sie am Ende vor der Katze sicher.
             correct: false
-            info: In Zeile 9 frisst die Katze die Maus. Die Katze kommt also nicht zu spät.
-          - text: Die Katze frisst die Maus.
+            info: Der Halt passt zu den Zeilen 3 und 4. In Zeile 9 ist die Maus aber nicht sicher.
+          - text: Die Mauern sind von Anfang an eine Falle, denn die Maus fürchtet sie sofort.
             correct: false
-            info: Das erzählt nur nach, was geschieht. Es ist keine Deutung der Fabel.
+            info: Das Ende passt. In Zeile 3 ist die Maus aber glücklich, als sie die Mauern sieht.
         explanation: Eine geänderte Hypothese nimmt die Gegenstelle auf und bleibt trotzdem eine Deutung.

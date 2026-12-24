@@ -99,8 +99,8 @@
 - id: fehl-essen
   passt: false
   fehler: hypothese-eng
-  text: Die Erzählung zeigt, dass Essen kalt wird, wenn man trödelt.
+  text: Die Erzählung zeigt, dass Lena abends nicht gleich zum Essen kommt.
 - id: fehl-foto
   passt: false
   fehler: hypothese-eng
-  text: Die Erzählung handelt davon, dass Fotos verstauben.
+  text: Die Erzählung handelt davon, dass Lena ein altes Foto abwischt.

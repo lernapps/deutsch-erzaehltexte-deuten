@@ -122,12 +122,15 @@ blocks:
             ]
           - [
               "**Weglassen** zeigst du mit […], den Sinn änderst du nicht",
-              "Die Katze rät: „Du musst nur die Laufrichtung […]“ (Z. 8).",
+              "Die Katze rät: „Du musst […] die Laufrichtung ändern“ (Z. 8).",
             ]
-          - ["**Eigene Änderung** an der Wortform in [eckigen Klammern]", "Die Maus läuft in „die[se] Falle“ (Z. 7)."]
+          - [
+              "**Eigene Änderung** an der Wortform in [eckigen Klammern]",
+              "Die Maus sagt, dass sie „schon im letzten Zimmer [ist]“ (Z. 6).",
+            ]
       - type: single-choice
         id: zitat-wortlaut
-        text: Welcher Satz zitiert die Zeile 9 („sagte die Katze und fraß sie.“) richtig?
+        text: Welcher Satz zitiert die Zeile 9 („sagte die Katze und fraß sie“) richtig?
         options:
           - text: "Am Ende „frisst die Katze sie“ (Z. 9)."
             correct: false
@@ -135,10 +138,10 @@ blocks:
           - text: Am Ende heißt es von der Katze, dass sie „fraß sie“ (Z. 9).
             correct: false
             info: Der Satz ergibt grammatisch keinen Sinn, denn „dass sie fraß sie“ ist nicht richtig.
-          - text: "Der letzte Satz endet damit, dass die Katze die Maus „fraß“ (Z. 9)."
+          - text: "Die Fabel endet mit den Worten „sagte die Katze und fraß sie“ (Z. 9)."
             correct: true
-            info: "„fraß“ steht so im Text und passt in deinen Satz."
-          - text: "Der letzte Satz endet damit, dass die Katze die Maus „fraß.“ (Z. 9)"
+            info: Die Wörter stehen so im Text, und der Punkt folgt nach der Klammer.
+          - text: "Die Fabel endet mit den Worten „sagte die Katze und fraß sie.“ (Z. 9)"
             correct: false
             info: Der Punkt gehört hinter die Klammer, nicht vor das schließende Anführungszeichen.
         explanation: Das Zitat ist wortgetreu, passt in den Satz, und der Punkt steht nach der Zeilenangabe.
@@ -161,18 +164,18 @@ blocks:
         explanation: Weggelassenes zeigt […], und der Sinn darf sich nicht ändern.
       - type: single-choice
         id: zitat-grammatik
-        text: "Die Stelle heißt: „die Welt wird enger mit jedem Tag“ (Z. 1). Welcher Satz baut sie grammatisch richtig ein?"
+        text: "Die Stelle heißt: „dort im Winkel steht die Falle“ (Z. 7). Welcher Satz baut sie grammatisch richtig ein?"
         options:
-          - text: "Die Maus klagt darüber, dass „die Welt […] enger mit jedem Tag“ wird (Z. 1)."
-            correct: true
-            info: Das Verb „wird“ steht am Ende, und das Zitat passt in den Nebensatz.
-          - text: "Die Maus klagt darüber, dass „die Welt wird enger mit jedem Tag“ (Z. 1)."
+          - text: "Die Maus erkennt, dass „dort im Winkel steht die Falle“ (Z. 7)."
             correct: false
             info: Nach „dass“ steht das Verb am Ende. So ist der Satz falsch gebaut.
-          - text: "Die Maus klagt über „die Welt wird enger“ (Z. 1)."
+          - text: "Die Maus erkennt, dass „dort im Winkel die Falle“ steht (Z. 7)."
             correct: false
-            info: Nach „über“ fehlt ein passendes Nomen. Der Satz ist nicht richtig gebaut.
-          - text: "Die Maus klagt darüber, dass „die Welt enger mit jedem Tag“ wird (Z. 1)."
+            info: Im Zitat fehlt „steht“, und kein Zeichen zeigt das.
+          - text: "Die Maus erkennt, dass „dort im Winkel […] die Falle“ steht (Z. 7)."
+            correct: true
+            info: Das Weggelassene ist markiert, und das Verb steht am Ende des Nebensatzes.
+          - text: "Die Maus warnt vor „dort im Winkel steht die Falle“ (Z. 7)."
             correct: false
-            info: Zwischen „Welt“ und „enger“ fehlt „wird“, und kein Zeichen zeigt das.
+            info: Nach „vor“ fehlt ein passendes Nomen. Der Satz ist nicht richtig gebaut.
         explanation: Passt dein Satz nicht zum Zitat, stellst du ihn um oder lässt ein Wort mit […] weg und setzt es selbst.

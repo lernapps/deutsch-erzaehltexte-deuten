@@ -31,13 +31,13 @@ blocks:
         id: ganzer-text
         text: Welcher Satz besteht die erste Probe und ist eine Hypothese zum ganzen Text?
         options:
-          - text: In der Ecke des letzten Zimmers steht eine Falle.
+          - text: Die Fabel zeigt, wie sich eine Maus über zwei Mauern in der Ferne freuen kann.
             correct: false
-            info: Das beschreibt eine einzelne Stelle und deutet nichts.
-          - text: Die Maus läuft und läuft, und am Ende frisst die Katze sie.
+            info: Das gilt nur für die Zeilen 3 und 4. Weite, Falle und Ende fehlen.
+          - text: Die Fabel zeigt, wie eine Maus durch Zimmer läuft und dann von der Katze gefressen wird.
             correct: false
-            info: Das erzählt nach, was passiert, und sagt nicht, was es bedeutet.
-          - text: Die Fabel zeigt, wie eng eine Welt werden kann, in der man zuerst Halt gesucht hat.
+            info: Das erzählt nur nach, was passiert, und sagt nicht, was es bedeutet.
+          - text: Die Fabel zeigt, wie eng eine Welt werden kann, in der man zuerst nur Halt gesucht hat.
             correct: true
             info: Der Satz verbindet Weite, Mauern und Ende und deutet sie.
         explanation: Eine Hypothese gilt für alle Teile des Textes und sagt, was sie bedeuten.
@@ -52,7 +52,7 @@ blocks:
               category: Beleg
               passages: ["Zuerst war sie so breit, dass ich Angst hatte"]
               share: 0.5
-            - task: "Deutung: „Die Mauern nehmen der Maus diese Unsicherheit, wenigstens am Anfang.“ Markiere die Stelle, die das belegt."
+            - task: "Deutung: „Die Mauern nehmen der Maus die Angst vor der weiten Welt, wenigstens am Anfang.“ Markiere die Stelle, die das belegt."
               category: Beleg
               passages: ["war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah"]
               share: 0.5
@@ -71,13 +71,13 @@ blocks:
         id: begruendung
         text: "Deutung: „Die Maus sucht Halt und läuft dadurch selbst in die Enge.“ Welche Begründung zeigt, dass der Beleg die Deutung trägt?"
         options:
-          - text: In Zeile 7 steht eine Falle. Fallen sind gefährlich.
+          - text: In Zeile 7 steht die Falle, in die die Maus läuft. Deshalb hat sie von Anfang an die Enge gesucht und nichts anderes gewollt.
             correct: false
-            info: Das sagt etwas über Fallen, aber nichts darüber, was die Maus sucht.
-          - text: In Zeile 8 sagt die Katze „Du musst nur die Laufrichtung ändern“, deshalb sucht die Maus Halt.
+            info: Die Stelle gibt es. Sie sagt aber nichts darüber, was die Maus von Anfang an wollte.
+          - text: In den Zeilen 5 und 6 eilen die Mauern schnell aufeinander zu. Deshalb kommt die Enge von außen, und die Maus sucht keinen Halt.
             correct: false
-            info: Der Rat kommt von der Katze. Er zeigt nicht, was die Maus sucht.
-          - text: In den Zeilen 2 bis 4 hat die Maus Angst vor der Weite und ist froh über Mauern. Darum läuft sie freiwillig dorthin, wo es eng wird.
+            info: Die Begründung führt zu einer anderen Deutung. Den gesuchten Halt trägt sie nicht.
+          - text: In den Zeilen 2 bis 4 fürchtet die Maus die Weite und freut sich über Mauern. Deshalb läuft sie selbst dorthin, wo es eng wird.
             correct: true
             info: Die Begründung verbindet das Zitierte mit der Deutung. Angst und Freude erklären das Weiterlaufen.
         explanation: Eine Begründung sagt, warum die Stelle zur Deutung passt, und nennt nicht nur eine Zeile.
@@ -110,11 +110,19 @@ blocks:
           Zwei Beispiele, beide am Text vertretbar. Deine Hypothese darf ganz anders lauten: Prüfe nur, ob deine Belege
           sie tragen.
 
-          **A:** „Die Maus gerät aus Angst vor der Freiheit selbst in die Enge.“ Kette 1: „Zuerst war sie so breit, dass ich
-          Angst hatte“ (Z. 2), weil die Weite für die Maus beunruhigend ist. Kette 2: Die Freude über die Mauern (Z. 3–4)
-          zeigt, dass sie Halt sucht, weil sie von der Weite befreit sein will.
+          **A:** „Die Maus gerät aus Angst vor der Freiheit selbst in die Enge.“
 
-          **B:** „Die Maus hat keine Chance, weil sich die Welt gegen sie zusammenzieht.“ Kette 1: „diese langen Mauern
-          eilen so schnell aufeinander zu“ (Z. 5), weil die Mauern sich bewegen und nicht die Maus sie baut. Kette 2: „sagte
-          die Katze und fraß sie“ (Z. 9), weil auch der Ausweg, den die Katze nennt, nichts mehr rettet.
+          Kette 1: Die Maus fürchtet sich in der offenen Welt (Beobachtung). „Zuerst war sie so breit, dass ich Angst hatte“
+          (Z. 2). Die Weite beunruhigt sie (Deutung), weil sie selbst von Angst spricht.
+
+          Kette 2: Die Maus freut sich über Mauern (Beobachtung). Sie „war glücklich, dass ich endlich rechts und links in
+          der Ferne Mauern sah“ (Z. 3–4). Sie sucht Halt (Deutung), weil gerade die Grenze sie froh macht.
+
+          **B:** „Die Maus hat keine Chance, weil sich die Welt gegen sie zusammenzieht.“
+
+          Kette 1: Die Mauern rücken zusammen (Beobachtung): „diese langen Mauern eilen so schnell aufeinander zu“ (Z. 5).
+          Die Enge kommt von außen (Deutung), weil die Mauern sich bewegen.
+
+          Kette 2: Nach dem Rat wird die Maus gefressen (Beobachtung): „sagte die Katze und fraß sie“ (Z. 9). Es gibt keine
+          Rettung (Deutung), weil auch der Ausweg, den die Katze nennt, nichts mehr nützt.
         hint: Entscheide zuerst, was dich am meisten beschäftigt, die Angst, die Mauern oder das Ende. Suche dann die Stelle.

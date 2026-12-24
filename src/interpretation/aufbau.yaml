@@ -32,16 +32,37 @@ blocks:
         blocks:
           - type: text
             text: "Schreibe im **Präsens**: „Die Maus sucht Halt“, nicht „Die Maus suchte Halt“. Der Text ist immer noch so, wie du ihn liest."
+          - type: text
+            text: "Im Basissatz steht das **Erscheinungsjahr**. Die „Kleine Fabel“ ist um 1920 entstanden und 1931 erschienen, also steht dort 1931."
+  - type: section
+    id: schal
+    title: Bauteile ordnen
+    blocks:
+      - type: text
+        text: "Lies zuerst die Geschichte „Der Schal“. Sie ist für diese App geschrieben, Autorin und Figuren sind erfunden."
+      # reading-text
+      - type: vue-component
+        id: schal-lesen
+        component: TextReader
+        props:
+          id: der-schal
+          name: Der Schal
+          text: { file: der-schal }
+          credit: { file: der-schal, as: credit }
+          categories:
+            - { id: beleg, name: Beleg }
+          numberEvery: 1
+        nojs: { file: der-schal }
       - type: ordering
         id: teile-ordnen
         text: Diese Sätze aus einer Interpretation zu „Der Schal“ sind durcheinander. Ordne sie nach dem Bauplan.
         items:
-          - „Der Schal“ (2024) ist eine Kurzgeschichte von Ina Holm über einen Abschied.
-          - Die Geschichte zeigt, dass Erinnerung trösten kann.
-          - Zu Beginn trägt Jonas den Schal im Sommer (vgl. Z. 2).
-          - "Am Ende legt er ihn nie mehr ab (vgl. Z. 9): Er hält an ihr fest."
-          - Die Hypothese hält. Ich finde das Ende berührend.
-        explanation: Basissatz und Hypothese bilden die Einleitung, dann folgt der Hauptteil in der Reihenfolge der Stellen, zuletzt der Schluss.
+          - "„Der Schal“ (2026) ist eine Kurzgeschichte von Ina Holm über das Vermissen."
+          - Die Geschichte zeigt, dass ein Geschenk Halt geben kann.
+          - Jonas trägt den Schal noch im Juni (vgl. Z. 2). Er will Nele nah sein.
+          - Auch ohne ihren Geruch räumt er ihn nicht weg (vgl. Z. 7). Er hält an ihr fest.
+          - Der Schal gibt Jonas also Halt. Ich finde das fein erzählt.
+        explanation: Basissatz und Hypothese bilden die Einleitung. Der Hauptteil folgt den Stellen im Text, der Schluss prüft die Hypothese und wertet.
   - type: section
     id: beispiel
     title: Ein Beispiel
@@ -53,11 +74,11 @@ blocks:
         blocks:
           - type: text
             text: |
-              **Einleitung:** In der Fabel „Kleine Fabel“ von Franz Kafka (1931 erschienen) geht es um eine Maus, deren
+              **Einleitung:** In der Fabel „Kleine Fabel“ von Franz Kafka (1931) geht es um eine Maus, deren
               Welt immer enger wird. Die Fabel zeigt, wie jemand aus Angst vor der Weite selbst in die Enge gerät.
 
-              **Hauptteil:** Zu Beginn ist die Maus froh über die Mauern. Sie „war glücklich“ (Z. 3), endlich Mauern zu
-              sehen. Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht.
+              **Hauptteil:** Zu Beginn ist die Maus froh über die Mauern. Sie sagt, sie sei „glücklich“ gewesen (Z. 3), als sie
+              endlich Mauern sah. Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht.
 
               **Schluss:** Die Hypothese hält, denn die Mauern führen die Maus in die Falle. Ich finde das Ende hart,
               weil es keinen Ausweg lässt.
@@ -70,39 +91,39 @@ blocks:
     title: Übung
     blocks:
       - type: single-choice
-        id: schluss-waehlen
-        text: Welcher Satz gehört in den Schluss einer Interpretation zu „Der Schal“?
-        options:
-          - text: In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied.
-            correct: false
-            info: Das ist der Basissatz. Er steht ganz am Anfang.
-          - text: Jonas trägt den Schal auch im Sommer (vgl. Z. 2), das zeigt, wie sehr er seine Schwester vermisst.
-            correct: false
-            info: Das ist ein Absatz aus dem Hauptteil mit Stelle und Deutung.
-          - text: Die Hypothese lässt sich halten, weil auch die letzte Zeile Trost zeigt; ich halte die Geschichte für gelungen.
-            correct: true
-            info: Hier wird die Hypothese geprüft und der Text bewertet.
-          - text: Jonas zieht den Schal an und geht in die Schule, wo ihn alle fragen.
-            correct: false
-            info: Das erzählt nur nach.
-        explanation: Im Schluss prüfst du die Hypothese und bewertest den Text. Neue Belege kommen nicht mehr dazu.
-      - type: single-choice
         id: einleitung-waehlen
-        text: Welche Einleitung zu „Der Schal“ ist vollständig?
+        text: "Ein Entwurf zu „Der Schal“: „In der Kurzgeschichte ‚Der Schal‘ (2026) von Ina Holm geht es um einen Jungen, der seine Schwester vermisst. Die Geschichte zeigt, dass Jonas den Schal noch im Juni trägt.“ Was muss besser werden?"
         options:
-          - text: In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied. Die Geschichte zeigt, dass Erinnerungen Trost geben.
+          - text: Im Basissatz fehlt die Textsorte.
+            correct: false
+            info: Die Textsorte steht da, es ist die „Kurzgeschichte“.
+          - text: Im Basissatz fehlt das Thema.
+            correct: false
+            info: Das Thema steht da, ein Junge vermisst seine Schwester.
+          - text: Der zweite Satz ist keine Hypothese, er nennt nur eine Einzelheit.
             correct: true
-            info: Basissatz mit allen Angaben und eine Hypothese.
-          - text: In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied. Jonas hat eine Schwester und eine Katze.
+            info: Eine Hypothese sagt, worum es im ganzen Text geht.
+          - text: Im Basissatz fehlt das Erscheinungsjahr.
             correct: false
-            info: Der zweite Satz ist eine Einzelheit, keine Hypothese über den ganzen Text.
-          - text: "„Der Schal“ ist eine schöne Geschichte. Die Geschichte zeigt, dass Erinnerungen Trost geben."
+            info: Das Jahr steht in der Klammer hinter dem Titel.
+        explanation: Die Einleitung braucht einen vollständigen Basissatz und eine Hypothese zum ganzen Text.
+      - type: single-choice
+        id: schluss-waehlen
+        text: "Ein Schluss zu „Der Schal“: „Die Hypothese hält, denn Jonas legt den Schal bis zu Neles Rückkehr nicht ab (vgl. Z. 9). Das Geschenk gibt ihm also Halt.“ Was fehlt?"
+        options:
+          - text: Die Prüfung der Hypothese fehlt.
             correct: false
-            info: Es gibt eine Hypothese, aber kein Basissatz mit Autorin, Textsorte und Jahr.
-          - text: In „Der Schal“ von Ina Holm nimmt Jonas Abschied. Die Geschichte zeigt, dass Erinnerungen Trost geben.
+            info: Der erste Satz sagt, dass die Hypothese hält, und begründet es.
+          - text: Die Bewertung des Textes fehlt.
+            correct: true
+            info: Nirgends steht, wie du den Text findest und warum.
+          - text: Die Begründung mit einer Textstelle fehlt.
             correct: false
-            info: Im Basissatz fehlen Textsorte und Erscheinungsjahr.
-        explanation: Die Einleitung braucht beides, den Basissatz und die Hypothese.
+            info: Der erste Satz nennt Zeile 9.
+          - text: Der Basissatz fehlt am Anfang des Schlusses.
+            correct: false
+            info: Der Basissatz steht nur in der Einleitung.
+        explanation: Im Schluss prüfst du die Hypothese und bewertest den Text.
   - type: section
     id: fahrplan
     title: Der Schreibfahrplan

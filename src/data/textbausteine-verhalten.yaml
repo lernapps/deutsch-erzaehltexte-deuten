@@ -15,7 +15,8 @@
   hinweis: Kann jemand, der mitten im Geschehen steckt, das wissen?
 - runde: signale
   fach: personal
-  saetze: ["{a} spürte, wie {b}. Hoffentlich sah das keiner!", "{a} spürte, wie {b}. Was, wenn das jetzt schiefging?"]
+  saetze:
+    ["{a} spürte, wie {b}. Hoffentlich merkte das keiner!", "{a} spürte, wie {b}. Was, wenn das jetzt schiefging?"]
   woerter:
     a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
     b:

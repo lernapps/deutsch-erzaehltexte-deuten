@@ -12,41 +12,42 @@ blocks:
     title: Außer der Reihe
     blocks:
       - type: text
-        text: |
-          Nach dieser Seite kannst du sagen: **Ich kann erkennen, wo ein Text zurück- oder vorausspringt.**
-
-          Das Geschehen hat eine Reihenfolge: erst Samen kaufen, dann säen, dann ernten. Der Text darf sie beim Erzählen
-          ändern. Deshalb gibt es zwei Reihenfolgen, die du vergleichen musst.
+        text: "Nach dieser Seite kannst du sagen: **Ich kann erkennen, wo ein Text zurück- oder vorausspringt.**"
+      - type: table
+        caption: In welcher Reihenfolge geschieht es, und in welcher wird erzählt?
+        header: [Erzählt als, Satz, Geschehen als]
+        rows:
+          - ["1.", "Mira schloss die Tür auf.", "2."]
+          - ["2.", "Am Morgen hatte sie den Schlüssel im Topf versteckt.", "1."]
+          - ["3.", "Sie trat in den Flur.", "3."]
       - type: definition
         term: Rückblende
-        explanation: Der Text springt zurück und holt nach, was früher geschehen ist. Im Präteritum-Text steht sie oft im Plusquamperfekt, zum Beispiel „Sie hatte Samen gekauft“.
+        explanation: Der Text springt zurück und holt Früheres nach, oft im Plusquamperfekt („Sie hatte … versteckt“).
       - type: definition
         term: Vorausdeutung
-        explanation: Der Text weist auf etwas hin, das erst später geschieht, zum Beispiel „Noch ahnte sie nicht, dass …“ oder „Er sollte es bereuen“.
-      - type: example
-        title: Ein Beispiel
+        explanation: Der Text weist auf Späteres hin, zum Beispiel „Noch ahnte sie nicht …“ oder „Er sollte es bereuen“.
+      - type: note
+        title: Figuren dürfen reden
         blocks:
           - type: text
-            text: |
-              1. „Mira schloss die Tür auf.“
-              2. „Am Morgen hatte sie den Schlüssel im Blumentopf versteckt.“
-              3. „Sie trat in den dunklen Flur.“
-
-              Der Text erzählt 1, 2, 3. Geschehen ist zuerst 2 (am Morgen), dann 1, dann 3. Satz 2 ist eine **Rückblende**.
+            text: "„Morgen fahre ich weg“, sagte Ali. Das ist **kein** Zeitsprung: Die Erzählstimme bleibt im Jetzt, nur die Figur spricht über später."
       - type: single-choice
         id: rueckblende-finden
-        text: "Ein Text erzählt nacheinander: (1) „Ben öffnete den Brief.“ (2) „Vor einer Woche hatte er auf die Zusage gehofft.“ (3) „Jetzt las er das erste Wort.“ Was geschah zuerst?"
+        text: "Drei Sätze: (1) „Mira schloss die Tür auf.“ (2) … (3) „Sie trat in den dunklen Flur.“ Welcher Satz macht an der Stelle von (2) eine Rückblende daraus?"
         options:
-          - text: Satz 1, weil er zuerst erzählt wird
+          - text: "„Ich hatte hier oben schon das Licht angemacht“, rief ihr Bruder von der Treppe."
             correct: false
-            info: Die Reihenfolge im Text ist nicht immer die Reihenfolge im Geschehen. Achte auf „vor einer Woche“.
-          - text: Satz 2, weil er eine Woche zurückliegt
+            info: Der Bruder spricht über früher. Die Erzählstimme selbst bleibt an der Tür.
+          - text: Auf dieser Stufe weinte sie damals, als der Umzugswagen für immer abfuhr.
             correct: true
-            info: "„Vor einer Woche hatte …“ holt etwas Früheres nach."
-          - text: Satz 3, weil „jetzt“ den Anfang meint
+            info: „Damals“ führt die Erzählstimme zurück in eine frühere Zeit, auch ohne „hatte“.
+          - text: Gleich wollte sie sich in der Küche einen heißen Tee mit Honig kochen.
             correct: false
-            info: „Jetzt“ ist der Punkt, an dem die Geschichte gerade steht, nicht der Anfang.
-        explanation: Satz 2 ist eine Rückblende. Er steht im Text in der Mitte, geschah aber vor allem anderen.
+            info: Das ist ein Plan in diesem Moment. Erzählt wird nichts Früheres.
+          - text: Noch ahnte sie nicht, wer in der Dunkelheit schon auf sie wartete.
+            correct: false
+            info: Dieser Satz schaut nach vorn, nicht zurück.
+        explanation: Eine Rückblende holt in der Erzählstimme etwas Früheres nach.
   - type: section
     id: sortieren
     title: Sprung oder nicht
@@ -69,7 +70,7 @@ blocks:
               {
                 seed: 1,
                 answer:
-                  { "ke2": "keins", "vd3": "voraus", "rb2": "rueck", "vd1": "voraus", "ke3": "keins", "rb3": "rueck" },
+                  { "vd1": "voraus", "rb2": "rueck", "ke2": "keins", "ke3": "keins", "vd4": "voraus", "rb4": "rueck" },
               },
             ]
           rejected:
@@ -77,9 +78,33 @@ blocks:
               {
                 seed: 1,
                 answer:
-                  { "ke2": "voraus", "vd3": "voraus", "rb2": "rueck", "vd1": "voraus", "ke3": "keins", "rb3": "rueck" },
+                  { "vd1": "rueck", "rb2": "rueck", "ke2": "keins", "ke3": "keins", "vd4": "voraus", "rb4": "rueck" },
               },
             ]
+  - type: section
+    id: markieren
+    title: Sprünge im Text finden
+    blocks:
+      - type: vue-component
+        id: spruenge-markieren
+        component: MarkingExercise
+        props:
+          text: { file: zeit-das-fahrrad }
+          credit: { file: zeit-das-fahrrad, as: credit }
+          tasks:
+            - task: Markiere jede Rückblende.
+              category: Rückblende
+              passages:
+                - "Vor zwei Jahren hatte ihm sein Opa gezeigt, wie man sie auflegt."
+                - "Damals, in der Garage, roch alles nach Öl, und Opa pfiff dabei."
+            - task: Markiere die Vorausdeutung.
+              category: Vorausdeutung
+              passages:
+                - "Er sollte das alte noch viele Jahre fahren."
+        nojs: { file: zeit-das-fahrrad }
+        examples:
+          accepted: [{ seed: 1, answer: [{ "from": 13, "to": 24 }, { "from": 48, "to": 59 }] }]
+          rejected: [{ seed: 1, answer: [{ "from": 25, "to": 36 }] }]
   - type: section
     id: strahl
     title: Auf den Zeitstrahl

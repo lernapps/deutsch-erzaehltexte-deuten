@@ -30,5 +30,5 @@ blocks:
         info: Dass er zählt, sagt nicht, dass er nichts abgeben will.
       - text: Ole ist kurzsichtig.
         correct: false
-        info: Er schiebt die Brille hoch, aber daraus folgt keine Eigenschaft seiner Figur, die das Zählen erklärt.
+        info: Kurzsichtig ist keine Charaktereigenschaft, und das Nachzählen belegt es nicht.
     explanation: Die Eigenschaft muss zu dem passen, was die Stelle zeigt, hier das Nachzählen.

@@ -28,16 +28,12 @@ blocks:
     title: Die Geschichte
     blocks:
       - type: vue-component
-        id: ratten-lesen
-        component: TextReader
+        id: ratten-nachlesen
+        component: TextNachlesen
         props:
-          id: ratten
-          name: Nachts schlafen die Ratten doch
+          titel: Die Geschichte zum Nachlesen aufklappen
           text: { file: nachts-schlafen-die-ratten-doch }
           credit: { file: nachts-schlafen-die-ratten-doch, as: credit }
-          categories:
-            - { id: beleg, name: Beleg }
-            - { id: beobachtung, name: Beobachtung }
         nojs: { file: nachts-schlafen-die-ratten-doch, as: markdown }
   - type: section
     id: uebung
@@ -68,7 +64,7 @@ blocks:
           - text: 1947 war die Not groß, also wollten alle Figuren Hoffnung.
             correct: false
             info: Die Zeit allein sagt nicht, was diese Figur tut. Es fehlt eine Zeile.
-          - text: Der Mann verspricht, Jürgen abzuholen, und vielleicht ein Kaninchen mitzubringen (Z. 90–92).
+          - text: Der Mann verspricht, Jürgen abzuholen und vielleicht ein Kaninchen mitzubringen (Z. 90–92).
             correct: true
             info: Das steht im Text, und das Versprechen zeigt, dass er Jürgen etwas in Aussicht stellt.
         explanation: Die Begründung nennt eine Stelle und sagt, was sie mit der Deutung zu tun hat.
@@ -115,7 +111,7 @@ blocks:
           Zwei Beispiele. Beide sind vertretbar, und deine Deutung darf ganz anders sein.
 
           **A:** „Die Geschichte zeigt, wie ein Fremder einem Kind wieder etwas Hoffnung gibt.“ Beleg: „Nachts schlafen
-          die Ratten doch.“ (Z. 84), weil er Jürgen erlaubt, die Wache zu unterbrechen. Kontext: Nach dem Krieg lebten viele
+          die Ratten doch“ (Z. 84), weil er Jürgen erlaubt, die Wache zu unterbrechen. Kontext: Nach dem Krieg lebten viele
           in Trümmern (Entstehungszeit). Das macht verständlich, warum ein Versprechen so viel bedeutet.
 
           **B:** „Die Geschichte zeigt, dass Trost in einer zerstörten Welt nur mit einer Ausrede möglich ist.“ Beleg:
