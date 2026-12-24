@@ -1,0 +1,141 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Stell die Kamera ein
+description: In Szenen das Erzählverhalten bestimmen und zu einer Einstellung die passende Fassung wählen.
+competencies: [erzaehlverhalten]
+scope: |
+  Die Erzähler-Kamera hat den Regler Erzählverhalten mit den Stufen auktorial, personal und neutral und den Regler
+  Erzählform mit Ich und Er/Sie. Das Signal im Text entscheidet.
+blocks:
+  - type: section
+    id: kamera
+    title: Die Kamera bekommt einen Regler
+    blocks:
+      - type: text
+        text: |
+          Stell dir die Erzählstimme als Kamera vor. Sie gehört zum Text. Wer die Geschichte geschrieben hat, steht draußen.
+      - type: table
+        caption: Wo die Kamera beim Erzählverhalten steht
+        header: [Erzählverhalten, Bild zum Merken]
+        rows:
+          - [auktorial, "Die Kamera schwebt über allem. Sie sieht auch, was kommt, und hat eine Sprecherstimme."]
+          - [
+              personal,
+              "Die Kamera sitzt auf der Schulter einer Figur. Sie weiß nur, was diese wahrnimmt, denkt und fühlt.",
+            ]
+          - [neutral, "Die Kamera steht auf einem Stativ. Sie nimmt Bild und Ton auf und schweigt."]
+      - type: single-choice
+        id: schulter-oder-stativ
+        text: "Wohin gehört die Kamera? „Pia stand vor der Tür des Musikraums. Ob die anderen schon alle drinnen waren? Von innen klang ein Lachen, und Pia war sicher, dass es ihr galt.“"
+        options:
+          - text: Sie schwebt über allem, denn sie weiß genau, was hinter der geschlossenen Tür geschieht.
+            correct: false
+            info: Von drinnen kommt nur ein Lachen an, und das hört auch Pia. Was dort geschieht, erfährst du nicht.
+          - text: Sie sitzt auf Pias Schulter, denn du erfährst nur, was Pia hört und vermutet.
+            correct: true
+            info: Die Frage und die Vermutung sind Pias Gedanken. Mehr als sie weißt du nicht.
+          - text: Sie steht auf einem Stativ, denn sie zeigt nur, wie Pia vor der Tür steht und wartet.
+            correct: false
+            info: Eine Kamera auf dem Stativ könnte Pias Frage und ihre Vermutung nicht aufnehmen.
+        explanation: Entscheidend ist, wessen Wissen und wessen Gedanken der Text zeigt.
+  - type: section
+    id: einstellen
+    title: Erst ein Regler, dann zwei
+    blocks:
+      - type: text
+        text: Lies die Szene und stell die Kamera ein. Die Nummern am Text helfen dir, eine Stelle wiederzufinden.
+      - type: vue-component
+        id: ein-regler
+        component: ErzaehlerKamera
+        props:
+          regler: { data: regler }
+          szenen: { data: szenen }
+          modus: bestimmen
+          fragen: verhalten
+          texte: &texte
+            bestimmen: Lies die Szene. Stell die Kamera passend ein.
+            waehlen: Die Regler stehen fest. Wähle die Fassung, die zu dieser Kamera passt.
+            fassung: "Fassung {n}"
+            falschBestimmen: "Der Regler {regler} passt noch nicht: „{gewaehlt}“. {hinweis}"
+            falschWaehlen: "Diese Fassung passt nicht zum Regler {regler}. {hinweis}"
+            weitere: "Insgesamt passen {n} Regler noch nicht."
+            unbeantwortet: Stell alle Regler ein.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                verhalten: auktorial
+          rejected:
+            - seed: 1
+              answer:
+                verhalten: nicht-auktorial
+      - type: text
+        text: Jetzt bestimmst du Erzählform und Erzählverhalten getrennt. Denk daran, dass die Er-Form nichts über das Verhalten sagt.
+      - type: vue-component
+        id: zwei-regler
+        component: ErzaehlerKamera
+        props:
+          regler: { data: regler }
+          szenen: { data: szenen }
+          modus: bestimmen
+          fragen: "form,verhalten"
+          texte:
+            bestimmen: Lies die Szene. Stell beide Regler ein.
+            waehlen: Die Regler stehen fest. Wähle die Fassung, die zu dieser Kamera passt.
+            fassung: "Fassung {n}"
+            falschBestimmen: "Der Regler {regler} passt noch nicht: „{gewaehlt}“. Die Form sagt, wer erzählt. Das Verhalten sagt, wie viel diese Stimme weiß und ob sie sich einmischt. {hinweis}"
+            falschWaehlen: "Diese Fassung passt nicht zum Regler {regler}. {hinweis}"
+            weitere: "Insgesamt passen {n} Regler noch nicht."
+            unbeantwortet: Stell beide Regler ein.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                form: ich
+                verhalten: auktorial
+          rejected:
+            - seed: 1
+              answer:
+                form: nicht-ich
+                verhalten: auktorial
+  - type: section
+    id: waehlen
+    title: Umgekehrt
+    blocks:
+      - type: text
+        text: Jetzt steht die Kamera schon. Drei Fassungen derselben Szene stehen darunter. Nur eine passt.
+      - type: vue-component
+        id: fassung-waehlen
+        component: ErzaehlerKamera
+        props:
+          regler: { data: regler }
+          szenen: { data: szenen }
+          modus: waehlen
+          fragen: verhalten
+          auswahl: "kuchen,haltestelle,nachricht"
+          texte: *texte
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                fassung: er-personal
+          rejected:
+            - seed: 1
+              answer:
+                fassung: er-auktorial
+      - type: single-choice
+        id: satz-dazu
+        text: "Neutral erzählt ist: „Herr Sommer stellte zwei Tassen auf den Tisch und sah zur Uhr.“ Welcher zweite Satz macht daraus einen personalen Text?"
+        options:
+          - text: "„Er müsste längst da sein, ich warte schon ewig“, sagte Herr Sommer in die Küche."
+            correct: false
+            info: Das ist wörtliche Rede. Man kann sie hören, also bleibt die Kamera außen.
+          - text: Er ahnte noch nicht, dass der zweite Stuhl an diesem Abend leer bleiben würde.
+            correct: false
+            info: Hier weiß die Stimme mehr als Herr Sommer. Das führt zu einem anderen Verhalten.
+          - text: Dann nahm er ein Tuch vom Haken und wischte den ganzen Tisch sehr sorgfältig ab.
+            correct: false
+            info: Auch das kann man von außen sehen.
+          - text: Hatte er sich etwa im Tag geirrt, oder war am Ende der Zug ausgefallen?
+            correct: true
+            info: Die Frage kommt aus seinem Kopf. Jetzt erlebst du die Lage mit ihm.
+        explanation: Personal wird ein Text, wenn du Gedanken oder Wahrnehmungen einer Figur miterlebst, ohne mehr zu wissen als sie.

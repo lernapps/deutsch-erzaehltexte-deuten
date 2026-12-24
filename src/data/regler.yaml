@@ -1,0 +1,13 @@
+# Die Regler der Erzähler-Kamera (K-08). Ein Block zeigt nur die Regler, die er in `fragen` nennt. Die Regler für das Tempo stehen in
+# regler-tempo.yaml.
+- id: form
+  name: Erzählform
+  stufen:
+    - { id: ich, wort: Ich }
+    - { id: er, wort: Er/Sie }
+- id: verhalten
+  name: Erzählverhalten
+  stufen:
+    - { id: auktorial, wort: auktorial }
+    - { id: personal, wort: personal }
+    - { id: neutral, wort: neutral }

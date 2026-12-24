@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Ich-Erzähler oder Er- bzw. Sie-Erzähler."
+recap: deutsch/erzaehlform
+recapTitles: { deutsch/erzaehlform: Erzählform }
+scope: |
+  Wiederholung: Die Erzählform sagt, wer erzählt: ein Ich-Erzähler oder ein Er- bzw. Sie-Erzähler. Ein „ich“ in
+  wörtlicher Rede macht noch keinen Ich-Erzähler. Der Erzähler ist nicht dasselbe wie die Autorin oder der Autor.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann bestimmen, ob ein Ich-Erzähler oder ein Er- bzw. Sie-Erzähler erzählt, und die Wirkung beschreiben.
+
+      So findest du die **Erzählform**: Lass in Gedanken alles weg, was in Anführungszeichen steht. Heißt die Hauptfigur in den übrigen Sätzen „ich“, ist es die Ich-Form. Heißt sie „er“, „sie“ oder beim Namen, ist es die Er-/Sie-Form.
+  - type: table
+    caption: Dieselbe Sekunde in zwei Erzählformen
+    header: [Erzählform, Satz, Wirkung]
+    rows:
+      - [Ich-Form, Ich drückte auf die Klingel und wartete., "Die Figur erzählt selbst. Das wirkt oft nah."]
+      - [
+          Er-/Sie-Form,
+          Maja drückte auf die Klingel und wartete.,
+          "Eine Erzählstimme nennt die Figur. Wie nah du ihr bist, sagt die Form allein noch nicht.",
+        ]
+  - type: single-choice
+    id: rede-ich
+    text: "„Ich komme gleich“, rief Ben und suchte weiter nach seinem Schlüssel. In welcher Erzählform steht der Satz?"
+    options:
+      - text: Ich-Form, denn das erste Wort in den Anführungszeichen heißt ganz deutlich „Ich“.
+        correct: false
+        info: Dieses „Ich“ steht in wörtlicher Rede. Es gehört zu dem, was Ben ruft.
+      - text: Er-/Sie-Form, denn außerhalb der Anführungszeichen wird von Ben erzählt.
+        correct: true
+        info: "Außerhalb der wörtlichen Rede heißt die Figur „Ben“."
+      - text: Ich-Form, denn Ben spricht in diesem Satz über sich selbst und darüber, was er tut.
+        correct: false
+        info: Figuren sprechen oft über sich selbst. Für die Erzählform zählt nur, was außerhalb der Rede steht.
+    explanation: Für die Erzählform zählen nur die Sätze außerhalb der wörtlichen Rede.

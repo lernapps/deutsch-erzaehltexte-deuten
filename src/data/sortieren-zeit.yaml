@@ -1,0 +1,208 @@
+# Sortier-Runden zum Kapitel Zeit, für diese App geschrieben (CC BY 4.0).
+- id: tempo
+  auftrag: Jede Karte ist eine Stelle aus einer Geschichte. Wie geht der Text mit der Zeit um?
+  faecher:
+    - { id: raffung, name: Zeitraffung }
+    - { id: deckung, name: Zeitdeckung }
+    - { id: dehnung, name: Zeitdehnung }
+  karten:
+    - id: r1
+      fach: raffung
+      text: "Sieben Jahre lang trug der Briefträger dieselben Schuhe."
+      hinweis: "Wie lange dauern sieben Jahre, und wie lange liest du den Satz?"
+    - id: r2
+      fach: raffung
+      text: "Im Laufe des Nachmittags füllte sich der Keller mit Wasser."
+      hinweis: "Wie viel Zeit vergeht in diesem einen Satz?"
+    - id: r3
+      fach: raffung
+      text: "Jeden Morgen fütterte sie die Krähen, bis eines Tages hundert kamen."
+      hinweis: "Achte auf „jeden Morgen“ und „eines Tages“."
+    - id: r4
+      fach: raffung
+      text: "Jeden Abend nahm er sich vor, den Brief auf dem Küchentisch endlich zu öffnen, und erst im Oktober tat er es."
+      hinweis: "Achte auf „jeden Abend“ und „erst im Oktober“."
+      grenzfall: "Der Satz ist lang, trotzdem vergeht in der Geschichte viel mehr Zeit, als du zum Lesen brauchst."
+    - id: k1
+      fach: deckung
+      text: "„Wo warst du?“, fragte er. „Beim Bäcker“, sagte sie."
+      hinweis: "Wie lange dauert das Gespräch, und wie lange das Lesen?"
+    - id: k2
+      fach: deckung
+      text: "Sie klopfte dreimal, wartete kurz und klopfte noch einmal."
+      hinweis: "Spiel die Handlung mit und lies dabei."
+    - id: k3
+      fach: deckung
+      text: "Er zählte laut: „Eins, zwei, drei, vier, fünf.“"
+      hinweis: "Zähl selbst mit und vergleiche mit dem Lesen."
+    - id: d1
+      fach: dehnung
+      text: "Die Tasse kippte, und während der Kaffee noch in der Luft stand, dachte sie an das weiße Tischtuch, an die Gäste und an die Uhr."
+      hinweis: "Wie lange braucht Kaffee zum Fallen, und wie lange liest du?"
+    - id: d2
+      fach: dehnung
+      text: "In diesem einen Atemzug sah er die Küche, den Garten seiner Kindheit, den Hund von damals und das Gesicht seiner Schwester."
+      hinweis: Wie lange dauert ein Atemzug?
+      grenzfall: Es geht um viele Erinnerungen aus Jahren, erzählt wird aber ein einziger Atemzug. Deshalb Zeitdehnung.
+    - id: d3
+      fach: dehnung
+      text: "Ein Finger bewegte sich. Dann die Kuppe, dann das erste Glied, so langsam, dass sie jede Falte sah, und noch immer war die Sekunde nicht vorbei."
+      hinweis: "Achte auf den letzten Teil des Satzes."
+- id: sprung
+  auftrag: Jede Karte ist ein Satz mitten aus einer Geschichte, die im Präteritum erzählt wird. Springt der Text in der Zeit?
+  faecher:
+    - { id: rueck, name: Rückblende }
+    - { id: voraus, name: Vorausdeutung }
+    - { id: keins, name: kein Zeitsprung }
+  karten:
+    - id: rb1
+      fach: rueck
+      text: "Vor drei Jahren hatte er das Meer zum ersten Mal gesehen."
+      hinweis: "Achte auf „hatte … gesehen“ und „vor drei Jahren“."
+    - id: rb2
+      fach: rueck
+      text: "Als Kind war sie einmal in diesen Brunnen gefallen."
+      hinweis: "Von wann ist hier die Rede, verglichen mit dem Jetzt der Geschichte?"
+    - id: rb3
+      fach: rueck
+      text: "Den Schlüssel hatte sie schon am Morgen versteckt."
+      hinweis: "Achte auf die Verbform."
+    - id: vd1
+      fach: voraus
+      text: "Noch ahnte niemand, dass dieser Brief alles ändern würde."
+      hinweis: "Wer weiß hier schon mehr als die Figuren? Achte auf „würde“."
+    - id: vd2
+      fach: voraus
+      text: "Später sollte er diesen Tag den schlimmsten seines Lebens nennen."
+      hinweis: "Achte auf „später sollte“."
+    - id: vd3
+      fach: voraus
+      text: "Sie sollte den Hund nie wiedersehen."
+      hinweis: "Achte auf „sollte … nie“: Wer weiß das schon?"
+    - id: ke1
+      fach: keins
+      text: "Dann nahm er den Mantel vom Haken und ging hinaus."
+      hinweis: "„Dann“ heißt: Es geht der Reihe nach weiter."
+    - id: ke2
+      fach: keins
+      text: "Kurz darauf klingelte es an der Tür."
+      hinweis: "Folgt das einfach auf das Vorige?"
+    - id: ke3
+      fach: keins
+      text: "„Morgen kaufe ich ein neues Rad“, sagte er und goss den Tee ein."
+      hinweis: Springt die Erzählstimme selbst, oder spricht eine Figur über ihren Plan?
+      grenzfall: Eine Figur redet über morgen, die Geschichte bleibt aber im Jetzt der Szene. Das ist kein Zeitsprung des Erzählens.
+    - id: ke4
+      fach: keins
+      text: "„Ich hatte das Spiel doch längst gewonnen!“, rief Tim und warf die Karten hin."
+      hinweis: "Wer sagt hier „hatte“: die Erzählstimme oder eine Figur?"
+      grenzfall: "Das Plusquamperfekt steht in wörtlicher Rede. Die Erzählstimme selbst bleibt bei Tim, der die Karten hinwirft."
+    - id: ke5
+      fach: keins
+      text: "Er würde jetzt gern mitkommen, aber er blieb an der Tür stehen."
+      hinweis: "Geht es bei „würde gern“ um etwas Späteres oder um einen Wunsch in diesem Moment?"
+      grenzfall: "„Würde gern“ drückt einen Wunsch aus. Der Text kündigt nichts an, was später geschieht."
+    - id: rb4
+      fach: rueck
+      text: "Damals, mit fünf, hielt sie zum ersten Mal einen Frosch in der Hand."
+      hinweis: "Achte auf „damals, mit fünf“. Von wann wird erzählt?"
+      grenzfall: "Auch ohne „hatte“ kann ein Satz zurückspringen: „Damals“ und das Alter zeigen es."
+    - id: vd4
+      fach: voraus
+      text: "Dieser Nachmittag war der letzte, an dem die drei zusammen lachten."
+      hinweis: "Kann jemand an diesem Nachmittag schon wissen, dass es der letzte ist?"
+      grenzfall: "Auch ohne „würde“: Die Erzählstimme weiß hier schon, was später kommt."
+- id: uhren
+  auftrag: Jede Karte beschreibt eine Stelle aus einer Geschichte. Lies beide Uhren ab.
+  faecher:
+    - { id: vk, name: "viel erzählte Zeit, kurze Erzählzeit" }
+    - { id: wl, name: "wenig erzählte Zeit, lange Erzählzeit" }
+    - { id: vl, name: "viel erzählte Zeit, lange Erzählzeit" }
+    - { id: wk, name: "wenig erzählte Zeit, kurze Erzählzeit" }
+  karten:
+    - id: u1
+      fach: vk
+      text: "In zwei Zeilen erzählt der Text, wie eine Stadt in zweihundert Jahren wächst."
+      hinweis: "Wie lange dauert es in der Geschichte, und wie lange liest du zwei Zeilen?"
+    - id: u2
+      fach: wl
+      text: "Fünf Seiten lang überlegt eine Torfrau, während der Ball auf sie zufliegt."
+      hinweis: "Wie lange fliegt ein Ball, und wie lange liest du fünf Seiten?"
+    - id: u3
+      fach: vl
+      text: "Ein Roman begleitet eine Familie auf 600 Seiten durch achtzig Jahre."
+      hinweis: "Lies beide Angaben getrennt: die Jahre und die Seiten."
+    - id: u4
+      fach: wk
+      text: "„Da!“, rief er und zeigte auf den Vogel. Mehr steht über diesen Augenblick nicht im Text."
+      hinweis: "Wie lange dauert der Ausruf, und wie viel Text ist es?"
+    - id: u5
+      fach: vk
+      text: "„Drei Winter vergingen.“ Dann beginnt das nächste Kapitel."
+      hinweis: "Zähl die Wörter und vergleiche mit der Zeit, die vergeht."
+      grenzfall: "Drei Wörter genügen für drei Jahre."
+    - id: u6
+      fach: wl
+      text: "Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht."
+      hinweis: "Wie lange dauert ein Niesen?"
+    - id: u7
+      fach: vk
+      text: "Ein Satz nennt, dass ein Großvater sein ganzes Leben lang im selben Haus wohnte."
+      hinweis: "Wie lang ist ein Leben, und wie lang ein Satz?"
+    - id: u8
+      fach: wl
+      text: "Drei Seiten lang zögert ein Mädchen, bevor es auf den Klingelknopf drückt."
+      hinweis: "Wie lange dauert das Zögern wohl, und wie lange liest du drei Seiten?"
+    - id: u9
+      fach: vl
+      text: "Ein dickes Buch erzählt auf 900 Seiten vom Bau eines Doms über hundert Jahre."
+      hinweis: "Lies beide Angaben getrennt: die Jahre und die Seiten."
+    - id: u10
+      fach: wk
+      text: "„Halt!“ Ein einziges Wort, dann endet das Kapitel."
+      hinweis: "Wie lange dauert der Ruf, und wie viel Text ist es?"
+- id: sprungtext
+  auftrag: Diese Sätze stehen in „Der Sprung“. Wie geht die Geschichte an jeder Stelle mit der Zeit um?
+  faecher:
+    - { id: raffung, name: Zeitraffung }
+    - { id: deckung, name: Zeitdeckung }
+    - { id: dehnung, name: Zeitdehnung }
+  karten:
+    - id: s1
+      fach: raffung
+      text: "Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer."
+      hinweis: "Wie viele Wochen stecken in diesem einen Satz?"
+    - id: s2
+      fach: deckung
+      text: "„Na los!“, rief Kai. „Gleich“, sagte Lina."
+      hinweis: "Sprich beide Sätze und vergleiche mit dem Lesen."
+    - id: s3
+      fach: deckung
+      text: "Jetzt beugte sie die Knie."
+      hinweis: "Beug selbst die Knie und lies dabei den Satz."
+      grenzfall: "Auch ohne wörtliche Rede: Eine kurze Handlung, knapp erzählt, ist Zeitdeckung."
+    - id: s4
+      fach: dehnung
+      text: "Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte. (Sie ist dabei noch in der Luft.)"
+      hinweis: "Wie viel Zeit hat man mitten in einem Sprung, und wie lange liest du die Gedanken?"
+    - id: s5
+      fach: dehnung
+      text: "Ihre Zehen lösten sich von der Kante, eine nach der anderen."
+      hinweis: "Die Zehen lösen sich mitten im Absprung. Was dauert länger, das Loslösen oder das Lesen?"
+      grenzfall: "Für sich allein könnte man auch an Zeitdeckung denken. Hier wird aber jeder Zeh einzeln erzählt, obwohl beim Springen alle fast gleichzeitig abheben."
+    - id: s6
+      fach: dehnung
+      text: "Und noch immer war sie nicht auf der Höhe des Fünfers."
+      hinweis: "Wie lange dauert der Fall bis dorthin, und wie viel wurde davor schon erzählt?"
+    - id: s7
+      fach: dehnung
+      text: "Eine Mücke schien neben ihr in der Luft stillzustehen."
+      hinweis: "Was passiert mit der Zeit, wenn sogar eine Mücke stillzustehen scheint?"
+    - id: s8
+      fach: deckung
+      text: "Sie sprang."
+      hinweis: "Wie lange dauert der Absprung, und wie lange die zwei Wörter?"
+    - id: s9
+      fach: deckung
+      text: "Dann schlug das Wasser über ihr zusammen."
+      hinweis: "Spiel das Geräusch mit und lies dabei."

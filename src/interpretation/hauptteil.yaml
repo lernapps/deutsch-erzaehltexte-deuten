@@ -1,0 +1,204 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Hauptteil
+description: Deuten statt nacherzählen und Zitate richtig in Sätze einbauen.
+competencies: [interpretation-schreiben]
+scope: |
+  Ein Absatz im Hauptteil hat Beobachtung (was steht da), Beleg (Zitat mit Zeile) und Deutung (was bedeutet es).
+  Nacherzählen sagt nur, was passiert. Ein Zitat steht wortgetreu in Anführungszeichen, die Zeile folgt in Klammern, der
+  Punkt steht nach der Klammer. Weglassungen zeigt […], eigene Änderungen stehen in eckigen Klammern. Das Zitat passt
+  grammatisch in den Satz.
+blocks:
+  - type: section
+    id: absatz
+    title: Ein Absatz mit drei Stufen
+    blocks:
+      - type: text
+        text: |
+          Du kennst die Stufen aus der Deutungstreppe. Im Hauptteil wird aus jeder Kette ein Absatz: Ich kann in meinem
+          Absatz **deuten** statt nur nachzuerzählen.
+      - type: table
+        caption: Ein Absatz zur „Kleinen Fabel“, Satz für Satz
+        header: [Stufe, Satz im Absatz]
+        rows:
+          - ["**Beobachtung**", "Die Maus ist froh, als sie Mauern sieht."]
+          - [
+              "**Beleg**",
+              "Sie berichtet: „[Ich] war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah“ (Z. 3–4).",
+            ]
+          - ["**Deutung**", "Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht."]
+      - type: definition
+        term: Nacherzählung
+        explanation: Wiedergabe dessen, was in einem Text passiert. Sie sagt nicht, was es bedeutet.
+      - type: example
+        title: Nacherzählen oder deuten?
+        blocks:
+          - type: text
+            text: |
+              **Nacherzählt:** „Die Maus sieht Mauern, läuft weiter und landet im letzten Zimmer.“ Alles steht so im
+              Text. Der Satz sagt nicht, was es bedeutet.
+
+              **Gedeutet:** „Die Mauern, die der Maus zuerst Halt geben, engen sie am Ende ein.“ Der Satz geht über die
+              Ereignisse hinaus und bleibt am Text.
+
+              **Probe:** Frag bei jedem Satz: Steht das so da, oder sage ich, was es bedeutet?
+  - type: section
+    id: zuordnen
+    title: Sätze zuordnen
+    blocks:
+      - type: text
+        text: Ordne jeden Satz seiner Stufe zu. Ein Beleg zeigt nur die Stelle. Eine Deutung sagt, was sie bedeutet, auch wenn ein Zitat darin steht.
+      - type: vue-component
+        id: saetze-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-interpretation }
+          anzahl: 6
+          texte:
+            karte: Welche Stufe ist es?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Karte an: „{karte}“. „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: Ordne jedem Satz eine Stufe zu.
+            grenzfall: Gut gelöst. Diese Sätze waren knifflig
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  { "d3": deutung, "b2": beobachtung, "b4": beobachtung, "e3": beleg, "d4": deutung, "e4": beleg },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  { "d3": beobachtung, "b2": beobachtung, "b4": beobachtung, "e3": beleg, "d4": deutung, "e4": beleg },
+              }
+      - type: single-choice
+        id: nur-nacherzaehlt
+        text: Welcher Satz über die „Kleine Fabel“ erzählt nur nach?
+        options:
+          - text: Die Enge, die die Maus spürt, steht für ein Leben ohne Wahl.
+            correct: false
+            info: Von „Wahl“ steht nichts da.
+          - text: Der Rat der Katze kommt zu spät und wirkt deshalb wie Spott.
+            correct: false
+            info: Wie der Rat wirkt, steht nicht da.
+          - text: Die Maus ist im letzten Zimmer, und in der Ecke steht die Falle.
+            correct: true
+            info: Das gibt nur die Zeilen 6 und 7 wieder.
+          - text: Die Falle zeigt, dass der Weg der Maus kein gutes Ende haben kann.
+            correct: false
+            info: Hier steht, was die Falle bedeutet.
+        explanation: Nacherzählen wiederholt, was passiert. Deuten sagt, was es bedeutet.
+      - type: multiple-choice
+        id: absatz-deutet
+        text: Welche Sätze können in einem Absatz die Deutung sein? Wähle alle aus.
+        options:
+          - text: Der Rat der Katze klingt am Ende wie Spott.
+            correct: true
+            info: Das schließt du aus Zeile 8 und 9.
+          - text: Die Maus hat keine Richtung mehr, die sie retten könnte.
+            correct: true
+            info: Das folgt aus Falle und Katze.
+          - text: Die Maus sagt, die Welt werde jeden Tag enger.
+            correct: false
+            info: Das gibt nur Zeile 1 wieder.
+          - text: Die Mauern sind für die Maus zuerst Schutz und dann Gefahr.
+            correct: true
+            info: Er sagt, was die Mauern bedeuten.
+        explanation: Eine Deutung sagt mehr, als wörtlich dasteht.
+  - type: section
+    id: zitieren
+    title: Zitate einbauen
+    blocks:
+      - type: text
+        text: Ein Zitat soll in deinen Satz passen und genau stimmen. Diese Regeln helfen.
+      - type: definition
+        term: Zitat
+        explanation: Eine Stelle im Wortlaut des Textes, in Anführungszeichen und mit Zeilenangabe.
+      - type: table
+        caption: So baust du ein Zitat ein
+        header: [Regel, Beispiel]
+        rows:
+          - [
+              "**Wortgetreu** in „…“, die Zeile in Klammern, der Punkt danach",
+              "Die Maus klagt, „die Welt wird enger mit jedem Tag“ (Z. 1).",
+            ]
+          - [
+              "**Grammatisch passend:** Dein Satz und das Zitat ergeben zusammen einen richtigen Satz",
+              "Die Maus merkt, dass „die Welt […] enger mit jedem Tag“ wird (Z. 1).",
+            ]
+          - [
+              "**Weglassen** zeigst du mit […], den Sinn änderst du nicht",
+              "Die Katze rät: „Du musst […] die Laufrichtung ändern“ (Z. 8).",
+            ]
+          - [
+              "**Eigene Änderung** an Wort oder Wortform in [eckigen Klammern]",
+              "Die Maus sagt, dass sie „schon im letzten Zimmer [ist]“ (Z. 6).",
+            ]
+      - type: single-choice
+        id: zitat-wortlaut
+        text: Welcher Satz zitiert die Zeile 9 („sagte die Katze und fraß sie“) richtig?
+        options:
+          - text: "Am Ende „frisst die Katze sie“ (Z. 9)."
+            correct: false
+            info: Im Text steht es anders. Ein Zitat ist wortgetreu.
+          - text: Am Ende heißt es von der Katze, dass sie „fraß sie“ (Z. 9).
+            correct: false
+            info: „Dass sie fraß sie“ ist grammatisch falsch.
+          - text: "Die Fabel endet mit den Worten „sagte die Katze und fraß sie“ (Z. 9)."
+            correct: true
+            info: Wortgetreu, und der Punkt folgt nach der Klammer.
+          - text: "Die Fabel endet mit den Worten „sagte die Katze und fraß sie.“ (Z. 9)"
+            correct: false
+            info: Der Punkt gehört hinter die Klammer.
+        explanation: Wortgetreu, passend, Punkt nach der Zeilenangabe.
+      - type: single-choice
+        id: zitat-auslassung
+        text: Welcher Satz lässt etwas weg und bleibt dabei richtig?
+        options:
+          - text: "Die Maus sagt: „die Welt wird mit jedem Tag“ (Z. 1)."
+            correct: false
+            info: Das Wort „enger“ fehlt ohne Zeichen, und der Sinn ändert sich.
+          - text: "Die Maus sagt: „die Welt wird enger […]“ (Z. 1)."
+            correct: true
+            info: "[…] zeigt die Lücke, der Sinn bleibt."
+          - text: "Die Maus sagt: „die […] wird“ (Z. 1)."
+            correct: false
+            info: So bleibt kein Sinn übrig.
+          - text: "Die Maus sagt: „die Welt wird enger“ mit jedem Tag (Z. 1)."
+            correct: false
+            info: „Mit jedem Tag“ gehört mit ins Zitat.
+        explanation: Lücken zeigt […], der Sinn bleibt.
+      - type: single-choice
+        id: zitat-grammatik
+        text: "Die Stelle heißt: „dort im Winkel steht die Falle“ (Z. 7). Welcher Satz baut sie grammatisch richtig ein?"
+        options:
+          - text: "Die Maus erkennt, dass „dort im Winkel steht die Falle“ (Z. 7)."
+            correct: false
+            info: Nach „dass“ steht das Verb am Ende.
+          - text: "Die Maus erkennt, dass „dort im Winkel die Falle“ steht (Z. 7)."
+            correct: false
+            info: Im Zitat fehlt „steht“, und kein Zeichen zeigt das.
+          - text: "Die Maus erkennt, dass „dort im Winkel […] die Falle“ steht (Z. 7)."
+            correct: true
+            info: Die Lücke ist markiert, das Verb steht am Ende.
+          - text: "Die Maus warnt vor „dort im Winkel steht die Falle“ (Z. 7)."
+            correct: false
+            info: Nach „vor“ fehlt ein Nomen.
+        explanation: Passt das Zitat nicht, stell deinen Satz um oder markiere eine Lücke.
+      - type: single-choice
+        id: zitat-aenderung
+        text: "In Zeile 2 sagt die Maus: „dass ich Angst hatte“. Du schreibst über die Maus. Welcher Satz ändert „ich“ richtig?"
+        options:
+          - text: "Die Welt war so breit, „dass sie Angst hatte“ (Z. 2)."
+            correct: false
+            info: Deine Änderung ist nicht markiert.
+          - text: "Die Welt war so breit, „dass (sie) Angst hatte“ (Z. 2)."
+            correct: false
+            info: Runde Klammern zeigen keine Änderung.
+          - text: "Die Welt war so breit, „dass […] Angst hatte“ (Z. 2)."
+            correct: false
+            info: Jetzt fehlt, wer Angst hatte.
+          - text: "Die Welt war so breit, „dass [sie] Angst hatte“ (Z. 2)."
+            correct: true
+            info: "Du zeigst: Das Wort hast du eingesetzt."
+        explanation: Eigene Änderungen stehen in eckigen Klammern.

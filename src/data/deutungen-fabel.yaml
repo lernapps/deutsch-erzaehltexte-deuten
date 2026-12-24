@@ -1,0 +1,142 @@
+# Bausteine für die Deutungstreppe zu Kafkas „Kleine Fabel“ (CC BY 4.0). Zeilen zählen ohne Leerzeilen.
+# Je Kette: Beobachtung (1), Beleg (2, wörtliches Zitat), Deutung (3, auch mehrere vertretbare). Hypothesen (4)
+# gehören zu den Ketten, die sie erklären. Es gibt gegensätzliche, am Text vertretbare Deutungen: Die Maus hat sich
+# die Enge selbst gesucht (angst) oder sie kann nichts tun (falle). Kein Nacherzählungs-Fehlgriff: Er ließe
+# sich auf „Beobachtung“ vertreten.
+- id: enge-b
+  kette: enge
+  stufe: 1
+  text: Die Welt der Maus wird immer enger.
+- id: enge-e
+  kette: enge
+  stufe: 2
+  zitat: die Welt wird enger mit jedem Tag
+  zeilen: [1]
+- id: enge-d1
+  kette: enge
+  stufe: 3
+  auchBelege: [falle-e]
+  text: Die Maus hat das Gefühl, dass ihr im Leben immer weniger Wege offenstehen.
+- id: enge-d2
+  kette: enge
+  stufe: 3
+  auchBelege: [falle-e]
+  text: Die Enge steht für ein Leben, das die Maus gefangen nimmt.
+- id: angst-b
+  kette: angst
+  stufe: 1
+  text: Am Anfang macht der Maus die Weite Angst, dann ist sie über Mauern froh.
+- id: angst-e
+  kette: angst
+  stufe: 2
+  zitat: war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah
+  zeilen: [3, 4]
+- id: angst-d1
+  kette: angst
+  stufe: 3
+  text: Die Maus sucht Halt und läuft dadurch selbst in die Enge.
+- id: angst-d2
+  kette: angst
+  stufe: 3
+  text: Die Mauern sind der Maus lieb, weil sie ihr die Angst vor der Weite nehmen.
+- id: falle-b
+  kette: falle
+  stufe: 1
+  text: Vor der Maus steht eine Falle, und dann frisst die Katze sie.
+- id: falle-e
+  kette: falle
+  stufe: 2
+  zitat: dort im Winkel steht die Falle, in die ich laufe
+  zeilen: [7]
+- id: falle-d1
+  kette: falle
+  stufe: 3
+  text: Für die Maus gibt es an dieser Stelle kein Entrinnen mehr.
+- id: falle-d2
+  kette: falle
+  stufe: 3
+  auchBelege: [enge-e]
+  text: Für die Maus ist jede Hoffnung auf Rettung vorbei.
+- id: rat-b
+  kette: rat
+  stufe: 1
+  text: Die Katze gibt der Maus einen Rat und frisst sie sofort danach.
+- id: rat-e
+  kette: rat
+  stufe: 2
+  zitat: Du musst nur die Laufrichtung ändern
+  zeilen: [8]
+- id: rat-d1
+  kette: rat
+  stufe: 3
+  text: Der Rat hilft nicht mehr und wirkt wie Spott.
+- id: rat-d2
+  kette: rat
+  stufe: 3
+  text: Der Rat der Katze klingt hilfreich und nützt doch nur ihr selbst.
+- id: h-ausweglos
+  stufe: 4
+  ketten: [enge, falle, rat]
+  text: In manchem Leben führt am Ende jeder Weg ins Verderben.
+- id: h-selbst
+  stufe: 4
+  ketten: [angst, enge, falle]
+  text: Wer aus Angst vor der Freiheit nach Halt sucht, kann sich selbst in die Enge bringen.
+- id: h-rat
+  stufe: 4
+  ketten: [rat, enge, falle]
+  text: Steckt jemand erst tief in der Enge, schafft auch ein gut klingender Rat keinen Ausweg mehr.
+- id: h-halt
+  stufe: 4
+  ketten: [angst, rat]
+  text: Wer sich aus Angst an Grenzen klammert, dem hilft am Ende auch kein guter Rat mehr.
+- id: fehl-freunde
+  passt: false
+  fehler: ohne-grundlage
+  text: Die Katze hat die Falle im Winkel selbst aufgestellt.
+- id: fehl-list
+  passt: false
+  fehler: ohne-grundlage
+  text: Die Maus will die Katze mit ihrer Klage überlisten.
+- id: fehl-mut
+  passt: false
+  fehler: ohne-grundlage
+  text: Die Maus will aus den Mauern zurück in die weite Welt.
+- id: fehl-zeile
+  passt: false
+  fehler: ohne-grundlage
+  text: In Zeile 9 sagt die Katze, dass sie der Maus helfen will.
+- id: fehl-maus
+  passt: false
+  fehler: beleg-anderes
+  zitat: sagte die Maus
+  zeilen: [1]
+- id: fehl-eng
+  passt: false
+  fehler: hypothese-eng
+  text: Die ganze Fabel handelt davon, dass man sich über Mauern rechts und links freuen kann.
+- id: fehl-katze
+  passt: false
+  fehler: hypothese-eng
+  text: Die ganze Fabel handelt davon, dass eine breite, offene Welt Angst machen kann.
+# Belege für „Hypothese prüfen“ (ohne Kette: beim Bauen kommen sie nicht vor).
+- id: breit-e
+  stufe: 2
+  zitat: Zuerst war sie so breit, dass ich Angst hatte
+  zeilen: [2]
+- id: eilen-e
+  stufe: 2
+  zitat: diese langen Mauern eilen so schnell aufeinander zu
+  zeilen: [5]
+- id: frass-e
+  stufe: 2
+  zitat: sagte die Katze und fraß sie
+  zeilen: [9]
+- id: zimmer-e
+  stufe: 2
+  zitat: dass ich schon im letzten Zimmer bin
+  zeilen: [6]
+- id: lauf-e
+  stufe: 2
+  zitat: ich lief weiter
+  zeilen: [3]

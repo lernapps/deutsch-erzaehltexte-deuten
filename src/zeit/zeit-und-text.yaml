@@ -1,0 +1,134 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zeit und Text
+description: Erzählzeit und erzählte Zeit unterscheiden und vergleichen.
+competencies: [erzaehlzeit-und-erzaehlte-zeit]
+scope: |
+  Erzählzeit (wie lange das Erzählen oder Lesen dauert, gemessen auch in Zeilen oder Seiten) und erzählte Zeit (wie
+  lange das Geschehen in der Geschichte dauert). Beide hängen nicht fest zusammen: Viel erzählte Zeit kann in wenig
+  Erzählzeit stehen und umgekehrt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Sätze
+    blocks:
+      - type: single-choice
+        id: mehr-zeit
+        text: "Satz A: „Zehn Jahre lang wohnte er in der Stadt.“ Satz B: „Er hob die Hand und drückte, ganz langsam, mit dem Zeigefinger auf den runden Knopf an der Tür.“ Welcher Satz erzählt von einer längeren Zeit in der Geschichte?"
+        options:
+          - text: Satz B, weil er viel länger ist
+            correct: false
+            info: Die Länge des Satzes sagt nur, wie lange du liest. In B passiert ein Knopfdruck, der einen Augenblick dauert.
+          - text: Satz A, obwohl er kürzer ist
+            correct: true
+            info: In wenigen Wörtern vergehen zehn Jahre.
+          - text: Beide gleich viel, weil jeder ein Satz ist
+            correct: false
+            info: Ein Satz kann beliebig viel Zeit umfassen. Es kommt darauf an, was in ihm geschieht.
+        explanation: Wie lange ein Satz ist und wie viel Zeit in ihm vergeht, sind zwei verschiedene Dinge.
+  - type: section
+    id: prinzip
+    title: Zwei Uhren
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du sagen: **Ich kann Erzählzeit und erzählte Zeit unterscheiden.**
+
+          Stell dir zwei Uhren vor. Die eine läuft **in der Geschichte**: Sie misst, wie lange das Geschehen dauert. Die
+          andere läuft **bei dir**: Sie misst, wie lange du zum Lesen brauchst oder wie viele Zeilen der Text dafür hat.
+      - type: definition
+        term: Erzählte Zeit
+        explanation: Die Zeit, die das Geschehen in der Geschichte dauert, zum Beispiel drei Sekunden oder zehn Jahre.
+      - type: definition
+        term: Erzählzeit
+        explanation: Die Zeit, die man zum Erzählen oder Lesen braucht. Du kannst sie auch in Zeilen oder Seiten messen.
+      - type: table
+        caption: Wie viel Erzählzeit und wie viel erzählte Zeit haben diese Stellen?
+        header: [Stelle, erzählte Zeit, Erzählzeit]
+        rows:
+          - ["„Er war zwölf Jahre auf See.“", "zwölf Jahre", "1 Zeile"]
+          - ["Ein Sturz vom Stuhl mit allen Gedanken", "1 Sekunde", "10 Zeilen"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Viel erzählte Zeit heißt nicht viel Erzählzeit. Du musst beide Uhren einzeln ablesen. Je mehr erzählte Zeit auf eine Zeile kommt, desto stärker wird gerafft.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: aussagen
+        text: Welche Aussagen stimmen? Wähle alle aus.
+        options:
+          - text: Ein Text mit drei Seiten kann von einer einzigen Minute erzählen.
+            correct: true
+            info: Dann ist die Erzählzeit lang und die erzählte Zeit kurz.
+          - text: Wenn eine Geschichte über hundert Jahre geht, ist auch die Erzählzeit sehr lang.
+            correct: false
+            info: Hundert Jahre passen auch in einen Satz. Die Länge des Textes ist eine eigene Sache.
+          - text: Die Erzählzeit kann man an Zeilen oder Seiten messen.
+            correct: true
+            info: Mehr Zeilen bedeuten mehr Zeit zum Lesen.
+          - text: Auch ein einziger kurzer Satz kann von vielen Jahren erzählen.
+            correct: true
+            info: "„Zwanzig Jahre vergingen.“ ist schnell gelesen und umfasst viel erzählte Zeit."
+        explanation: Die erzählte Zeit gehört zur Geschichte, die Erzählzeit zum Erzählen und Lesen.
+      - type: single-choice
+        id: staerkste-raffung
+        text: An welcher Stelle wird am stärksten gerafft?
+        material:
+          - type: table
+            caption: Vier Stellen aus einer Geschichte
+            header: [Stelle, erzählte Zeit, Erzählzeit]
+            rows:
+              - [A, "3 Jahre", "200 Zeilen"]
+              - [B, "2 Wochen", "1 Zeile"]
+              - [C, "1 Jahr", "100 Zeilen"]
+              - [D, "1 Stunde", "1 Zeile"]
+        options:
+          - text: An Stelle A
+            correct: false
+            info: Die drei Jahre verteilen sich auf 200 Zeilen. Je Zeile vergeht nur knapp eine Woche.
+          - text: An Stelle B
+            correct: true
+            info: In einer einzigen Zeile vergehen zwei Wochen, mehr als in jeder anderen.
+          - text: An Stelle C
+            correct: false
+            info: Ein Jahr auf 100 Zeilen sind nur wenige Tage je Zeile.
+          - text: An Stelle D
+            correct: false
+            info: Kurzer Text allein genügt nicht. In dieser Zeile vergeht nur eine Stunde.
+        explanation: Stark gerafft wird dort, wo auf eine Zeile besonders viel erzählte Zeit kommt.
+      - type: vue-component
+        id: zwei-uhren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-zeit }
+          auswahl: uhren
+          anzahl: 5
+          texte:
+            karte: Was zeigen die beiden Uhren an jeder Stelle?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Stelle an: {karte} – „{gewaehlt}“ passt hier nicht. {hinweis}"
+            unbeantwortet: Ordne jede Stelle zu.
+            grenzfall: Gut gelöst. Diese Stellen waren knifflig
+        examples:
+          accepted: [{ seed: 1, answer: { "u9": "vl", "u3": "vl", "u6": "wl", "u5": "vk", "u10": "wk" } }]
+          rejected: [{ seed: 1, answer: { "u9": "wl", "u3": "vl", "u6": "wl", "u5": "vk", "u10": "wk" } }]
+      - type: generated
+        id: raffung-vergleich
+        given:
+          s: { pick: 3, distinct: true, from: { data: zeit-stellen } }
+        where:
+          - "map(reverse(sortBy(s, proZeile)), text) != map(reverse(sortBy(s, tage)), text)"
+          - "map(reverse(sortBy(s, proZeile)), text) != map(sortBy(s, zeilen), text)"
+        task:
+          text: Welche Stelle rafft stärker? Ordne die drei Stellen. Oben steht die, die am stärksten rafft.
+        answer: { value: "map(reverse(sortBy(s, proZeile)), text)", compare: order }
+        mistakes:
+          - value: "map(reverse(sortBy(s, tage)), text)"
+            message: Du hast nur nach der erzählten Zeit geordnet. Es kommt darauf an, auf wie viele Zeilen sie sich verteilt.
+          - value: "map(sortBy(s, zeilen), text)"
+            message: Du hast nur nach der Länge des Textes geordnet. Es kommt auch darauf an, wie viel Zeit darin vergeht.
+        hint: Schätze für jede Stelle, wie viel Zeit ungefähr auf eine einzige Zeile kommt.
+        steps:
+          - Teile bei jeder Stelle die erzählte Zeit durch die Zahl der Zeilen. Je mehr Zeit auf eine Zeile kommt, desto stärker die Raffung.

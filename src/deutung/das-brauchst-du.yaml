@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Wiederholung, wie du eine Figur mit Belegen beschreibst.
+recap: deutsch/figur-charakterisieren
+recapTitles: { deutsch/figur-charakterisieren: Figurencharakterisierung }
+scope: |
+  Wiederholung: Eine Figur beschreiben heißt, Eigenschaften zu nennen und jede mit einer Stelle und Zeile zu belegen.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann eine literarische Figur mit Belegen aus dem Text charakterisieren.
+
+      Dabei sind es drei Schritte: Du **beobachtest**, was die Figur tut oder sagt. Du zeigst den **Beleg**, also die Stelle mit Zitat und Zeile. Du **deutest**, welche Eigenschaft dahintersteckt. Auf diesen drei Schritten baut die Deutungstreppe auf der nächsten Seite auf.
+  - type: table
+    caption: Ein Beispiel aus einer erfundenen Geschichte über Ole
+    header: [Schritt, Beispiel]
+    rows:
+      - [Beobachtung, "Ole gießt die Blumen der Nachbarin, obwohl niemand ihn darum bittet."]
+      - [Beleg, "„Ole holte die Kanne, ohne dass jemand etwas sagte“ (Z. 4)"]
+      - [Deutung, Ole ist hilfsbereit.]
+  - type: single-choice
+    id: figur-beleg
+    text: "Im Text über Ole steht: „Ole schob die Brille hoch und zählte die Münzen noch einmal“ (Z. 8). Welche Eigenschaft belegt diese Stelle?"
+    options:
+      - text: Ole ist gründlich.
+        correct: true
+        info: Er zählt ein zweites Mal. Das stützt „gründlich“.
+      - text: Ole ist geizig.
+        correct: false
+        info: Dass er zählt, sagt nicht, dass er nichts abgeben will.
+      - text: Ole ist kurzsichtig.
+        correct: false
+        info: Kurzsichtig ist keine Charaktereigenschaft, und das Nachzählen belegt es nicht.
+    explanation: Die Eigenschaft muss zu dem passen, was die Stelle zeigt, hier das Nachzählen.

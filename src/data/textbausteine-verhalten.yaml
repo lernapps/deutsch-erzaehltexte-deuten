@@ -1,0 +1,108 @@
+# Baupläne für zusätzliche Karten (Textbaukasten). Selten ein unsinniger, grammatisch richtiger Satz.
+- runde: signale
+  fach: auktorial
+  saetze: ["{a} ahnte noch nicht, dass {b}.", "Noch wusste {a} nicht, dass {b}."]
+  woerter:
+    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    b:
+      - der Tag ganz anders enden würde
+      - das Fahrrad schon wieder einen Platten hatte
+      - am Abend eine Überraschung warten würde
+      - der Schlüssel längst im Gartenbeet lag
+      - der Bus heute eine Umleitung fuhr
+      - die Lösung auf der Rückseite stand
+      - der Toaster heimlich Urlaub plante
+  hinweis: Kann jemand, der mitten im Geschehen steckt, das wissen?
+- runde: signale
+  fach: personal
+  saetze:
+    ["{a} spürte, wie {b}. Hoffentlich merkte das keiner!", "{a} spürte, wie {b}. Was, wenn das jetzt schiefging?"]
+  woerter:
+    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    b:
+      - das Herz bis zum Hals schlug
+      - die Knie weich wurden
+      - der Magen grummelte
+      - die Ohren heiß wurden
+      - die Kehle trocken wurde
+  hinweis: Wessen Gefühl und wessen Sorge stehen hier?
+- runde: signale
+  fach: neutral
+  saetze: ["{a} {b} und sah zur Tür.", "{a} {b}. Im Flur klingelte ein Telefon."]
+  woerter:
+    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    b:
+      - stellte die Tasche ab
+      - zog die Jacke aus
+      - klopfte mit dem Stift auf den Tisch
+      - band den Schuh neu
+      - goss ein Glas Wasser ein
+      - balancierte einen Löffel auf der Nase
+  hinweis: Erfährst du hier mehr, als man sehen und hören kann?
+- runde: signale
+  fach: auktorial
+  saetze: ["Wie die meisten Menschen glaubte {a}, {b}."]
+  woerter:
+    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    b:
+      - dafür sei noch ewig Zeit
+      - so etwas passiere nur anderen
+      - der Schlüssel finde sich von allein
+      - ein Regenschirm sei heute unnötig
+  hinweis: Spricht hier eine Stimme auch über andere Menschen als die Figur?
+- runde: signale
+  fach: auktorial
+  saetze: ["Ihr werdet es kaum glauben, aber {a} {b}."]
+  woerter:
+    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    b:
+      - fand den Haustürschlüssel im Kühlschrank
+      - kam an diesem Tag zehn Minuten zu früh
+      - wollte freiwillig das Bad putzen
+      - hatte die Badehose vergessen
+      - lud eine Gießkanne zum Tee ein
+  hinweis: An wen wendet sich die Stimme hier?
+- runde: signale
+  fach: personal
+  saetze: ["{a} starrte auf die Uhr. {b}"]
+  woerter:
+    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    b:
+      - Warum verging die Zeit heute bloß so langsam?
+      - Wenn der Bus jetzt nur nicht ohne sie alle abfuhr!
+      - Noch fünf Minuten, das war doch nie zu schaffen!
+      - Wann kam denn endlich der erlösende Gong?
+  hinweis: Wessen Gedanke steht im zweiten Satz?
+- runde: signale
+  fach: personal
+  saetze: ["{b}, dachte {a}."]
+  woerter:
+    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    b:
+      - Bloß jetzt nicht auffallen
+      - Das geht bestimmt wieder schief
+      - Hoffentlich fragt niemand nach dem Zettel
+      - Nie wieder so früh aufstehen
+  hinweis: Könnte jemand, der daneben steht, das hören oder sehen?
+- runde: signale
+  fach: neutral
+  saetze: ["„{b}“, rief {a} durch den Flur."]
+  woerter:
+    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    b:
+      - Wo ist mein Turnbeutel?
+      - Das Essen ist fertig!
+      - Wer hat die Tür offen gelassen?
+      - Ich bin wieder da!
+  hinweis: Erfährst du mehr, als man im Flur hören kann?
+- runde: signale
+  fach: neutral
+  saetze: ["{a} öffnete das Fenster und {b}."]
+  woerter:
+    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    b:
+      - sah auf die Straße hinunter
+      - stellte die Blumen aufs Fensterbrett
+      - schüttelte das Tischtuch aus
+      - rief den Hund herein
+  hinweis: Sagt dir die Stimme, warum oder mit welchem Gefühl das geschieht?

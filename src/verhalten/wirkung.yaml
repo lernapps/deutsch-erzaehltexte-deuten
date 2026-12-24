@@ -1,0 +1,166 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was das Verhalten bewirkt
+description: Die Kamera verschieben, die Wirkung beschreiben und eine Beobachtung mit Beleg formulieren.
+competencies: [erzaehlverhalten]
+scope: |
+  Die Wirkung des Erzählverhaltens beschreiben: auktorial gibt Überblick und Abstand und kann Spannung durch
+  Vorauswissen erzeugen, personal lässt miterleben, neutral lässt die Leser selbst schließen. Eine Beobachtung zum
+  Erzählverhalten nennt das Signal und die Zeile und unterscheidet Form und Verhalten.
+blocks:
+  - type: section
+    id: verschieben
+    title: Verschieb die Kamera
+    blocks:
+      - type: text
+        text: |
+          Die Szene „Der Kuchen“ startet personal. Stell auf **auktorial** und lies noch einmal. Was weißt du jetzt, was Lina nicht wissen kann? Stell dann auf **neutral**: Was fehlt dir nun? Unterstrichen sind die Wörter, die gegenüber der Fassung davor neu sind.
+      - type: vue-component
+        component: ErzaehlerKameraAnzeige
+        props:
+          regler: { data: regler }
+          szenen: { data: szenen }
+          szene: kuchen
+          fragen: verhalten
+          meldung: "Fassung geändert: {stellung}"
+        nojs: |
+          Die Szene „Der Kuchen“ in drei Fassungen. Personal: „Hoffentlich merkte keiner, dass die Mitte eingesunken war!“ Auktorial: „Backen, das sei schon verraten, gehörte nicht zu ihren Stärken.“ Neutral: „In der Mitte war er eingesunken.“
+  - type: section
+    id: wirkung
+    title: Die Wirkung
+    blocks:
+      - type: table
+        caption: Was ein Erzählverhalten oft bewirkt
+        header: [Erzählverhalten, Wirkung]
+        rows:
+          - [
+              auktorial,
+              "Du hast den Überblick und hältst etwas Abstand. Vorauswissen und Kommentare lenken, wie du alles verstehst.",
+            ]
+          - [personal, "Du erlebst mit der Figur mit. Weil du nicht mehr weißt als sie, kannst du dich mit ihr irren."]
+          - [
+              neutral,
+              "Niemand erklärt dir etwas. Du musst aus Verhalten und Rede selbst schließen, was in den Figuren vorgeht.",
+            ]
+      - type: single-choice
+        id: welche-wirkung
+        text: "Du sollst früh wissen, dass ein Ausflug schiefgehen wird, während die Figur noch fröhlich packt. Welche Wahl passt?"
+        options:
+          - text: personal, weil du dann die Vorfreude der Figur beim Packen ganz genau miterlebst
+            correct: false
+            info: Die Vorfreude erlebst du so mit. Aber woher sollte die Figur vom späteren Unglück wissen?
+          - text: neutral, weil die Stimme dann ganz sachlich und ohne Gefühle vom Packen berichtet
+            correct: false
+            info: Wer nur zeigt, was man sieht und hört, verrät nichts über das, was noch kommt.
+          - text: auktorial, weil die Stimme vorausdeuten kann, was die Figur nicht weiß
+            correct: true
+            info: Die Vorausdeutung gibt dir Wissen, das die Figur nicht hat.
+        explanation: Nur eine Stimme, die mehr weiß als die Figur, kann so vorausdeuten.
+      - type: text
+        text: Was erlebst du beim Lesen? Ordne jedem Satz die passende Wirkung zu.
+      - type: vue-component
+        id: wirkung-zuordnen
+        component: Sortieren
+        props:
+          runden: { data: sortieren-verhalten }
+          auswahl: wirkung
+          anzahl: 6
+          texte:
+            karte: Wähle für jeden Satz eine Wirkung.
+            falsch: "So viele Karten liegen noch nicht richtig: {n}. Sieh dir diese an: „{karte}“. Du hast „{gewaehlt}“ gewählt. {hinweis}"
+            unbeantwortet: Wähle erst für jeden Satz eine Wirkung.
+            grenzfall: Hier hätte man leicht danebenliegen können
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                w-brief: vorwissen
+                w-drachen: vorwissen
+                w-tuer: raetseln
+                w-brot: raetseln
+                w-fenster: raetseln
+                w-ruth-p: miterleben
+          rejected:
+            - seed: 1
+              answer:
+                w-brief: raetseln
+                w-drachen: vorwissen
+                w-tuer: raetseln
+                w-brot: raetseln
+                w-fenster: raetseln
+                w-ruth-p: miterleben
+  - type: section
+    id: beobachtung
+    title: Von der Erzählweise zur Beobachtung
+    blocks:
+      - type: text
+        text: |
+          Wenn du später einen Text deutest, beginnst du mit **Beobachtungen**: Was steht da, und wie wird erzählt? Eine gute Beobachtung zum Erzählverhalten nennt das Verhalten, das **Signal** und die **Zeile**. Sie urteilt noch nicht und erzählt nicht nur nach.
+      - type: example
+        title: Ein Beispiel
+        blocks:
+          - type: text
+            text: |
+              Text, Zeile 1: „Milo zählte das Geld noch einmal.“ Zeile 2: „Ob es wirklich reichte?“
+
+              Beobachtung: „Der Erzähler verhält sich personal, denn in Zeile 2 steht Milos Frage: ‚Ob es wirklich reichte?‘“
+      - type: single-choice
+        id: gute-beobachtung
+        text: "Text, Zeile 1: „Alma band die Schuhe zu.“ Zeile 2: „Heute musste sie es einfach schaffen.“ Welcher Satz ist eine gute Beobachtung zum Erzählverhalten?"
+        options:
+          - text: "In Zeile 2 steht Almas Gedanke, die Stimme erzählt also aus Alma heraus (personal)."
+            correct: true
+            info: Verhalten, Signal und Zeile sind genannt.
+          - text: "In Zeile 1 bindet Alma die Schuhe zu, und in Zeile 2 will sie es heute unbedingt schaffen."
+            correct: false
+            info: Das erzählt nur nach. Vom Erzählverhalten steht darin nichts.
+          - text: "In Zeile 1 steht nicht „ich“, sondern „Alma“, die Stimme erzählt also von oben (auktorial)."
+            correct: false
+            info: Der Name zeigt nur die Erzählform. Er sagt nichts darüber, wie viel die Stimme weiß.
+          - text: "In Zeile 2 zeigt sich, dass Alma sehr ehrgeizig ist und unbedingt gewinnen will."
+            correct: false
+            info: Das deutet schon die Figur und sagt nichts darüber, wie erzählt wird.
+        explanation: Die Beobachtung sagt, wie erzählt wird, und zeigt, wo man das sieht.
+  - type: section
+    id: eigene
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: wirkung-beschreiben
+        task: |
+          Vergleiche die beiden Fassungen. Beschreibe in zwei bis drei Sätzen, was sich an der **Wirkung** ändert, wenn die Kamera von personal zu auktorial wechselt. Schreib danach **eine Beobachtung** zum Erzählverhalten in Fassung B, mit Zeile.
+        material:
+          - type: table
+            caption: "Fassung A: Jede Zahl ist eine Zeile"
+            header: [Zeile, Wortlaut]
+            rows:
+              - ["1", "Jule klopfte an die Tür des Nachbarn."]
+              - ["2", "Hoffentlich war er nicht wütend wegen der Scheibe!"]
+              - ["3", "Schritte kamen näher, und Jules Mund wurde trocken."]
+          - type: table
+            caption: "Fassung B: Jede Zahl ist eine Zeile"
+            header: [Zeile, Wortlaut]
+            rows:
+              - ["1", "Jule klopfte an die Tür des Nachbarn."]
+              - ["2", "Dass er über die Scheibe nur lachen würde, ahnte sie nicht."]
+              - ["3", "So ist es oft: Vor der Tür ist die Angst am größten."]
+        points:
+          - {
+              text: "Du sagst, was die Leser in Fassung B wissen, was Jule nicht weiß.",
+              source: /verhalten/wirkung/#wirkung,
+            }
+          - {
+              text: "Du beschreibst, wie sich das Miterleben und die Spannung ändern.",
+              source: /verhalten/wirkung/#wirkung,
+            }
+          - {
+              text: "Deine Beobachtung nennt das Verhalten, ein Signal und die Zeile.",
+              source: /verhalten/wirkung/#beobachtung,
+            }
+          - { text: "Du schreibst ganze Sätze und begründest mit „weil“ oder „denn“.", kind: form }
+        solution: |
+          Zum Beispiel: „In Fassung A bange ich mit Jule, weil ich nur ihre Sorge kenne. In Fassung B weiß ich schon, dass der Nachbar lachen wird. Deshalb bin ich weniger angespannt und schaue mit etwas Abstand auf ihre Angst.“
+
+          Beobachtung: „Der Erzähler verhält sich in Fassung B auktorial, denn in Zeile 2 weiß er, was Jule noch nicht ahnt.“
+
+          Auch ein Kommentar aus Zeile 3 ist ein gutes Signal. Andere Formulierungen der Wirkung passen ebenfalls, wenn du sie begründest.
+        hint: Frag dich zuerst, ob du beim Lesen von Fassung B noch Angst um Jule hast.

@@ -1,0 +1,162 @@
+# Bausteine für die Deutungstreppe zur Erzählung „Unser Zelt“ (für diese App geschrieben, CC BY 4.0). Zeilen ohne
+# Leerzeilen. Es gibt gegensätzliche, am Text vertretbare Deutungen: Lena will die Freundschaft halten (foto, ende),
+# Lena traut sich nicht (zoegern), die beiden sind sich fern geworden (fern). Die Kette „weise“ betrifft die
+# Erzählweise (überwiegend neutral: keine Gedanken und Gefühle). Jedes Paar aus zwei Ketten hat eine Hypothese, deren
+# `ketten` beide nennt und die von beiden gestützt wird.
+- id: fern-b
+  kette: fern
+  stufe: 1
+  text: Lena hat seit dem Umzug nichts mehr von Mira gehört.
+- id: fern-e
+  kette: fern
+  stufe: 2
+  zitat: Seit dem Umzug hatte Lena nichts mehr von Mira gehört
+  zeilen: [1]
+- id: fern-d1
+  kette: fern
+  stufe: 3
+  text: Die beiden haben sich voneinander entfernt.
+- id: fern-d2
+  kette: fern
+  stufe: 3
+  text: Die Freundschaft ist nicht mehr selbstverständlich.
+- id: zoegern-b
+  kette: zoegern
+  stufe: 1
+  text: Lena schreibt eine Frage an Mira und löscht sie wieder.
+- id: zoegern-e
+  kette: zoegern
+  stufe: 2
+  zitat: Sie las den Satz dreimal und löschte ihn wieder
+  zeilen: [3]
+- id: zoegern-d1
+  kette: zoegern
+  stufe: 3
+  auchBelege: [weise-e]
+  text: Lena weiß nicht, wie Mira auf sie reagieren wird.
+- id: zoegern-d2
+  kette: zoegern
+  stufe: 3
+  auchBelege: [weise-e]
+  text: Der erste Schritt fällt Lena schwer.
+- id: foto-b
+  kette: foto
+  stufe: 1
+  text: Lena wischt das Foto von sich und Mira ab und stellt es nach vorn.
+- id: foto-e
+  kette: foto
+  stufe: 2
+  zitat: stellte es etwas weiter nach vorn
+  zeilen: [5]
+- id: foto-d1
+  kette: foto
+  stufe: 3
+  auchBelege: [ende-e]
+  text: Die Freundschaft ist Lena noch wichtig.
+- id: foto-d2
+  kette: foto
+  stufe: 3
+  text: Lena holt die alte Nähe wieder hervor.
+- id: ende-b
+  kette: ende
+  stufe: 1
+  text: Am Ende geht Lena zum Essen und lässt die Nachricht stehen.
+- id: ende-e
+  kette: ende
+  stufe: 2
+  zitat: ging die Treppe hinunter, ohne die Nachricht zu löschen
+  zeilen: [12]
+- id: ende-d1
+  kette: ende
+  stufe: 3
+  auchBelege: [foto-e]
+  text: Lena hat den Kontakt noch nicht aufgegeben.
+- id: ende-d2
+  kette: ende
+  stufe: 3
+  auchBelege: [weise-e]
+  text: Lena hält sich die Entscheidung offen.
+- id: weise-b
+  kette: weise
+  stufe: 1
+  text: Der Erzähler sagt nicht, was Lena denkt oder fühlt, er zeigt vor allem, was sie tut.
+- id: weise-e
+  kette: weise
+  stufe: 2
+  zitat: Sie sah lange auf das kleine Wort ‚Senden‘
+  zeilen: [8]
+- id: weise-d1
+  kette: weise
+  stufe: 3
+  auchBelege: [zoegern-e, foto-e, ende-e]
+  text: Was in Lena vorgeht, muss man aus ihrem Handeln selbst erschließen.
+- id: weise-d2
+  kette: weise
+  stufe: 3
+  auchBelege: [ende-e]
+  text: Weil der Erzähler nichts erklärt, bleibt offen, wie Lena sich entscheidet.
+- id: h-nah
+  stufe: 4
+  ketten: [foto, ende]
+  text: Lena will eine alte Freundschaft noch nicht aufgeben.
+- id: h-naehe-schwer
+  stufe: 4
+  ketten: [zoegern, foto]
+  text: Die Erzählung zeigt, dass man sich nach Nähe sehnen und trotzdem zögern kann.
+- id: h-mut
+  stufe: 4
+  ketten: [zoegern, ende]
+  text: Wie viel Mut ein erster Schritt nach einer Trennung kosten kann, zeigt Lenas Abend.
+- id: h-fern
+  stufe: 4
+  ketten: [fern, zoegern]
+  text: Nach einer Trennung ist es schwer, wieder ins Gespräch zu kommen.
+- id: h-viel
+  stufe: 4
+  ketten: [fern, foto]
+  text: Auch eine still gewordene Freundschaft kann jemandem noch viel bedeuten.
+- id: h-vorbei
+  stufe: 4
+  ketten: [fern, ende]
+  text: Still geworden ist diese Freundschaft, aber vorbei ist sie noch nicht.
+- id: h-still-weise
+  stufe: 4
+  ketten: [fern, weise]
+  text: Die Erzählung zeigt eine still gewordene Freundschaft und überlässt das Fühlen den Lesenden.
+- id: h-tun
+  stufe: 4
+  ketten: [foto, weise]
+  text: Was Lena an Mira liegt, verraten nur ihre Handlungen.
+- id: h-schwer-weise
+  stufe: 4
+  ketten: [zoegern, weise]
+  text: Ohne ein Wort über Gefühle wird spürbar, wie schwer ein erster Schritt sein kann.
+- id: h-offen
+  stufe: 4
+  ketten: [ende, weise]
+  text: Die Erzählung zeigt einen Abend, an dem sich zwischen Zögern und Festhalten noch nichts entscheidet.
+- id: fehl-beleidigt
+  passt: false
+  fehler: ohne-grundlage
+  text: Lena ist beleidigt, weil Mira sich nicht meldet.
+- id: fehl-antwort
+  passt: false
+  fehler: ohne-grundlage
+  text: Mira antwortet nicht auf die Frage nach dem Zelt.
+- id: fehl-schickt
+  passt: false
+  fehler: ohne-grundlage
+  text: Lena schickt Mira eine Frage nach der neuen Schule (Z. 2).
+- id: fehl-rufen
+  passt: false
+  fehler: beleg-anderes
+  zitat: Unten rief ihre Mutter zum Essen
+  zeilen: [7]
+- id: fehl-essen
+  passt: false
+  fehler: hypothese-eng
+  text: Die Erzählung zeigt, dass Lena abends nicht gleich zum Essen kommt.
+- id: fehl-foto
+  passt: false
+  fehler: hypothese-eng
+  text: Lena will ihr altes Foto endlich wieder sauber haben.

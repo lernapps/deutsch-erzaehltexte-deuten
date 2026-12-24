@@ -1,0 +1,128 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Deine eigene Hypothese
+description: Belege markieren und eine eigene Deutungshypothese mit zwei Ketten formulieren.
+competencies: [deutungshypothese]
+scope: |
+  Eigene Deutungshypothese: ein Satz über den ganzen Text, gestützt von Ketten aus Beobachtung, Beleg mit Zeile und
+  Deutung. Es gibt mehrere vertretbare Deutungen, auch gegensätzliche. Entscheidend ist, dass Belege sie tragen und
+  begründet ist, warum.
+blocks:
+  - type: section
+    id: prinzip
+    title: Jetzt formulierst du selbst
+    blocks:
+      - type: text
+        text: |
+          Ich kann zu einem Erzähltext selbst eine **Deutungshypothese** formulieren und sie mit Belegen begründen.
+
+          Es gibt nicht den einen richtigen Sinn. Deshalb zählt nicht, ob deine Deutung wie eine andere klingt. Es
+          zählt, ob dein Beleg sie trägt. Prüfe deinen Satz mit drei Fragen:
+
+          - Gilt er für den ganzen Text und nicht nur für eine Zeile?
+          - Hast du zu jeder Kette ein Zitat mit Zeile und sagst, warum es die Deutung stützt?
+          - Gibt es eine Stelle, die ihm widerspricht?
+  - type: section
+    id: belege
+    title: Belege finden
+    blocks:
+      - type: single-choice
+        id: ganzer-text
+        text: Welcher Satz besteht die erste Probe und ist eine Hypothese zum ganzen Text?
+        options:
+          - text: Die Fabel zeigt, wie sich eine Maus über zwei Mauern in der Ferne freuen kann.
+            correct: false
+            info: Das gilt nur für die Zeilen 3 und 4. Weite, Falle und Ende fehlen.
+          - text: Die Fabel zeigt, wie eine Maus durch Zimmer läuft und dann von der Katze gefressen wird.
+            correct: false
+            info: Das erzählt nur nach, was passiert, und sagt nicht, was es bedeutet.
+          - text: Die Fabel zeigt, wie eng eine Welt werden kann, in der man zuerst nur Halt gesucht hat.
+            correct: true
+            info: Der Satz verbindet Weite, Mauern und Ende und deutet sie.
+        explanation: Eine Hypothese gilt für alle Teile des Textes und sagt, was sie bedeuten.
+      - type: text
+        text: Jetzt suchst du zu vier Deutungen die Stelle, die sie belegt. Markiere die Wörter. Mit „Neue Aufgabe“ kommt die nächste.
+      - type: vue-component
+        id: belege-markieren
+        component: MarkingExercise
+        props:
+          text: { file: kleine-fabel }
+          credit: { file: kleine-fabel, as: credit }
+          tasks:
+            - task: "Deutung: „Die Maus fühlt sich in der offenen Welt unsicher.“ Markiere die Stelle, die das belegt."
+              category: Beleg
+              passages: ["Zuerst war sie so breit, dass ich Angst hatte"]
+              share: 0.5
+            - task: "Deutung: „Die Mauern nehmen der Maus die Angst vor der weiten Welt, wenigstens am Anfang.“ Markiere die Stelle, die das belegt."
+              category: Beleg
+              passages: ["war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah"]
+              share: 0.5
+            - task: "Deutung: „Die Enge kommt auf die Maus zu, als würde sie sich von selbst bewegen.“ Markiere die Stelle, die das belegt."
+              category: Beleg
+              passages: ["diese langen Mauern eilen so schnell aufeinander zu"]
+              share: 0.5
+            - task: "Deutung: „Der Rat kommt zu spät, um der Maus noch zu nützen.“ Markiere die Stelle, die zeigt, was nach dem Rat geschieht."
+              category: Beleg
+              passages: ["sagte die Katze und fraß sie"]
+              share: 0.5
+        examples:
+          accepted: [{ seed: 1, answer: [{ quote: "Zuerst war sie so breit, dass ich Angst hatte" }] }]
+          rejected: [{ seed: 1, answer: [{ quote: "sagte die Katze und fraß sie" }] }]
+      - type: single-choice
+        id: begruendung
+        text: "Deutung: „Die Maus sucht Halt und läuft dadurch selbst in die Enge.“ Welche Begründung zeigt, dass der Beleg die Deutung trägt?"
+        options:
+          - text: In Zeile 7 steht die Falle, in die die Maus läuft. Deshalb hat sie von Anfang an die Enge gesucht und nichts anderes gewollt.
+            correct: false
+            info: Die Stelle gibt es. Sie sagt aber nichts darüber, was die Maus von Anfang an wollte.
+          - text: In den Zeilen 5 und 6 eilen die Mauern schnell aufeinander zu. Deshalb kommt die Enge von außen, und die Maus sucht keinen Halt.
+            correct: false
+            info: Die Begründung führt zu einer anderen Deutung. Den gesuchten Halt trägt sie nicht.
+          - text: In den Zeilen 2 bis 4 fürchtet die Maus die Weite und freut sich über Mauern. Deshalb läuft sie selbst dorthin, wo es eng wird.
+            correct: true
+            info: Die Begründung verbindet das Zitierte mit der Deutung. Angst und Freude erklären das Weiterlaufen.
+        explanation: Eine Begründung sagt, warum die Stelle zur Deutung passt, und nennt nicht nur eine Zeile.
+  - type: section
+    id: eigene
+    title: Deine Hypothese
+    blocks:
+      - type: open-task
+        id: eigene-hypothese
+        task: |
+          Lies die „Kleine Fabel“ noch einmal. Formuliere **deine** Deutungshypothese in einem Satz. Stütze sie mit zwei
+          Ketten: jeweils Beobachtung, Beleg mit Zeile und Deutung. Sag bei jeder Kette mit „weil“, warum der Beleg
+          die Deutung stützt. Du darfst auch anders deuten als andere.
+        material:
+          - type: text
+            text: |
+              [Zur Fabel auf der Seite „Die Deutungstreppe“](/deutung/treppe/#text)
+        points:
+          - {
+              text: Deine Hypothese gilt für den ganzen Text und erzählt nicht nur nach.,
+              source: /deutung/treppe/#prinzip,
+            }
+          - { text: Zu jeder Kette steht ein wörtliches Zitat mit Zeile., source: /deutung/treppe/#prinzip }
+          - { text: "Jede Kette sagt mit „weil“, warum ihr Beleg die Deutung trägt.", source: /deutung/eigene/#prinzip }
+          - {
+              text: "Keine Zeile widerspricht deiner Hypothese, oder du hast sie geändert.",
+              source: /deutung/hypothese/#prinzip,
+            }
+        solution: |
+          Zwei Beispiele, beide am Text vertretbar. Deine Hypothese darf ganz anders lauten: Prüfe nur, ob deine Belege
+          sie tragen.
+
+          **A:** „Die Maus gerät aus Angst vor der Freiheit selbst in die Enge.“
+
+          Kette 1: Die Maus fürchtet sich in der offenen Welt (Beobachtung). „Zuerst war sie so breit, dass ich Angst hatte“
+          (Z. 2). Die Weite beunruhigt sie (Deutung), weil sie selbst von Angst spricht.
+
+          Kette 2: Die Maus freut sich über Mauern (Beobachtung). Sie „war glücklich, dass ich endlich rechts und links in
+          der Ferne Mauern sah“ (Z. 3–4). Sie sucht Halt (Deutung), weil gerade die Grenze sie froh macht.
+
+          **B:** „Die Maus hat keine Chance, weil sich die Welt gegen sie zusammenzieht.“
+
+          Kette 1: Die Mauern rücken zusammen (Beobachtung): „diese langen Mauern eilen so schnell aufeinander zu“ (Z. 5).
+          Die Enge kommt von außen (Deutung), weil die Mauern sich bewegen.
+
+          Kette 2: Nach dem Rat wird die Maus gefressen (Beobachtung): „sagte die Katze und fraß sie“ (Z. 9). Es gibt keine
+          Rettung (Deutung), weil auch der Ausweg, den die Katze nennt, nichts mehr nützt.
+        hint: Entscheide zuerst, was dich am meisten beschäftigt, die Angst, die Mauern oder das Ende. Suche dann die Stelle.

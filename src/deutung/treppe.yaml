@@ -1,0 +1,226 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Deutungstreppe
+description: Aus Beobachtung, Beleg und Deutung eine Hypothese über einen ganzen Erzähltext bauen.
+competencies: [deutungshypothese]
+scope: |
+  Die Treppe hat vier Stufen, von unten: Beobachtung (was steht da, wie wird erzählt), Beleg (Zitat mit Zeile),
+  Deutung (was die Stelle bedeutet), Hypothese (worum es im ganzen Text geht). Eine Deutung ist keine Meinung und
+  keine Nacherzählung. Es gibt meist mehrere vertretbare Deutungen; jede braucht einen Beleg.
+blocks:
+  - type: section
+    id: prinzip
+    title: Vier Stufen
+    blocks:
+      - type: text
+        text: |
+          Du kannst schon eine Aussage über eine Figur mit einem Zitat belegen. Jetzt baust du darauf: Ich kann zu einem
+          Erzähltext eine **Deutungshypothese** aufbauen, also einen Satz darüber, worum es im ganzen Text geht. Ob sie
+          auch hält, prüfst du auf der nächsten Seite.
+
+          Die Schritte dahin sind wie eine Treppe: Jede Stufe steht auf der darunter. Eine Deutung ohne Beleg hat keine
+          Stufe unter sich und fällt herunter.
+      - type: definition
+        term: Beobachtung
+        explanation: Was im Text steht oder wie erzählt wird, noch ohne Schluss daraus.
+      - type: definition
+        term: Deutung
+        explanation: Was eine Stelle bedeutet. Du schließt es aus dem Text, und es braucht einen Beleg.
+      - type: table
+        caption: Die Deutungstreppe, von unten nach oben gelesen. Beispiel aus einer erfundenen Geschichte über eine Mutter, deren Sohn ausgezogen ist
+        header: [Stufe, Beispiel]
+        rows:
+          - [
+              "**4 · Hypothese:** Worum geht es im ganzen Text?",
+              "Die Geschichte zeigt, wie schwer es ist, einen Menschen ziehen zu lassen.",
+            ]
+          - ["**3 · Deutung:** Was bedeutet es?", "Die Mutter wartet noch immer darauf, dass ihr Sohn zurückkommt."]
+          - ["**2 · Beleg:** Wo steht es?", "„Sie stellte auch den Teller ihres Sohnes auf den Tisch“ (Z. 2)"]
+          - ["**1 · Beobachtung:** Was steht da?", "Die Mutter deckt jeden Abend auch für ihren Sohn."]
+      - type: definition
+        term: Beleg
+        explanation: Ein wörtliches Zitat mit Zeile, das zeigt, wo etwas steht.
+      - type: definition
+        term: Deutungshypothese
+        explanation: Ein Satz darüber, worum es im ganzen Text geht. Er ist vorläufig. Belege können ihn stützen, ihm widersprechen oder nichts zu ihm sagen.
+      - type: example
+        title: Typische Fehler
+        blocks:
+          - type: text
+            text: |
+              **Nacherzählung statt Deutung:** „Die Mutter deckt den Tisch“ sagt nur, was passiert. Das ist höchstens eine
+              Beobachtung (Stufe 1). Eine Deutung sagt, was es bedeutet.
+
+              **Deutung ohne Grundlage:** „Der Sohn ist im Ausland reich geworden.“ Dafür steht keine Zeile im Text.
+
+              **Hypothese zu eng:** „Es geht um einen Teller.“ Eine Hypothese erklärt den ganzen Text, nicht eine Stelle.
+  - type: section
+    id: text
+    title: Der Text
+    blocks:
+      - type: text
+        text: |
+          Franz Kafka schrieb diese sehr kurze Geschichte 1920. Lies sie zweimal. Die Zeilennummern brauchst du für die
+          Belege. Wenn du willst, markiere beim Lesen Stellen, die dir als Beobachtung oder Beleg wichtig sind. Das ist nur
+          für dich und wird nicht geprüft.
+      - type: vue-component
+        id: fabel-lesen
+        component: TextReader
+        props:
+          id: kleine-fabel
+          name: Kleine Fabel
+          text: { file: kleine-fabel }
+          credit: { file: kleine-fabel, as: credit }
+          categories:
+            - { id: beleg, name: Beleg }
+            - { id: beobachtung, name: Beobachtung }
+          numberEvery: 1
+        nojs: { file: kleine-fabel }
+      - type: multiple-choice
+        id: erste-deutung
+        text: Probier es zuerst ohne Treppe. Welche Sätze über die Maus kannst du mit dem Text belegen? Wähle alle aus.
+        options:
+          - text: Die Maus hat sich die Mauern, die sie einengen, zuerst selbst gewünscht.
+            correct: true
+            info: In den Zeilen 3 und 4 ist sie glücklich, dass sie endlich Mauern sieht. Das stützt diese Deutung.
+          - text: Die Katze will der Maus mit ihrem Rat wirklich helfen.
+            correct: false
+            info: Gleich nach dem Rat frisst die Katze die Maus. Das spricht gegen eine Hilfe.
+          - text: Die Maus will aus den Mauern zurück in die weite Welt.
+            correct: false
+            info: Davon steht nichts da. In Zeile 2 machte ihr die Weite Angst, in Zeile 3 ist sie über die Mauern froh.
+          - text: Die Maus sieht am Ende keinen Weg mehr, der sie rettet.
+            correct: true
+            info: In Zeile 7 steht vor ihr die Falle, und dann frisst die Katze sie.
+          - text: Die Maus hat die offene Welt am Anfang nicht als Freiheit erlebt, sondern als Bedrohung.
+            correct: true
+            info: In Zeile 2 sagt sie, dass sie vor der Weite Angst hatte.
+        explanation: Mehrere Deutungen können richtig sein, auch wenn sie in verschiedene Richtungen zeigen. Jede braucht eine Stelle im Text.
+      - type: single-choice
+        id: deutung-oder-nacherzaehlung
+        text: "In Kafkas „Kleiner Fabel“ läuft eine Maus zwischen Mauern auf eine Falle zu, am Ende frisst eine Katze sie. Welcher Satz ist eine Deutung, die am Text hält?"
+        options:
+          - text: Die Maus hat Angst, weil die Welt breit ist, und ist dann froh über die Mauern.
+            correct: false
+            info: Das erzählt nur nach, was in den Zeilen 2 bis 4 steht.
+          - text: Die Mauern, über die sich die Maus freut, werden für sie zur Falle.
+            correct: true
+            info: Das steht so nicht da. Du schließt es aus den Zeilen 3 bis 7.
+          - text: Die Maus hätte mutiger sein sollen.
+            correct: false
+            info: Das ist eine Meinung. Sie sagt nicht, was der Text bedeutet, und hat keine Zeile.
+          - text: Die Katze hat der Maus schon lange nachgestellt.
+            correct: false
+            info: Davon steht nichts im Text. Die Katze erscheint erst in Zeile 9.
+        explanation: Eine Deutung geht über das hinaus, was dasteht, bleibt aber an einer Stelle festgemacht.
+  - type: section
+    id: treppe
+    title: Die Treppe bauen
+    blocks:
+      - type: text
+        text: |
+          Tippe zuerst den Baustein an, dann die Stufe. Was nicht passt, kommt auf „passt nicht“. Eine **Kette** ist eine
+          Beobachtung mit ihrem Beleg und der Deutung dazu. Oben drüber kommt die Hypothese.
+      - type: vue-component
+        id: treppe-eine
+        component: Deutungstreppe
+        props:
+          modus: bauen
+          stufen: 4
+          ketten: 1
+          text: { file: kleine-fabel }
+          credit: Franz Kafka, Kleine Fabel (1920), gemeinfrei
+          numberEvery: 1
+          bausteine: { data: deutungen-fabel }
+          texte: &treppe
+            bauen: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“.
+            pruefen: Was sagen die Belege zur Hypothese? Entscheide dann.
+            stufen:
+              - { stufe: 1, name: Beobachtung, frage: Was steht da? }
+              - { stufe: 2, name: Beleg, frage: Wo steht es? }
+              - { stufe: 3, name: Deutung, frage: Was bedeutet es? }
+              - { stufe: 4, name: Hypothese, frage: Worum geht es im ganzen Text? }
+            passtNicht: passt nicht
+            vorrat: Bausteine
+            ablegen: hier ablegen
+            textAufklappen: Der Text zum Nachlesen
+            zeilen: Text mit Zeilennummern
+            zeilename: "Zeile {zeile}"
+            zeileKurz: "Z. {zeile}"
+            zeilenKurz: "Z. {von}–{bis}"
+            stufe: "Stufe {stufe} {name}, {n} Bausteine"
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Wieder bei den Bausteinen: {karte}"
+            unbeantwortet: Lege erst jeden Baustein auf eine Stufe oder auf „passt nicht“. Fehlt noch ein Beleg zu einer Deutung, wähle ihn aus.
+            paarFrage: Welcher Beleg stützt das?
+            paarLeer: Beleg wählen
+            meldungen:
+              deutungAlsBeobachtung: "Auf {stufe} liegt: {baustein} – Steht das so im Text, oder schließt du es? Lies Zeile {zeile}."
+              obenBeobachtung: "Auf {stufe} liegt: {baustein} – Das steht so im Text (Zeile {zeile}). Du schließt hier noch nichts."
+              belegVerlegt: "Auf {stufe} liegt: {baustein} – Ein Zitat mit Zeile zeigt, wo etwas steht."
+              keinBeleg: "Auf {stufe} liegt: {baustein} – Ein Beleg ist ein Zitat mit Zeile. Dieser Satz zeigt keine Stelle."
+              deutungTief: "Auf {stufe} liegt: {baustein} – Frag dich: Gilt das für eine Stelle oder für den ganzen Text?"
+              hypotheseTief: "Auf {stufe} liegt: {baustein} – Frag dich: Gilt das für eine Stelle oder für den ganzen Text?"
+              zuHoch: "Auf {stufe} liegt: {baustein} – Frag dich: Gilt das für eine Stelle oder für den ganzen Text?"
+              passtDoch: "Bei „{stufe}“ liegt: {baustein} – Lies den Text noch einmal: Gibt es dafür nicht doch eine Stufe?"
+              belegAnderes: "Auf {stufe} liegt: {baustein} – Diese Stelle zeigt nichts, was zu den anderen Bausteinen passt. Lies sie noch einmal."
+              ohneGrundlage: "Auf {stufe} liegt: {baustein} – Dafür findest du keine Zeile im Text."
+              nacherzaehlung: "Auf {stufe} liegt: {baustein} – Das erzählt nur nach, was passiert. Eine Deutung sagt, was es bedeutet."
+              hypotheseEng: "Auf {stufe} liegt: {baustein} – Das gilt nur für eine Stelle. Eine Hypothese erklärt den ganzen Text."
+              paarFalsch: "„{baustein}“: Der gewählte Beleg zeigt etwas anderes. Lies seine Zeile noch einmal."
+              fehltBeleg: "Hier fehlt noch der Beleg: {baustein} – Ohne Stelle mit Zeile trägt die Deutung nicht."
+        examples:
+          accepted: [{ seed: 1, answer: { "h-halt": 4, "fehl-katze": 0, "angst-d1": 3, "angst-e": 2, "angst-b": 1 } }]
+          rejected: [{ seed: 1, answer: { "h-halt": 4, "fehl-katze": 0, "angst-d1": 3, "angst-e": 1, "angst-b": 1 } }]
+      - type: text
+        text: Jetzt liegen zwei Ketten vor dir. Lege auch die Deutungen ab, dann erscheint darunter eine Auswahl. Wähle für jede Deutung den Beleg, der sie stützt. Eine Hypothese genügt für beide.
+      - type: vue-component
+        id: treppe-zwei
+        component: Deutungstreppe
+        props:
+          modus: bauen
+          stufen: 4
+          ketten: 2
+          text: { file: kleine-fabel }
+          credit: Franz Kafka, Kleine Fabel (1920), gemeinfrei
+          numberEvery: 1
+          bausteine: { data: deutungen-fabel }
+          texte: *treppe
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "h-selbst": 4,
+                    "angst-e": 2,
+                    "fehl-zeile": 0,
+                    "enge-e": 2,
+                    "angst-d1": 3,
+                    "angst-b": 1,
+                    "enge-d1": 3,
+                    "enge-b": 1,
+                    "paar:enge-d1": "enge-e",
+                    "paar:angst-d1": "angst-e",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "h-selbst": 4,
+                    "angst-e": 2,
+                    "fehl-zeile": 0,
+                    "enge-e": 2,
+                    "angst-d1": 3,
+                    "angst-b": 1,
+                    "enge-d1": 3,
+                    "enge-b": 1,
+                    "paar:enge-d1": "angst-e",
+                    "paar:angst-d1": "enge-e",
+                  },
+              },
+            ]

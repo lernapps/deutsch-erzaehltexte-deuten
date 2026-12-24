@@ -1,0 +1,237 @@
+# Karten zum Kontext von „Nachts schlafen die Ratten doch“ (CC BY 4.0). Angaben nach den Quellen auf der Seite
+# kontext/aussen (LeMO, Wikipedia).
+- id: art
+  auftrag: "Es geht um Wolfgang Borchert und seine Geschichte „Nachts schlafen die Ratten doch“. Worüber sagt die Angabe etwas?"
+  faecher:
+    - { id: zeit, name: Entstehungszeit }
+    - { id: epoche, name: Epoche }
+    - { id: leben, name: Leben }
+  karten:
+    - {
+        id: z1,
+        fach: zeit,
+        text: "Als Borchert seine Geschichte schreibt, leben viele Menschen in Trümmern.",
+        hinweis: "Ein Name allein entscheidet nicht. Geht es um die Umstände, um eine gemeinsame Richtung oder um das Leben?",
+        grenzfall: "Der Name Borchert kommt vor. Die Angabe beschreibt aber die Umstände für viele.",
+      }
+    - {
+        id: z2,
+        fach: zeit,
+        text: "Der Hunger gehört in diesen Jahren zum Alltag.",
+        hinweis: "Geht es um die Umstände für viele, um eine Schreibweise oder um eine Person?",
+      }
+    - {
+        id: z3,
+        fach: zeit,
+        text: "Viele Familien sind durch den Krieg getrennt.",
+        hinweis: "Geht es um die Umstände für viele, um eine Schreibweise oder um eine Person?",
+      }
+    - {
+        id: z4,
+        fach: zeit,
+        text: "1945 ist der Krieg zu Ende, und in den zerstörten Städten herrscht Wohnungsnot.",
+        hinweis: "Eine Jahreszahl allein entscheidet nicht. Wen betrifft die Angabe?",
+        grenzfall: "Die Jahreszahl 1945 kommt vor. Die Angabe beschreibt aber, wie viele Menschen leben.",
+      }
+    - {
+        id: e1,
+        fach: epoche,
+        text: "Nach 1945 schreiben mehrere Autoren über zerstörte Städte und Heimkehrer.",
+        hinweis: "Geht es um eine Person oder um eine gemeinsame Richtung mehrerer?",
+      }
+    - {
+        id: e2,
+        fach: epoche,
+        text: "Borcherts Geschichte gilt als bekanntes Beispiel der Trümmerliteratur.",
+        hinweis: "Ein Name allein entscheidet nicht. Geht es um die Umstände, um eine gemeinsame Richtung oder um das Leben?",
+        grenzfall: "Der Name Borchert kommt vor. Die Angabe ordnet seine Geschichte aber einer Richtung zu.",
+      }
+    - {
+        id: e3,
+        fach: epoche,
+        text: "Die Trümmerliteratur beginnt gleich nach 1945.",
+        hinweis: "Geht es um eine Person oder um eine Richtung, in der mehrere schreiben?",
+      }
+    - {
+        id: e4,
+        fach: epoche,
+        text: "Auch Heinrich Böll schreibt in dieser Zeit über Krieg und Heimkehr.",
+        hinweis: "Ein Name allein entscheidet nicht. Geht es um die Umstände, um eine gemeinsame Richtung oder um das Leben?",
+        grenzfall: "Es steht ein Name darin. Die Angabe zeigt aber, was mehrere Autoren gemeinsam haben.",
+      }
+    - {
+        id: l1,
+        fach: leben,
+        text: "Der Autor wird 1921 in Hamburg geboren.",
+        hinweis: "Wen betrifft die Angabe, viele Menschen oder eine Person?",
+      }
+    - {
+        id: l2,
+        fach: leben,
+        text: "Als Kind hat der Autor keine Geschwister.",
+        hinweis: "Wen betrifft die Angabe, viele Menschen oder eine Person?",
+      }
+    - {
+        id: l3,
+        fach: leben,
+        text: "1945 kehrt Borchert schwer krank nach Hamburg zurück.",
+        hinweis: "Eine Jahreszahl allein entscheidet nicht. Wen betrifft die Angabe?",
+        grenzfall: "Die Jahreszahl 1945 kommt vor. Die Angabe erzählt aber vom Weg einer Person.",
+      }
+    - {
+        id: l4,
+        fach: leben,
+        text: "Wegen seiner Äußerungen kommt der Autor ins Gefängnis.",
+        hinweis: "Wen betrifft die Angabe, viele Menschen oder eine Person?",
+      }
+- id: stuetzen-truemmer
+  auftrag: "Deutung: „Der Schutt zeigt, wie sehr der Krieg die Welt der Figuren zerstört hat.“ Was gehört dazu?"
+  faecher:
+    - { id: ja, name: passt zur Deutung }
+    - { id: nein, name: hat nichts damit zu tun }
+  karten:
+    - {
+        id: t1,
+        fach: ja,
+        text: "Nach 1945 lebten viele Menschen in Städten voller Trümmer.",
+        hinweis: "Sagt die Angabe etwas darüber, wie zerstört die Welt war?",
+      }
+    - {
+        id: t2,
+        fach: ja,
+        text: "Als Borchert 1945 nach Hamburg zurückkam, war die Stadt stark zerstört.",
+        hinweis: "Sagt die Angabe etwas darüber, wie zerstört die Welt war?",
+      }
+    - {
+        id: t6,
+        fach: ja,
+        text: "In den zerstörten Städten herrschte Wohnungsnot.",
+        hinweis: "Sagt die Angabe etwas darüber, wie zerstört die Welt war?",
+      }
+    - {
+        id: t3,
+        fach: nein,
+        text: "Schon mit 15 Jahren schrieb Borchert Gedichte.",
+        hinweis: "Sagt die Angabe etwas darüber, wie zerstört die Welt war?",
+      }
+    - {
+        id: t4,
+        fach: nein,
+        text: "Die Trümmerliteratur klingt in den frühen 1950er-Jahren aus.",
+        hinweis: "Sagt die Angabe etwas darüber, wie zerstört die Welt war?",
+      }
+    - {
+        id: t7,
+        fach: nein,
+        text: "Viele Texte dieser Zeit handeln von Heimkehrern.",
+        hinweis: "Sagt die Angabe etwas darüber, wie zerstört die Welt war?",
+      }
+    - {
+        id: t5,
+        fach: nein,
+        text: "Borcherts Vater war Volksschullehrer.",
+        hinweis: "Im Text kommt ein Lehrer vor. Sagt das etwas über den Schutt?",
+        grenzfall: "Ein Lehrer kommt auch im Text vor. Über die Zerstörung sagt der Beruf des Vaters aber nichts.",
+      }
+- id: stuetzen-hunger
+  auftrag: "Deutung: „Das halbe Brot neben Jürgen zeigt, wie knapp er auf der Wache lebt.“ Was gehört dazu?"
+  faecher:
+    - { id: ja, name: passt zur Deutung }
+    - { id: nein, name: hat nichts damit zu tun }
+  karten:
+    - {
+        id: h1,
+        fach: ja,
+        text: "Nach dem Krieg war der Hunger groß.",
+        hinweis: "Sagt die Angabe etwas darüber, wie knapp das Essen war?",
+      }
+    - {
+        id: h2,
+        fach: ja,
+        text: "Dinge des täglichen Bedarfs waren knapp.",
+        hinweis: "Sagt die Angabe etwas darüber, wie knapp das Essen war?",
+      }
+    - {
+        id: h3,
+        fach: nein,
+        text: "Die Trümmerliteratur klingt in den frühen 1950er-Jahren aus.",
+        hinweis: "Sagt die Angabe etwas darüber, wie knapp das Essen war?",
+      }
+    - {
+        id: h4,
+        fach: nein,
+        text: "Viele Texte dieser Zeit sind knapp erzählt und haben wenige Figuren.",
+        hinweis: "Knapp erzählt oder knapp zu essen? Sagt die Angabe etwas über das Essen?",
+        grenzfall: "Das Wort „knapp“ kommt vor. Gemeint ist aber die Art zu erzählen, nicht das Essen.",
+      }
+    - {
+        id: h5,
+        fach: nein,
+        text: "Die Geschichte erschien 1947 in dem Buch „An diesem Dienstag“.",
+        hinweis: "Sagt die Angabe etwas darüber, wie knapp das Essen war?",
+      }
+- id: textleben
+  auftrag: Woher weiß man das, aus dem Text, nur von außen oder aus keinem von beiden?
+  faecher:
+    - { id: text, name: Das zeigt der Text }
+    - { id: aussen, name: Das weiß man nur von außen }
+    - { id: nichts, name: Belegt ist es nirgends }
+  karten:
+    - {
+        id: x1,
+        fach: text,
+        text: "Jürgen ist neun Jahre alt.",
+        hinweis: "Suche eine Zeile. Findest du sie nicht, frage, woher man es sonst wissen kann.",
+      }
+    - {
+        id: x2,
+        fach: text,
+        text: "Jürgen hält seit Sonnabend Wache.",
+        hinweis: "Suche eine Zeile. Findest du sie nicht, frage, woher man es sonst wissen kann.",
+      }
+    - {
+        id: x3,
+        fach: text,
+        text: "Jürgens kleiner Bruder liegt unter den Mauern.",
+        hinweis: "Klingt nach Wissen über den Krieg. Steht es vielleicht trotzdem im Text?",
+        grenzfall: "Es klingt nach Geschichtswissen. Die Geschichte sagt es aber selbst.",
+      }
+    - {
+        id: a1,
+        fach: aussen,
+        text: "Die Geschichte entstand im Januar 1947.",
+        hinweis: "Suche eine Zeile. Findest du sie nicht, frage, woher man es sonst wissen kann.",
+      }
+    - {
+        id: a2,
+        fach: aussen,
+        text: "Der Autor kam schwer krank aus dem Krieg zurück.",
+        hinweis: "Der Autor steht nicht in der Geschichte. Woher weiß man das dann?",
+      }
+    - {
+        id: a3,
+        fach: aussen,
+        text: "Nach 1945 lagen viele Städte in Trümmern.",
+        hinweis: "Die Geschichte zeigt eine Ruine. Spricht die Angabe aber von dieser Ruine oder von vielen Städten?",
+        grenzfall: "Auch die Geschichte zeigt Trümmer. Dass es viele Städte waren, weiß man aber nur von außen.",
+      }
+    - {
+        id: n1,
+        fach: nichts,
+        text: "Die Geschichte erzählt, wie Borchert seinen Bruder verlor.",
+        hinweis: "Prüfe beides: Steht es im Text? Weiß man es über den Autor?",
+        grenzfall: "Borchert war ein Einzelkind. Die Geschichte ist erfunden, der Erzähler ist nicht der Autor.",
+      }
+    - {
+        id: n2,
+        fach: nichts,
+        text: "Die Geschichte spielt in Hamburg.",
+        hinweis: "Nennt der Text eine Stadt? Und sagt die Angabe über den Autor, wo die Geschichte spielt?",
+        grenzfall: "Borchert stammt aus Hamburg. Der Text nennt aber keine Stadt.",
+      }
+    - {
+        id: n3,
+        fach: nichts,
+        text: "Der Mann mit dem Korb war früher Soldat.",
+        hinweis: "Steht etwas darüber in einer Zeile?",
+      }

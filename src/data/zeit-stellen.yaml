@@ -1,0 +1,11 @@
+# Textstellen zum Vergleich der Raffung: erzählte Zeit in Tagen, Zeilen und Tage je Zeile.
+- { text: "zwei Wochen in 1 Zeile", tage: 14, zeilen: 1, proZeile: 14.0 }
+- { text: "3 Jahre in 200 Zeilen", tage: 1095, zeilen: 200, proZeile: 5.475 }
+- { text: "1 Jahr in 10 Zeilen", tage: 365, zeilen: 10, proZeile: 36.5 }
+- { text: "4 Wochen in 14 Zeilen", tage: 28, zeilen: 14, proZeile: 2.0 }
+- { text: "10 Jahre in 50 Zeilen", tage: 3650, zeilen: 50, proZeile: 73.0 }
+- { text: "5 Tage in 50 Zeilen", tage: 5, zeilen: 50, proZeile: 0.1 }
+- { text: "6 Monate in 2 Zeilen", tage: 180, zeilen: 2, proZeile: 90.0 }
+- { text: "20 Jahre in 400 Zeilen", tage: 7300, zeilen: 400, proZeile: 18.25 }
+- { text: "3 Tage in 6 Zeilen", tage: 3, zeilen: 6, proZeile: 0.5 }
+- { text: "1 Tag in 4 Zeilen", tage: 1, zeilen: 4, proZeile: 0.25 }

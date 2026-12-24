@@ -1,0 +1,130 @@
+# Signale für das Erzählverhalten (Sortieren), eigene Sätze (CC BY 4.0).
+- id: signale
+  auftrag: Jede Karte ist ein kurzer Ausschnitt. Welches Erzählverhalten zeigt er?
+  faecher:
+    - { id: auktorial, name: auktorial }
+    - { id: personal, name: personal }
+    - { id: neutral, name: neutral }
+  karten:
+    - id: a-brief
+      fach: auktorial
+      text: Was Paul nicht wissen konnte, war, dass der Brief seit Montag beim Nachbarn lag.
+      hinweis: Weiß diese Stimme mehr als Paul?
+    - id: a-leser
+      fach: auktorial
+      text: Ihr werdet euch wundern, liebe Leser, aber diese Geschichte beginnt mit einem Gummistiefel.
+      hinweis: An wen wendet sich die Stimme hier?
+    - id: a-kommentar
+      fach: auktorial
+      text: "Es ist nun einmal so: Wer morgens trödelt, muss später rennen."
+      hinweis: Ist das ein Gedanke einer Figur, oder spricht jemand von oben über alle?
+    - id: a-zwei
+      fach: auktorial
+      text: Ida hielt die Prüfung für leicht, ihr Bruder hielt sie für unmöglich, und beide irrten sich gewaltig.
+      hinweis: In wie viele Köpfe schaut die Stimme, und wer urteilt über beide?
+      grenzfall: "Die Stimme kennt die Gedanken von zwei Figuren und urteilt über beide. Das kann keine Figur."
+    - id: a-damals
+      fach: auktorial
+      text: Ich war damals sieben und glaubte, Hunde könnten lesen. Heute weiß ich es besser.
+      hinweis: Weiß die Stimme, die erzählt, mehr als das Kind damals?
+      grenzfall: "Trotz „ich“: Die Stimme blickt zurück, weiß mehr als das Kind von damals und kommentiert es."
+    - id: p-schuh
+      fach: personal
+      text: Schon Viertel vor acht! Wo steckte bloß der zweite Schuh?
+      hinweis: Wessen Gedanken stehen hier fast wörtlich da?
+    - id: p-nora
+      fach: personal
+      text: Nora fragte sich, ob der Lehrer den Fleck auf dem Heft bemerkt hatte.
+      hinweis: Weißt du, was der Lehrer denkt, oder nur, was Nora sich fragt?
+    - id: p-flur
+      fach: personal
+      text: Der Flur kam Elif heute endlos vor, und jeder Schritt klang viel zu laut.
+      hinweis: Wem kommt der Flur so vor?
+      grenzfall: "Das Wort „denken“ fehlt. Trotzdem erlebst du den Flur so, wie Elif ihn wahrnimmt."
+    - id: p-name
+      fach: personal
+      text: Ich hielt den Atem an. Hatte da gerade jemand meinen Namen gesagt?
+      hinweis: Weiß die Stimme in diesem Augenblick mehr als die Figur?
+    - id: p-uhr
+      fach: personal
+      text: Er sah auf die Uhr. Noch zwölf Minuten, dann hatte er es endlich hinter sich.
+      hinweis: Wer freut sich hier darauf, dass es vorbei ist?
+      grenzfall: "Er-Form ist nicht auktorial: Du bist im Kopf der Figur und erfährst nicht mehr als sie."
+    - id: n-koffer
+      fach: neutral
+      text: Der Mann stellte den Koffer ab, sah auf die Uhr und setzte sich auf die Bank.
+      hinweis: Erfährst du etwas, das eine Kamera nicht aufnehmen könnte?
+    - id: n-rufen
+      fach: neutral
+      text: "„Hast du das gesehen?“, rief Ole. Mira zuckte mit den Schultern."
+      hinweis: Sagt dir die Stimme, was Ole oder Mira denken?
+    - id: n-angst
+      fach: neutral
+      text: "„Ich habe richtig Angst“, sagte Jule und zog die Decke bis ans Kinn."
+      hinweis: Wer sagt, dass Jule Angst hat, die Figur laut oder die Erzählstimme?
+      grenzfall: "Das Gefühl steht nur in der wörtlichen Rede. Die Erzählstimme berichtet, was man hört und sieht."
+    - id: n-regen
+      fach: neutral
+      text: Frau Demir schloss das Fenster. Der Regen schlug gegen die Scheibe.
+      hinweis: Wertet oder deutet die Stimme irgendetwas?
+    - id: n-tasche
+      fach: neutral
+      text: Er sah auf die Uhr, nahm seine Tasche und ging zur Tür.
+      hinweis: Erfährst du, warum er das tut oder was er dabei fühlt?
+      grenzfall: "Er-Form ist nicht auktorial: Hier siehst du nur, was der Mann tut."
+- id: wirkung
+  auftrag: Jeder Satz wirkt anders. Was erlebst du beim Lesen?
+  faecher:
+    - { id: raetseln, name: Ich muss selbst schließen }
+    - { id: miterleben, name: Ich erlebe mit der Figur }
+    - { id: vorwissen, name: Ich weiß mehr als die Figur }
+  karten:
+    - id: w-ruth-n
+      fach: raetseln
+      text: Ruth schloss die Schublade ab und steckte den Schlüssel in den Schuh.
+      hinweis: Steht hier ein Gedanke, ein Vorauswissen oder nur eine Handlung?
+    - id: w-ruth-p
+      fach: miterleben
+      text: Ruth schloss die Schublade ab. Niemand durfte den Brief je sehen, niemand!
+      hinweis: Wessen Gedanke steht im zweiten Satz?
+    - id: w-ruth-a
+      fach: vorwissen
+      text: Ruth schloss die Schublade ab, doch schon am Sonntag würde ihr Bruder den Schlüssel finden.
+      hinweis: Kann Ruth jetzt schon wissen, was am Sonntag geschieht?
+    - id: w-fenster
+      fach: raetseln
+      text: Er stand lange am Fenster und rührte sich nicht.
+      hinweis: Erfährst du, warum er dort steht?
+      grenzfall: "Er-Form heißt nicht Überblick: Du siehst nur, was der Mann tut, und musst den Grund selbst erschließen."
+    - id: w-zug
+      fach: miterleben
+      text: Noch drei Minuten! Wenn der Zug jetzt bloß nicht ohne ihn abfuhr.
+      hinweis: Wer bangt hier, und weiß die Stimme mehr als er?
+    - id: w-karte
+      fach: vorwissen
+      text: Fröhlich steckte Aylin die Karte ein, die sie später vergeblich suchen sollte.
+      hinweis: Weiß Aylin in diesem Augenblick, was mit der Karte geschieht?
+    - id: w-brot
+      fach: raetseln
+      text: "Frau Berg schnitt das Brot, legte das Messer weg und schwieg."
+      hinweis: Sagt dir jemand, warum sie schweigt?
+    - id: w-tuer
+      fach: raetseln
+      text: "„Du gehst?“, fragte Ali. Sein Vater zog die Schuhe an."
+      hinweis: Erfährst du, was die beiden denken oder fühlen?
+    - id: w-note
+      fach: miterleben
+      text: Gleich kam die Note. Bitte, bitte keine Fünf!
+      hinweis: Wessen Bitte steht hier, und weißt du mehr als diese Person?
+    - id: w-schritte
+      fach: miterleben
+      text: Ich hörte Schritte im Treppenhaus. Kamen die etwa zu uns?
+      hinweis: Weiß die Stimme in diesem Augenblick, wer da kommt?
+    - id: w-drachen
+      fach: vorwissen
+      text: Tom ließ den Drachen steigen, nichts ahnend von dem Sturm, der hinter dem Hügel aufzog.
+      hinweis: Kann Tom sehen, was hinter dem Hügel geschieht?
+    - id: w-brief
+      fach: vorwissen
+      text: Lea lachte über den Brief. Wir wissen schon, dass ihr das Lachen bald vergehen wird.
+      hinweis: Wer weiß hier, was bald geschieht?

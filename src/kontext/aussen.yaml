@@ -1,0 +1,133 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wissen von außen
+description: Zu einer Geschichte Angaben zu Entstehungszeit, Epoche und Leben unterscheiden.
+competencies: [text-und-kontext]
+scope: |
+  Kontext gibt es in drei Arten: Entstehungszeit (wann und unter welchen Umständen ein Text entstand), Epoche
+  (eine gemeinsame literarische Richtung), Leben (Angaben zur Autorin oder zum Autor). Ort und Zeit einer Geschichte
+  stehen nur fest, wenn der Text sie nennt.
+blocks:
+  - type: section
+    id: prinzip
+    title: Eine Säule neben der Treppe
+    blocks:
+      - type: text
+        text: |
+          Ich kann einen Erzähltext mit seiner **Entstehungszeit** und mit dem **Leben** seiner Autorin oder seines Autors
+          in Beziehung setzen.
+
+          Neben die Belege aus dem Text kommt Wissen von außen, der **Kontext**. Er hilft dir zu verstehen, warum eine
+          Stelle so wirkt.
+      - type: table
+        caption: Welche Arten von Kontext gibt es?
+        header: [Art, Frage]
+        rows:
+          - ["**Entstehungszeit**", "Wann und unter welchen Umständen entstand der Text?"]
+          - ["**Epoche**", "Welche Art zu schreiben hatten damals mehrere gemeinsam?"]
+          - ["**Leben**", "Was weiß man über die Autorin oder den Autor?"]
+      - type: definition
+        term: Kontext
+        explanation: Wissen von außen zum Text, etwa zur Entstehungszeit, zur Epoche oder zum Leben. Er kann eine Deutung stützen, ersetzt aber keinen Beleg.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Der Autor war im Krieg, also war auch der Erzähler im Krieg.“ Der **Erzähler** gehört zum Text, die
+              **Autorin** oder der **Autor** lebt in unserer Welt.
+  - type: section
+    id: text
+    title: Die Geschichte
+    blocks:
+      - type: text
+        text: Lies zuerst die Geschichte, ohne Wissen über den Autor. Borchert setzt bei wörtlicher Rede keine Anführungszeichen.
+      - type: vue-component
+        id: ratten-lesen
+        component: TextReader
+        props:
+          id: ratten
+          name: Nachts schlafen die Ratten doch
+          text: { file: nachts-schlafen-die-ratten-doch }
+          credit: { file: nachts-schlafen-die-ratten-doch, as: credit }
+          categories:
+            - { id: beleg, name: Beleg }
+            - { id: beobachtung, name: Beobachtung }
+        nojs: { file: nachts-schlafen-die-ratten-doch, as: markdown }
+  - type: section
+    id: wissen
+    title: Was man von außen weiß
+    blocks:
+      - type: text
+        text: |
+          **Leben:** Wolfgang Borchert wurde am 20. Mai 1921 in Hamburg geboren, als einziges Kind eines
+          Volksschullehrers und einer Mundartautorin. Er schrieb früh Gedichte, begann eine
+          Buchhändlerlehre, brach sie ab und wurde Schauspieler. 1941 wurde er zum Kriegsdienst eingezogen. Er wurde
+          verwundet, war krank und saß mehrmals im Gefängnis, auch wegen seiner Äußerungen. 1945 floh er aus
+          französischer Gefangenschaft und kam schwer krank nach Hamburg zurück. Er starb am 20. November 1947 in Basel.
+          ([LeMO, Biografie Wolfgang Borchert](https://www.hdg.de/lemo/biografie/wolfgang-borchert),
+          [Wikipedia, Wolfgang Borchert](https://de.wikipedia.org/wiki/Wolfgang_Borchert))
+
+          Hamburg war seit 1943 durch Luftangriffe stark zerstört
+          ([Wikipedia, Operation Gomorrha](https://de.wikipedia.org/wiki/Operation_Gomorrha)).
+
+          **Entstehungszeit:** Die Geschichte entstand im Januar 1947 und erschien im selben Jahr in dem Buch „An diesem
+          Dienstag“ ([Wikipedia, Nachts schlafen die Ratten doch](https://de.wikipedia.org/wiki/Nachts_schlafen_die_Ratten_doch)).
+          Viele Menschen lebten damals in Trümmern. Der Hunger war groß, Wohnungen und Dinge des täglichen Bedarfs
+          fehlten, und der Krieg hatte Familien auseinandergerissen
+          ([LeMO, Alltag nach 1945](https://www.hdg.de/lemo/kapitel/nachkriegsjahre/alltag)).
+
+          **Epoche:** Die Geschichte gilt als bekanntes Beispiel der Trümmerliteratur, wie auch Texte von Böll
+          ([Wikipedia, Trümmerliteratur](https://de.wikipedia.org/wiki/Tr%C3%BCmmerliteratur)).
+      - type: definition
+        term: Epoche
+        explanation: Eine Zeit, in der viele literarische Texte Merkmale gemeinsam haben.
+      - type: definition
+        term: Trümmerliteratur
+        explanation: Literatur von 1945 bis in die frühen 1950er-Jahre, oft über zerstörte Städte und Heimkehrer, knapp erzählt und mit wenigen Figuren.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: art-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-kontext }
+          auswahl: art
+          anzahl: 6
+          texte:
+            karte: Wähle zu jeder Angabe eine Art von Kontext.
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Angabe an: „{karte}“. „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: Ordne jede Angabe zu.
+            grenzfall: Diese Angaben waren knifflig
+        examples:
+          accepted: [{ seed: 1, answer: { l4: leben, z2: zeit, z4: zeit, e3: epoche, l3: leben, e4: epoche } }]
+          rejected: [{ seed: 1, answer: { l4: zeit, z2: zeit, z4: zeit, e3: epoche, l3: leben, e4: epoche } }]
+      - type: single-choice
+        id: wo-spielt
+        text: "Jemand schreibt: „Die Geschichte spielt in Hamburg, denn Borchert kommt aus Hamburg.“ Was stimmt?"
+        options:
+          - text: Es steht so im Text, denn die Schuttwüste gehört zu Hamburg.
+            correct: false
+            info: Der Text beschreibt eine Ruine, nennt aber nicht, in welcher Stadt sie steht.
+          - text: Der Text nennt keine Stadt. Die Aussage schließt vom Leben des Autors auf die Geschichte.
+            correct: true
+            info: Ob eine Stadt gemeint ist, müsste die Geschichte zeigen. Das Leben des Autors belegt es nicht.
+          - text: Das ist sicher, weil eine Geschichte immer dort spielt, wo die Autorin oder der Autor lebt.
+            correct: false
+            info: Autorinnen und Autoren können jeden Ort erfinden. Die Geschichte muss nicht zu ihrem Wohnort passen.
+        explanation: Was der Text nicht sagt, ist nur eine Vermutung von außen.
+      - type: single-choice
+        id: fehlt-was
+        text: "Jemand begründet: „Jürgen wacht, weil der Krieg viele Familien zerrissen hat.“ Was fehlt, damit die Begründung trägt?"
+        options:
+          - text: Eine zweite Angabe, die den Krieg und seine Folgen noch genauer beschreibt.
+            correct: false
+            info: Mehr Wissen von außen zeigt noch immer nichts am Text.
+          - text: Eine Angabe zum Leben des Autors, die zu Jürgens Alter und Lage passt.
+            correct: false
+            info: Das Leben des Autors sagt nichts darüber, was die Figur tut.
+          - text: Eine Textstelle, die zeigt, was Jürgen tut und warum er es überhaupt tut.
+            correct: true
+            info: Der Kontext kann erklären, aber erst eine Stelle zeigt, was die Figur tut.
+        explanation: Kontext steht neben dem Beleg und ersetzt ihn nie.

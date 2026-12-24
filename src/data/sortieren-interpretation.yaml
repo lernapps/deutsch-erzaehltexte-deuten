@@ -1,0 +1,84 @@
+# Karten zum Sortieren (Komponente aus E21): Sätze eines Hauptteils zur „Kleinen Fabel“ den Stufen der Deutungstreppe
+# zuordnen. Für diese App geschrieben (CC BY 4.0).
+- id: fabel
+  auftrag: Diese Sätze stammen aus Hauptteilen zur „Kleinen Fabel“. Auf welche Stufe der Treppe gehört jeder Satz?
+  faecher:
+    - { id: beobachtung, name: "Beobachtung: Was steht da?" }
+    - { id: beleg, name: "Beleg: Wo steht es?" }
+    - { id: deutung, name: "Deutung: Was bedeutet es?" }
+  karten:
+    - {
+        id: b1,
+        fach: beobachtung,
+        text: "Die Maus spricht über die Welt, die immer enger wird.",
+        hinweis: "Prüfe: Steht das so im Text, oder wird etwas geschlossen? Gibt es ein Zitat mit Zeile?",
+      }
+    - {
+        id: b2,
+        fach: beobachtung,
+        text: "Am Ende frisst die Katze die Maus.",
+        hinweis: "Prüfe: Steht das so im Text, oder wird etwas geschlossen? Gibt es ein Zitat mit Zeile?",
+      }
+    - {
+        id: b3,
+        fach: beobachtung,
+        text: "Zuerst hat die Maus Angst vor der Weite, später sieht sie Mauern.",
+        hinweis: "Prüfe: Steht das so im Text, oder wird etwas geschlossen? Gibt es ein Zitat mit Zeile?",
+      }
+    - {
+        id: b4,
+        fach: beobachtung,
+        text: "Die Katze sagt der Maus, sie solle anders laufen.",
+        hinweis: "Prüfe: Gibt der Satz nur wieder, was gesagt wird, ohne Anführungszeichen und ohne Schluss daraus?",
+        grenzfall: "Die Katze wird nur wiedergegeben, ohne Zitat und ohne Deutung. Das bleibt eine Beobachtung.",
+      }
+    - {
+        id: e1,
+        fach: beleg,
+        text: "„die Welt wird enger mit jedem Tag“ (Z. 1)",
+        hinweis: "Prüfe: Zeigt der Satz nur eine Stelle mit Anführungszeichen und Zeile?",
+      }
+    - {
+        id: e2,
+        fach: beleg,
+        text: "In Zeile 7 heißt es: „dort im Winkel steht die Falle, in die ich laufe“.",
+        hinweis: "Prüfe: Zeigt der Satz nur eine Stelle mit Anführungszeichen und Zeile?",
+      }
+    - {
+        id: e3,
+        fach: beleg,
+        text: "„Du musst nur die Laufrichtung ändern“ (Z. 8)",
+        hinweis: "Prüfe: Zeigt der Satz nur eine Stelle mit Anführungszeichen und Zeile?",
+      }
+    - {
+        id: e4,
+        fach: beleg,
+        text: "„war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah“ (Z. 3–4)",
+        hinweis: "Prüfe: Zeigt der Satz nur eine Stelle mit Anführungszeichen und Zeile?",
+      }
+    - {
+        id: d1,
+        fach: deutung,
+        text: "Die Mauern, über die sich die Maus freut, werden ihr zum Gefängnis.",
+        hinweis: "Prüfe: Steht das wörtlich im Text, oder wird gesagt, was es bedeutet?",
+        grenzfall: "Ohne „zeigt“ oder „bedeutet“ ist es trotzdem eine Deutung: Von einem Gefängnis steht nichts im Text.",
+      }
+    - {
+        id: d2,
+        fach: deutung,
+        text: "Der Rat der Katze wirkt wie Spott, weil er zu spät kommt.",
+        hinweis: "Prüfe: Steht das wörtlich im Text, oder wird gesagt, was es bedeutet?",
+      }
+    - {
+        id: d3,
+        fach: deutung,
+        text: "Die Maus sucht Halt und läuft gerade dadurch in die Enge.",
+        hinweis: "Prüfe: Steht das wörtlich im Text, oder wird gesagt, was es bedeutet?",
+      }
+    - {
+        id: d4,
+        fach: deutung,
+        text: "Dass die Maus „glücklich“ ist (Z. 3), zeigt, wie sehr die Weite sie bedrückt hat.",
+        hinweis: "Prüfe: Hört der Satz bei der Stelle auf, oder sagt er auch, was sie bedeutet?",
+        grenzfall: "Der Satz enthält ein Zitat, ist aber eine Deutung: Er sagt, was die Stelle bedeutet. So sieht ein fertiger Satz im Hauptteil aus.",
+      }

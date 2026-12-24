@@ -1,0 +1,147 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Raffen, decken, dehnen
+description: Zeitraffung, Zeitdeckung und Zeitdehnung an Textstellen erkennen.
+competencies: [erzaehlzeit-und-erzaehlte-zeit]
+scope: |
+  Zeitraffung (erzählte Zeit länger als Erzählzeit), Zeitdeckung (beide etwa gleich, vor allem in wörtlicher Rede und
+  bei genau beschriebenen kurzen Handlungen), Zeitdehnung (Erzählzeit länger als erzählte Zeit, etwa mit Gedanken in
+  einem Augenblick). Wörtliche Rede ist nicht automatisch Zeitdeckung.
+blocks:
+  - type: section
+    id: prinzip
+    title: Drei Tempos
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du sagen: **Ich kann Zeitraffung, Zeitdeckung und Zeitdehnung erkennen.**
+
+          Vergleiche immer die beiden Uhren: die erzählte Zeit in der Geschichte und die Erzählzeit beim Lesen.
+      - type: table
+        caption: Woran erkennst du die drei Tempos?
+        header: [Tempo, Beispiel]
+        rows:
+          - ["**Zeitraffung**", "„Die Jahre vergingen.“"]
+          - ["**Zeitdeckung**", "„Komm her“, sagte sie."]
+          - ["**Zeitdehnung**", "Ein Blinzeln in fünf Sätzen"]
+      - type: definition
+        term: Zeitraffung
+        explanation: Die erzählte Zeit ist länger als die Erzählzeit.
+      - type: definition
+        term: Zeitdeckung
+        explanation: Erzählte Zeit und Erzählzeit sind etwa gleich lang.
+      - type: definition
+        term: Zeitdehnung
+        explanation: Die Erzählzeit ist länger als die erzählte Zeit.
+      - type: note
+        title: Die Probe
+        blocks:
+          - type: text
+            text: Spiel die Stelle nach und lies dabei laut mit. Bist du viel früher fertig als das Geschehen, ist es Raffung. Bist du gleichzeitig fertig, Deckung. Liest du noch, wenn alles schon passiert ist, Dehnung.
+  - type: section
+    id: kamera
+    title: Das Tempo einstellen
+    blocks:
+      - type: vue-component
+        id: tempo-bestimmen
+        component: ErzaehlerKamera
+        props:
+          regler: { data: regler-tempo }
+          szenen: { data: szenen-tempo }
+          modus: bestimmen
+          fragen: tempo
+          texte: &kamera
+            bestimmen: Lies die Stelle. Stell den Regler „Tempo“ passend ein.
+            waehlen: Der Regler steht fest. Wähle die Fassung, die zu diesem Tempo passt.
+            fassung: "Fassung {n}"
+            falschBestimmen: "Der Regler {regler} passt nicht: „{gewaehlt}“. {hinweis}"
+            falschWaehlen: "Diese Fassung passt nicht zum Regler {regler}. {hinweis}"
+            weitere: "Insgesamt passen {n} Regler noch nicht."
+            unbeantwortet: Stell zuerst den Regler ein oder wähle eine Fassung.
+        examples:
+          accepted: [{ seed: 1, answer: { "tempo": "raffung" } }]
+          rejected: [{ seed: 1, answer: { "tempo": "nicht-raffung" } }]
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Über viele Jahre hinweg wuchs der Baum.“ Jemand sagt: „Viel Zeit, also Dehnung.“
+
+              Falsch herum: Dehnung heißt, das **Erzählen** dauert länger als das Geschehen. Hier vergehen Jahre in einem Satz,
+              das ist **Raffung**.
+      - type: vue-component
+        id: tempo-waehlen
+        component: ErzaehlerKamera
+        props:
+          regler: { data: regler-tempo }
+          szenen: { data: szenen-tempo }
+          modus: waehlen
+          fragen: tempo
+          texte: *kamera
+        examples:
+          accepted: [{ seed: 1, answer: { "fassung": "raffung" } }]
+          rejected: [{ seed: 1, answer: { "fassung": "deckung" } }]
+  - type: section
+    id: sortieren
+    title: Stellen sortieren
+    blocks:
+      - type: vue-component
+        id: tempo-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-zeit }
+          auswahl: tempo
+          anzahl: 6
+          texte:
+            karte: Wie ist das Tempo an jeder Stelle?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Stelle an: {karte} – „{gewaehlt}“ passt hier nicht. {hinweis}"
+            unbeantwortet: Ordne jede Stelle zu.
+            grenzfall: Gut gelöst. Diese Stellen waren knifflig
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "r3": "raffung",
+                    "r4": "raffung",
+                    "d3": "dehnung",
+                    "r2": "raffung",
+                    "k2": "deckung",
+                    "d2": "dehnung",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "r3": "dehnung",
+                    "r4": "raffung",
+                    "d3": "dehnung",
+                    "r2": "raffung",
+                    "k2": "deckung",
+                    "d2": "dehnung",
+                  },
+              },
+            ]
+      - type: single-choice
+        id: tempo-irrtum
+        text: "In einer Geschichte steht: „Ich warte seit einer Stunde“, sagte er. Ben meint: „Eine Stunde in einer Zeile, also Zeitraffung.“ Welche Antwort berichtigt Ben richtig?"
+        options:
+          - text: Die Stunde wird nur erwähnt. Erzählt wird sein kurzer Satz, und der dauert etwa so lange wie das Lesen.
+            correct: true
+            info: Gemessen wird, wie lange das erzählte Geschehen dauert, hier das Sprechen.
+          - text: Die Stunde ist viel länger als die Zeile, deshalb ist das sogar eine besonders starke Zeitraffung.
+            correct: false
+            info: In dieser Zeile vergeht keine Stunde. Die Figur spricht nur über sie.
+          - text: Eine Stunde ist für Zeitraffung zu kurz, dafür müssten in der Geschichte Tage oder Jahre vergehen.
+            correct: false
+            info: Auch Minuten können gerafft werden. Entscheidend ist der Vergleich mit dem Lesen.
+          - text: Er ärgert sich über das Warten, so wird der Augenblick wichtig, und das ist dann Zeitdehnung.
+            correct: false
+            info: Ärger allein ändert das Tempo nicht. Dafür müsste das Erzählen länger dauern als das Geschehen.
+        explanation: Eine Zeitangabe in der Rede ist nicht die erzählte Zeit der Stelle. Hier ist es Zeitdeckung.

@@ -1,0 +1,13 @@
+title: Zeit im Erzählen
+summary: Du unterscheidest Erzählzeit und erzählte Zeit und erkennst Raffung, Dehnung und Rückblende.
+pages: [zeit-und-text, tempo, rueckblende, ganzer-text]
+scope: Erzählzeit und erzählte Zeit, Zeitraffung, Zeitdeckung, Zeitdehnung, Rückblende und Vorausdeutung in Erzähltexten.
+selfAssessment:
+  pages:
+    - exercises:
+        - /zeit/zeit-und-text/#staerkste-raffung
+        - /zeit/zeit-und-text/#zwei-uhren
+        - /zeit/tempo/#tempo-bestimmen
+    - exercises:
+        - /zeit/rueckblende/#sprung-sortieren
+        - /zeit/rueckblende/#zeitstrahl
