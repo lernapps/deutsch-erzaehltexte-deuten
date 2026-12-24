@@ -60,8 +60,14 @@ blocks:
             weitere: "Insgesamt passen {n} Regler noch nicht."
             unbeantwortet: Stell alle Regler ein.
         examples:
-          accepted: [{ seed: 1, answer: { verhalten: auktorial } }]
-          rejected: [{ seed: 1, answer: { verhalten: nicht-auktorial } }]
+          accepted:
+            - seed: 1
+              answer:
+                verhalten: auktorial
+          rejected:
+            - seed: 1
+              answer:
+                verhalten: nicht-auktorial
       - type: text
         text: Jetzt bestimmst du Erzählform und Erzählverhalten getrennt. Denk daran, dass die Er-Form nichts über das Verhalten sagt.
       - type: vue-component
@@ -81,8 +87,16 @@ blocks:
             weitere: "Insgesamt passen {n} Regler noch nicht."
             unbeantwortet: Stell beide Regler ein.
         examples:
-          accepted: [{ seed: 1, answer: { form: ich, verhalten: auktorial } }]
-          rejected: [{ seed: 1, answer: { form: nicht-ich, verhalten: auktorial } }]
+          accepted:
+            - seed: 1
+              answer:
+                form: ich
+                verhalten: auktorial
+          rejected:
+            - seed: 1
+              answer:
+                form: nicht-ich
+                verhalten: auktorial
   - type: section
     id: waehlen
     title: Umgekehrt
@@ -100,8 +114,14 @@ blocks:
           auswahl: "kuchen,haltestelle,nachricht"
           texte: *texte
         examples:
-          accepted: [{ seed: 1, answer: { fassung: er-personal } }]
-          rejected: [{ seed: 1, answer: { fassung: er-auktorial } }]
+          accepted:
+            - seed: 1
+              answer:
+                fassung: er-personal
+          rejected:
+            - seed: 1
+              answer:
+                fassung: er-auktorial
       - type: single-choice
         id: satz-dazu
         text: "Neutral erzählt ist: „Herr Sommer stellte zwei Tassen auf den Tisch und sah zur Uhr.“ Welcher zweite Satz macht daraus einen personalen Text?"

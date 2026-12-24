@@ -145,6 +145,22 @@
       fach: wl
       text: "Eine ganze Buchseite beschreibt, was einem Jungen während eines Niesens durch den Kopf geht."
       hinweis: "Wie lange dauert ein Niesen?"
+    - id: u7
+      fach: vk
+      text: "Ein Satz nennt, dass ein Großvater sein ganzes Leben lang im selben Haus wohnte."
+      hinweis: "Wie lang ist ein Leben, und wie lang ein Satz?"
+    - id: u8
+      fach: wl
+      text: "Drei Seiten lang zögert ein Mädchen, bevor es auf den Klingelknopf drückt."
+      hinweis: "Wie lange dauert das Zögern wohl, und wie lange liest du drei Seiten?"
+    - id: u9
+      fach: vl
+      text: "Ein dickes Buch erzählt auf 900 Seiten vom Bau eines Doms über hundert Jahre."
+      hinweis: "Lies beide Angaben getrennt: die Jahre und die Seiten."
+    - id: u10
+      fach: wk
+      text: "„Halt!“ Ein einziges Wort, dann endet das Kapitel."
+      hinweis: "Wie lange dauert der Ruf, und wie viel Text ist es?"
 - id: sprungtext
   auftrag: Diese Sätze stehen in „Der Sprung“. Wie geht die Geschichte an jeder Stelle mit der Zeit um?
   faecher:
@@ -172,4 +188,21 @@
     - id: s5
       fach: dehnung
       text: "Ihre Zehen lösten sich von der Kante, eine nach der anderen."
-      hinweis: "Wie schnell verlassen die Zehen beim Springen wirklich die Kante?"
+      hinweis: "Die Zehen lösen sich mitten im Absprung. Was dauert länger, das Loslösen oder das Lesen?"
+      grenzfall: "Für sich allein könnte man auch an Zeitdeckung denken. Hier wird aber jeder Zeh einzeln erzählt, obwohl beim Springen alle fast gleichzeitig abheben."
+    - id: s6
+      fach: dehnung
+      text: "Und noch immer war sie nicht auf der Höhe des Fünfers."
+      hinweis: "Wie lange dauert der Fall bis dorthin, und wie viel wurde davor schon erzählt?"
+    - id: s7
+      fach: dehnung
+      text: "Eine Mücke schien neben ihr in der Luft stillzustehen."
+      hinweis: "Was passiert mit der Zeit, wenn sogar eine Mücke stillzustehen scheint?"
+    - id: s8
+      fach: deckung
+      text: "Sie sprang."
+      hinweis: "Wie lange dauert der Absprung, und wie lange die zwei Wörter?"
+    - id: s9
+      fach: deckung
+      text: "Dann schlug das Wasser über ihr zusammen."
+      hinweis: "Spiel das Geräusch mit und lies dabei."

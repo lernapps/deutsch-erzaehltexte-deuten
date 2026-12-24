@@ -51,7 +51,7 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: Viel erzählte Zeit heißt nicht viel Erzählzeit. Du musst beide Uhren einzeln ablesen.
+            text: Viel erzählte Zeit heißt nicht viel Erzählzeit. Du musst beide Uhren einzeln ablesen. Je mehr erzählte Zeit auf eine Zeile kommt, desto stärker wird gerafft.
   - type: section
     id: uebung
     title: Übung
@@ -69,9 +69,9 @@ blocks:
           - text: Die Erzählzeit kann man an Zeilen oder Seiten messen.
             correct: true
             info: Mehr Zeilen bedeuten mehr Zeit zum Lesen.
-          - text: Die erzählte Zeit hängt davon ab, wie schnell du liest.
-            correct: false
-            info: Wie schnell du liest, ändert nur die Uhr bei dir. In der Geschichte vergeht dieselbe Zeit.
+          - text: Auch ein einziger kurzer Satz kann von vielen Jahren erzählen.
+            correct: true
+            info: "„Zwanzig Jahre vergingen.“ ist schnell gelesen und umfasst viel erzählte Zeit."
         explanation: Die erzählte Zeit gehört zur Geschichte, die Erzählzeit zum Erzählen und Lesen.
       - type: single-choice
         id: staerkste-raffung
@@ -112,25 +112,23 @@ blocks:
             unbeantwortet: Ordne jede Stelle zu.
             grenzfall: Gut gelöst. Diese Stellen waren knifflig
         examples:
-          accepted: [{ seed: 1, answer: { "u4": "wk", "u5": "vk", "u3": "vl", "u2": "wl", "u6": "wl" } }]
-          rejected: [{ seed: 1, answer: { "u4": "vk", "u5": "vk", "u3": "vl", "u2": "wl", "u6": "wl" } }]
+          accepted: [{ seed: 1, answer: { "u9": "vl", "u3": "vl", "u6": "wl", "u5": "vk", "u10": "wk" } }]
+          rejected: [{ seed: 1, answer: { "u9": "wl", "u3": "vl", "u6": "wl", "u5": "vk", "u10": "wk" } }]
       - type: generated
-        id: lesezeit
+        id: raffung-vergleich
         given:
-          a: { int: [10, 60], step: 10 }
-          b: { int: [80, 200], step: 10 }
-          j: { oneOf: [25, 30, 40, 50] }
+          s: { pick: 3, distinct: true, from: { data: zeit-stellen } }
+        where:
+          - "map(reverse(sortBy(s, proZeile)), text) != map(reverse(sortBy(s, tage)), text)"
+          - "map(reverse(sortBy(s, proZeile)), text) != map(sortBy(s, zeilen), text)"
         task:
-          text: "Stelle A hat {{a}} Zeilen und erzählt von {{j}} Jahren. Stelle B hat {{b}} Zeilen und erzählt von einer Minute. Du liest 10 Zeilen in einer Minute. Um wie viele Minuten ist die Erzählzeit von B länger als die von A?"
-        answer: { value: "(b - a) / 10", compare: { number: { format: integer } } }
+          text: Welche Stelle rafft stärker? Ordne die drei Stellen. Oben steht die, die am stärksten rafft.
+        answer: { value: "map(reverse(sortBy(s, proZeile)), text)", compare: order }
         mistakes:
-          - value: "j"
-            message: Du hast mit der erzählten Zeit gerechnet. Die Erzählzeit hängt nur davon ab, wie lange man liest.
-          - value: "b / 10"
-            message: Das ist die ganze Erzählzeit von B. Gefragt ist der Unterschied zu A.
-          - value: "b - a"
-            message: Das ist der Unterschied in Zeilen. Rechne ihn in Lesezeit um.
-        hint: Bestimme für jede Stelle zuerst, wie lange du liest. Die Angaben zur Geschichte brauchst du dafür nicht.
+          - value: "map(reverse(sortBy(s, tage)), text)"
+            message: Du hast nur nach der erzählten Zeit geordnet. Es kommt darauf an, auf wie viele Zeilen sie sich verteilt.
+          - value: "map(sortBy(s, zeilen), text)"
+            message: Du hast nur nach der Länge des Textes geordnet. Es kommt auch darauf an, wie viel Zeit darin vergeht.
+        hint: Schätze für jede Stelle, wie viel Zeit ungefähr auf eine einzige Zeile kommt.
         steps:
-          - "Erzählzeit: Teile bei jeder Stelle die Zeilen durch 10. A hat {{a}} Zeilen, B hat {{b}} Zeilen."
-          - "Der Unterschied beider Lesezeiten ist {{answer}} Minuten. B erzählt trotzdem von viel weniger Zeit als A."
+          - Teile bei jeder Stelle die erzählte Zeit durch die Zahl der Zeilen. Je mehr Zeit auf eine Zeile kommt, desto stärker die Raffung.

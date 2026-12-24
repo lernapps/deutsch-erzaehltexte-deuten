@@ -19,6 +19,7 @@ const props = defineProps<{
       id: string;
       satz: string;
       dauer: string;
+      sekunden: number;
       zeilen: number;
       hinweis: string;
       rueck?: { satz: string; zeilen?: number };
@@ -51,6 +52,8 @@ const props = defineProps<{
     rueck: string;
     voraus: string;
     unbeantwortet: string;
+    dehntFrage: string;
+    falschDehnung: string;
     textfolge: string;
     falschPlatz: string;
     uebersehen: string;
@@ -75,6 +78,7 @@ const arten: Art[] = ["reihe", "rueck", "voraus"];
 const gelegt = ref<Record<string, number>>({});
 const art = ref<Record<string, Art>>({});
 const gewaehlt = ref<string | undefined>(undefined);
+const dehnt = ref<string | undefined>(undefined);
 const meldung = ref("");
 const wurzel = ref<HTMLElement | null>(null);
 
@@ -84,6 +88,7 @@ watch(
     gelegt.value = {};
     art.value = {};
     gewaehlt.value = undefined;
+    dehnt.value = undefined;
     meldung.value = "";
     emit("answer", undefined);
   },
@@ -98,16 +103,21 @@ watch(
 const aufPlatz = (platz: number) => karten.value.find((k) => gelegt.value[k.id] === platz);
 
 function melden(): void {
-  const fertig = karten.value.every((k) => gelegt.value[k.id] !== undefined && art.value[k.id] !== undefined);
+  const fertig =
+    dehnt.value !== undefined &&
+    karten.value.every((k) => gelegt.value[k.id] !== undefined && art.value[k.id] !== undefined);
   emit(
     "answer",
     fertig
-      ? Object.fromEntries(
-          karten.value.flatMap((k) => [
-            [k.id, gelegt.value[k.id] as number],
-            [artSchluessel(k.id), art.value[k.id] as string],
-          ]),
-        )
+      ? {
+          ...Object.fromEntries(
+            karten.value.flatMap((k) => [
+              [k.id, gelegt.value[k.id] as number],
+              [artSchluessel(k.id), art.value[k.id] as string],
+            ]),
+          ),
+          dehnt: dehnt.value as string,
+        }
       : undefined,
   );
 }
@@ -135,6 +145,11 @@ function tippe(platz: number): void {
   melden();
 }
 
+function waehleDehnung(id: string): void {
+  dehnt.value = id;
+  melden();
+}
+
 function markiere(id: string, wert: Art): void {
   art.value = { ...art.value, [id]: wert };
   melden();
@@ -146,7 +161,7 @@ function markiere(id: string, wert: Art): void {
     <p class="zs-auftrag">{{ texte.auftrag }}</p>
     <p class="zs-titel">{{ titel }}</p>
 
-    <div class="zs-bild" role="group" :aria-label="texte.strahl">
+    <div class="zs-bild zs-kopf" role="group" :aria-label="texte.strahl">
       <div class="zs-enden" aria-hidden="true">
         <span>{{ texte.frueher }}</span
         ><span>{{ texte.spaeter }} →</span>
@@ -171,6 +186,8 @@ function markiere(id: string, wert: Art): void {
           <span class="zs-nr">{{ aufPlatz(p)?.nr ?? "–" }}</span>
         </button>
       </div>
+    </div>
+    <div class="zs-bild zs-unten">
       <p class="zs-spurname">{{ texte.erzaehlzeit }}</p>
       <div class="zs-reihe zs-spur" :style="{ '--n': plaetze.length }" aria-hidden="true">
         <div v-for="p in plaetze" :key="p" class="zs-saeule">
@@ -212,6 +229,13 @@ function markiere(id: string, wert: Art): void {
         </fieldset>
       </li>
     </ol>
+    <fieldset class="zs-art zs-folge">
+      <legend>{{ texte.dehntFrage }}</legend>
+      <label v-for="k in karten" :key="k.id" class="zs-wahl" :class="{ 'zs-an': dehnt === k.id }">
+        <input type="radio" :name="`${name}-dehnt`" :checked="dehnt === k.id" @change="waehleDehnung(k.id)" />
+        {{ fuellen(texte.karte, { n: k.nr }) }}
+      </label>
+    </fieldset>
     <p class="zs-meldung" aria-live="polite">{{ meldung }}</p>
   </div>
 </template>
@@ -229,6 +253,21 @@ function markiere(id: string, wert: Art): void {
   border-radius: 0.5rem;
   background: var(--page-surface);
   padding: 0.5rem;
+}
+/* Bei schmalen Bildschirmen liegen die Karten weit unter dem Strahl, deshalb läuft er mit. */
+.zs-kopf {
+  position: sticky;
+  top: 0.5rem;
+  z-index: 2;
+}
+.zs-unten {
+  margin-top: 0.4rem;
+}
+.zs-folge {
+  margin-top: 0.75rem;
+}
+.zs-folge legend {
+  font-weight: 700;
 }
 .zs-enden {
   display: flex;

@@ -76,10 +76,14 @@ blocks:
           fehlten, und der Krieg hatte Familien auseinandergerissen
           ([LeMO, Alltag nach 1945](https://www.hdg.de/lemo/kapitel/nachkriegsjahre/alltag)).
 
-          **Epoche:** Die Geschichte gilt als bekanntes Beispiel der **Trümmerliteratur**. So nennt man eine Richtung, die
-          gleich nach 1945 begann und in den frühen 1950er-Jahren ausklang. Ihre Texte handeln oft von zerstörten Städten
-          und von Heimkehrern, sind knapp erzählt und haben wenige Figuren, etwa bei Böll und Borchert
+          **Epoche:** Die Geschichte gilt als bekanntes Beispiel der Trümmerliteratur, wie auch Texte von Böll
           ([Wikipedia, Trümmerliteratur](https://de.wikipedia.org/wiki/Tr%C3%BCmmerliteratur)).
+      - type: definition
+        term: Epoche
+        explanation: Eine Zeit, in der viele literarische Texte Merkmale gemeinsam haben.
+      - type: definition
+        term: Trümmerliteratur
+        explanation: Literatur von 1945 bis in die frühen 1950er-Jahre, oft über zerstörte Städte und Heimkehrer, knapp erzählt und mit wenigen Figuren.
   - type: section
     id: uebung
     title: Übung

@@ -29,6 +29,8 @@ const texte = {
   erzaehlteZeit: "{dauer}",
   zeile: "{n} Zeile",
   zeilen: "{n} Zeilen",
+  dehntFrage: "Dehnt?",
+  falschDehnung: "Dehnung {nr}",
 } as Props["texte"];
 const props: Props = { geschichten, modus: "erzaehlung", texte };
 const seeds = Array.from({ length: 500 }, (_, i) => i + 1);
@@ -110,6 +112,22 @@ describe("Zeitstrahl", () => {
     expect(reason(task, mitArt(vor, "reihe"), props)).toBe(`Übersehen ${nr(vor)}`);
     expect(reason(task, mitArt(vor, "rueck"), props)).toBe(`Richtung ${nr(vor)}`);
     expect(reason(task, mitArt(reihe, "rueck"), props)).toBe(`Kein Sprung ${nr(reihe)}`);
+  });
+
+  it("fragt nach der Stelle, die eindeutig am stärksten dehnt", () => {
+    for (const seed of seeds) {
+      const task = generate(seed, props);
+      const tempo = task.erzaehlt
+        .map((id) => ({ id, wert: stelle(props, task, id).zeilen / stelle(props, task, id).ereignis.sekunden }))
+        .sort((a, b) => b.wert - a.wert);
+      expect(tempo[0]?.id).toBe(task.dehnt);
+      expect(tempo[0]!.wert).toBeGreaterThan(2 * tempo[1]!.wert);
+    }
+    const task = generate(1, props);
+    const andere = task.erzaehlt.find((id) => id !== task.dehnt) as string;
+    const antwort = { ...solution(task), dehnt: andere };
+    expect(check(task, antwort)).toBe(false);
+    expect(reason(task, antwort, props)).toBe(`Dehnung ${task.erzaehlt.indexOf(andere) + 1}`);
   });
 
   it("beschreibt die Aufgabe in der Folge des Textes", () => {

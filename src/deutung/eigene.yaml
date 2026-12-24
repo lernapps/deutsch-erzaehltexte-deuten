@@ -25,8 +25,6 @@ blocks:
     id: belege
     title: Belege finden
     blocks:
-      - type: text
-        text: Zu vier Deutungen sucht dein Blick die passende Stelle. Markiere jeweils die Wörter, die die Deutung stützen. Mit „Neue Aufgabe“ kommt die nächste.
       - type: single-choice
         id: ganzer-text
         text: Welcher Satz besteht die erste Probe und ist eine Hypothese zum ganzen Text?
@@ -41,6 +39,8 @@ blocks:
             correct: true
             info: Der Satz verbindet Weite, Mauern und Ende und deutet sie.
         explanation: Eine Hypothese gilt für alle Teile des Textes und sagt, was sie bedeuten.
+      - type: text
+        text: Jetzt suchst du zu vier Deutungen die Stelle, die sie belegt. Markiere die Wörter. Mit „Neue Aufgabe“ kommt die nächste.
       - type: vue-component
         id: belege-markieren
         component: MarkingExercise

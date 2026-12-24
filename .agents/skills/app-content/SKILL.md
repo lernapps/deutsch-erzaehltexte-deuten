@@ -32,12 +32,12 @@ Fünf Kapitel in `src/app.yaml`: verhalten (das-brauchst-du, drei-arten, einstel
 ## Exercise patterns
 
 Komponenten in `src/components/`, Texte über Props, Daten in `src/data/`, Herkunft im Dateikopf:
-- `Deutungstreppe` (K-09, aus `deutsch-figuren-und-innere-welt`; hier Prop `numberEvery`): `bauen`, `pruefen`. Daten `deutungen-fabel.yaml`, `deutungen-hypothesen.yaml`, `deutungen-zelt.yaml`. `pruefen` braucht auch alle `bauen`-Texte (dort leere Strings).
+- `Deutungstreppe` (K-09, aus `deutsch-figuren-und-innere-welt`; hier Prop `numberEvery`; `bauen` zieht nur Kettenpaare, für die eine Hypothese beide trägt; `pruefen`: stützt ein Beleg und widerspricht ein anderer, gilt nur „ändern“, widerspricht einer und keiner stützt, nur „verwerfen“): `bauen`, `pruefen`. Daten `deutungen-fabel.yaml`, `deutungen-hypothesen.yaml`, `deutungen-zelt.yaml`. `pruefen` braucht auch alle `bauen`-Texte (dort leere Strings).
 - `ErzaehlerKamera`, `ErzaehlerKameraAnzeige`, `KameraBild` (K-08, aus E22; Bild reagiert hier auch auf `verhalten`): Regler `form`, `verhalten` in `regler.yaml` mit `szenen.yaml`; Regler `tempo` in `regler-tempo.yaml` mit `szenen-tempo.yaml`. Fassungen einer Tempo-Szene haben gleich viele Sätze.
-- `Zeitstrahl` (K-12, nur Modus `erzaehlung`, hier gebaut): `zeitstrahl.yaml`. Neue Geschichte: Ereignisse in zeitlicher Folge, jeder Satz mit eigener absoluter Zeitangabe, `rueck` und `voraus` sind optionale Varianten.
+- `Zeitstrahl` (K-12, nur Modus `erzaehlung`, hier gebaut): `zeitstrahl.yaml` (mit `sekunden` je Ereignis für die Folgefrage zur Dehnung). Drei Stellen nach Raffung ordnen: `zeit-stellen.yaml`. Neue Geschichte: Ereignisse in zeitlicher Folge, jeder Satz mit eigener absoluter Zeitangabe, `rueck` und `voraus` sind optionale Varianten.
 - `Schreibfahrplan` und Anzeige (K-01, aus `deutsch-schule-und-beruf`): `schreibformen-interpretation.yaml`.
 - `Sortieren` (E21): `sortieren-{verhalten,zeit,kontext,interpretation}.yaml`; jede Runde braucht Karten mit `grenzfall`. `Textbaukasten`: `textbausteine-verhalten.yaml`.
-- `TextReader`, `MarkingExercise` (K-16).
+- `TextReader`, `MarkingExercise` (K-16; hier auch mit Prop `numberEvery`).
 - `TextNachlesen` (hier gebaut): langer Text zum Aufklappen mit Zeilennummern, auf den Kontextseiten; markiert und speichert nichts.
 
 ## Figures
@@ -49,7 +49,7 @@ Treppe, Kamera, Zeitstrahl und Fahrplan zeichnen die Komponenten selbst; keine B
 - Kafka, „Kleine Fabel“ (`kleine-fabel.md`): Beim Bau der Chinesischen Mauer, Berlin 1931, S. 59, Abschrift de.wikisource (gegen den Scan korrekturgelesen). Schreibung heutig, Wörter unverändert.
 - Borchert, „Nachts schlafen die Ratten doch“: zwei Abschriften verglichen, nicht an der gedruckten Ausgabe und an keinem Scan geprüft; Stand im Front Matter.
 - Kontextangaben (LeMO/hdg.de, Wikipedia): Links auf den Seiten.
-- Eigene Texte (`unser-zelt.md`, `der-schal.md`, `zeit-der-sprung.md`, `zeit-das-fahrrad.md`, alle Szenen): CC BY 4.0, im Front Matter als `CC-BY-4.0`.
+- Eigene Texte (`unser-zelt.md` (erfundener Autor Timo Falk, mit Kette `weise` zur Erzählweise), `der-schal.md`, `zeit-der-sprung.md`, `zeit-das-fahrrad.md`, alle Szenen): CC BY 4.0, im Front Matter als `CC-BY-4.0`.
 
 ## Adding a chapter or round
 
@@ -68,3 +68,5 @@ Treppe, Kamera, Zeitstrahl und Fahrplan zeichnen die Komponenten selbst; keine B
 - Kein Wort einer Angabe oder Karte verrät allein das Fach (etwa ein Autorenname, „hatte“): Gegenkarten einbauen.
 - Zitierte Verben stehen im Deutungstext im Präsens; Zitate passen grammatisch in den Satz (Regelwerk § 76, § 78, § 79).
 - Jede Übung zu einem Text zeigt ihn oder lässt ihn aufklappen.
+- Markierstellen satzweise anlegen, damit eine richtige Teilmarkierung nicht als falsch gilt.
+- Fachwörter stehen als `definition` auf der einführenden Seite und damit im Glossar.

@@ -8,7 +8,8 @@
 // Eine Geschichte hat Ereignisse in zeitlicher Folge (Daten). Jeder Satz trägt seine eigene Zeitangabe, deshalb ist die
 // Folge ohne die Stellung im Text lösbar. Ein Ereignis mit `rueck` kann später erzählt werden (Rückblende), eines mit
 // `voraus` früher (Vorausdeutung), jeweils um mindestens zwei Stellen, damit klar ist, welches aus der Reihe fällt.
-// Antwort: je Ereignis der Platz (1 = am frühesten) und unter `art:<id>` „reihe“, „rueck“ oder „voraus“.
+// Antwort: je Ereignis der Platz (1 = am frühesten) und unter `art:<id>` „reihe“, „rueck“ oder „voraus“; dazu unter
+// `dehnt` die Kennung der Stelle mit den meisten Zeilen je Sekunde erzählter Zeit (Folgefrage zur Erzählzeit).
 
 import { fuellen, zufall } from "./Zufall.ts";
 
@@ -26,6 +27,8 @@ export interface Ereignis {
   satz: string;
   /** Die erzählte Zeit der Stelle, z. B. „ein Monat“. */
   dauer: string;
+  /** Die erzählte Zeit in Sekunden, ungefähr; nur für die Folgefrage. */
+  sekunden: number;
   /** Die Erzählzeit der Stelle in Zeilen. */
   zeilen: number;
   /** Worauf man achten soll, ohne den Platz zu nennen. */
@@ -71,6 +74,9 @@ export interface Texte {
   rueck: string;
   voraus: string;
   unbeantwortet: string;
+  dehntFrage: string;
+  /** Mit {nr}. */
+  falschDehnung: string;
   /** Rückmeldungen. */
   textfolge: string;
   /** Mit {nr}, {hinweis}, {n}. */
@@ -99,6 +105,8 @@ export interface Task {
   /** Je Ereignis der Rang in der Zeit, ab 1. */
   rang: Record<string, number>;
   art: Record<string, Art>;
+  /** Die Kennung der Stelle, die am stärksten dehnt. */
+  dehnt: string;
 }
 
 export type Answer = Record<string, number | string>;
@@ -173,8 +181,17 @@ export function generate(seed: number, props: Props): Task {
     }
   }
   const id = (i: number) => (g.ereignisse[i] as Ereignis).id;
+  const art = (i: number) => zuege.find((z) => z.index === i)?.art;
+  // Zeilen je Sekunde, mit den Zeilen der Fassung, die in dieser Aufgabe erzählt wird
+  const tempo = (e: Ereignis, i: number) => {
+    const a = art(i);
+    return ((a === undefined ? undefined : e[a]?.zeilen) ?? e.zeilen) / e.sekunden;
+  };
+  const werte = g.ereignisse.map(tempo);
+  const dehnt = id(werte.indexOf(Math.max(...werte)));
   return {
     geschichte: g.id,
+    dehnt,
     erzaehlt: folge.map(id),
     rang: Object.fromEntries(g.ereignisse.map((e, i) => [e.id, i + 1])),
     art: Object.fromEntries(g.ereignisse.map((e, i) => [e.id, zuege.find((z) => z.index === i)?.art ?? "reihe"])),
@@ -183,16 +200,22 @@ export function generate(seed: number, props: Props): Task {
 
 export function check(task: Task, answer: Answer | undefined): boolean {
   if (answer === undefined || answer === null) return false;
-  return task.erzaehlt.every((id) => answer[id] === task.rang[id] && answer[artSchluessel(id)] === task.art[id]);
+  return (
+    answer["dehnt"] === task.dehnt &&
+    task.erzaehlt.every((id) => answer[id] === task.rang[id] && answer[artSchluessel(id)] === task.art[id])
+  );
 }
 
 export function solution(task: Task): Answer {
-  return Object.fromEntries(
-    task.erzaehlt.flatMap((id) => [
-      [id, task.rang[id] as number],
-      [artSchluessel(id), task.art[id] as string],
-    ]),
-  );
+  return {
+    ...Object.fromEntries(
+      task.erzaehlt.flatMap((id) => [
+        [id, task.rang[id] as number],
+        [artSchluessel(id), task.art[id] as string],
+      ]),
+    ),
+    dehnt: task.dehnt,
+  };
 }
 
 export function wrong(task: Task): Answer {
@@ -218,7 +241,10 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     });
   }
   const id = task.erzaehlt.find((x) => answer[artSchluessel(x)] !== task.art[x]);
-  if (id === undefined) return undefined;
+  if (id === undefined) {
+    const gewaehlt = task.erzaehlt.indexOf(String(answer["dehnt"])) + 1;
+    return fuellen(t.falschDehnung, { nr: gewaehlt });
+  }
   const vorlage =
     task.art[id] === "reihe" ? t.keinSprung : answer[artSchluessel(id)] === "reihe" ? t.uebersehen : t.richtung;
   return fuellen(vorlage, { nr: nr(id) });
@@ -240,20 +266,30 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
   };
   const nachZeit = [...task.erzaehlt].sort((a, b) => (task.rang[a] as number) - (task.rang[b] as number));
   return {
-    task: [t.auftrag, "", `**${g.titel}**`, "", ...task.erzaehlt.map((id, i) => `${i + 1}. ${karte(id)}`)].join("\n"),
+    task: [
+      t.auftrag,
+      "",
+      `**${g.titel}**`,
+      "",
+      ...task.erzaehlt.map((id, i) => `${i + 1}. ${karte(id)}`),
+      "",
+      t.dehntFrage,
+    ].join("\n"),
     solution: nachZeit
       .map((id) => {
         const art = task.art[id] as Art;
         return `- ${fuellen(t.karte, { n: task.erzaehlt.indexOf(id) + 1 })}: ${stelle(props, task, id).satz} – ${t[art]}`;
       })
+      .concat(`- ${t.dehntFrage} ${fuellen(t.karte, { n: task.erzaehlt.indexOf(task.dehnt) + 1 })}`)
       .join("\n"),
   };
 }
 
 export const about = {
-  task: "Zeitstrahl zu einer Geschichte: Die Karten stehen in der Reihenfolge, in der der Text erzählt. Das Kind legt sie auf den Strahl in der Reihenfolge, in der alles geschah, und wählt zu jeder Karte „in der Reihe“, „Rückblende“ oder „Vorausdeutung“. Darunter zeigt eine zweite Spur die Erzählzeit in Zeilen. Dann drückt es „Prüfen“.",
-  answer: "Je Karte ein Platz auf dem Strahl und eine Art.",
-  correct: "Richtig, wenn jede Karte auf ihrem Platz liegt und genau die vorgezogenen und nachgeholten markiert sind.",
+  task: "Zeitstrahl zu einer Geschichte: Die Karten stehen in der Reihenfolge, in der der Text erzählt. Das Kind legt sie auf den Strahl in der Reihenfolge, in der alles geschah, und wählt zu jeder Karte „in der Reihe“, „Rückblende“ oder „Vorausdeutung“. Darunter zeigt eine zweite Spur die Erzählzeit in Zeilen. Zuletzt wählt es die Karte, die am stärksten dehnt. Dann drückt es „Prüfen“.",
+  answer: "Je Karte ein Platz auf dem Strahl und eine Art, dazu die Karte, die am stärksten dehnt.",
+  correct:
+    "Richtig, wenn jede Karte auf ihrem Platz liegt und genau die vorgezogenen und nachgeholten markiert sind und die stärkste Dehnung gewählt ist.",
   mistakes: [
     "Die Reihenfolge des Textes für die Reihenfolge des Geschehens halten.",
     "Eine Rückblende oder Vorausdeutung nicht markiert.",

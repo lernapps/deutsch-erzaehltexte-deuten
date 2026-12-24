@@ -24,23 +24,33 @@ blocks:
         props:
           text: { file: zeit-der-sprung }
           credit: { file: zeit-der-sprung, as: credit }
+          numberEvery: 1
           tasks:
-            - task: Markiere die Stelle, an der der Text am stärksten dehnt.
+            - task: "Markiere den ganzen Abschnitt, in dem der Sprung gedehnt erzählt wird: alle Sätze nach „Sie sprang.“ bis kurz vor dem Eintauchen."
               category: Zeitdehnung
+              share: 0.12
               passages:
-                - "Ihre Zehen lösten sich von der Kante, eine nach der anderen. Sie sah das Wasser, blau und glatt wie ein Teller. Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte. Eine Mücke schien neben ihr in der Luft stillzustehen. Und noch immer war sie nicht auf der Höhe des Fünfers."
-            - task: Markiere die Rückblende.
+                - "Ihre Zehen lösten sich von der Kante, eine nach der anderen."
+                - "Sie sah das Wasser, blau und glatt wie ein Teller."
+                - "Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte."
+                - "Eine Mücke schien neben ihr in der Luft stillzustehen."
+                - "Und noch immer war sie nicht auf der Höhe des Fünfers."
+            - task: Markiere beide Sätze der Rückblende.
               category: Rückblende
+              share: 0.45
               passages:
-                - "Im Juni hatte sie sich zum ersten Mal auf das Einmeterbrett getraut. Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer."
+                - "Im Juni hatte sie sich zum ersten Mal auf das Einmeterbrett getraut."
+                - "Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer."
             - task: Markiere die Vorausdeutung.
               category: Vorausdeutung
               passages:
                 - "Noch ahnte sie nicht, dass sie im nächsten Sommer jeden Tag von ganz oben springen würde."
-            - task: Markiere das Gespräch, bei dem Erzählzeit und erzählte Zeit etwa gleich sind.
+            - task: Markiere beide Sätze des Gesprächs, bei dem Erzählzeit und erzählte Zeit etwa gleich sind.
               category: Zeitdeckung
+              share: 0.35
               passages:
-                - "„Na los!“, rief Kai. „Gleich“, sagte Lina."
+                - "„Na los!“, rief Kai."
+                - "„Gleich“, sagte Lina."
         nojs: { file: zeit-der-sprung }
         examples:
           accepted: [{ seed: 1, answer: [{ "from": 51, "to": 105 }] }]
@@ -74,14 +84,14 @@ blocks:
             [
               {
                 seed: 1,
-                answer: { "s4": "dehnung", "s3": "deckung", "s1": "raffung", "s5": "dehnung", "s2": "deckung" },
+                answer: { "s9": "deckung", "s8": "deckung", "s1": "raffung", "s3": "deckung", "s4": "dehnung" },
               },
             ]
           rejected:
             [
               {
                 seed: 1,
-                answer: { "s4": "deckung", "s3": "deckung", "s1": "raffung", "s5": "dehnung", "s2": "deckung" },
+                answer: { "s9": "raffung", "s8": "deckung", "s1": "raffung", "s3": "deckung", "s4": "dehnung" },
               },
             ]
   - type: section

@@ -1,6 +1,6 @@
 ---
 title: Unser Zelt
-author: für diese App geschrieben
+author: Timo Falk (erfundener Name)
 year: 2026
 source: "Eigener Text dieser App (2026), erfundene Figuren; Zeilen dieser App"
 licence: CC-BY-4.0

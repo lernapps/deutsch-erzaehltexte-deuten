@@ -232,3 +232,37 @@ test("zwei Ketten: zu jeder Deutung gehört ihr Beleg", () => {
   const eine = generate(1, bauen);
   expect(eine.modus === "bauen" && eine.paare).toBeFalsy();
 });
+
+test("die Hypothese deckt alle Ketten der Aufgabe, bei jedem Startwert und allen Daten", () => {
+  for (const [datei, roh] of Object.entries(daten)) {
+    if (datei.endsWith("hypothesen.yaml")) continue;
+    const alle = parse(roh as string) as Baustein[];
+    for (const ketten of [1, 2]) {
+      const p: Props = { ...bauen, bausteine: alle, stufen: 4, ketten };
+      for (let seed = 1; seed <= 500; seed++) {
+        const t = generate(seed, p);
+        if (t.modus !== "bauen") throw new Error("Modus");
+        const gewaehlt = t.bausteine.map((id) => alle.find((b) => b.id === id) as Baustein);
+        const paare = new Set(gewaehlt.filter((b) => t.richtig[b.id] === 2).map((b) => b.kette));
+        const hypothesen = gewaehlt.filter((b) => t.richtig[b.id] === 4);
+        expect(paare.size, `${datei} ${seed}`).toBe(ketten);
+        expect(hypothesen, `${datei} ${seed}`).toHaveLength(1);
+        for (const k of paare) expect(hypothesen[0]?.ketten, `${datei} ${seed}`).toContain(k);
+      }
+    }
+  }
+});
+
+test("pruefen: ändern, wenn auch etwas stützt, sonst verwerfen", () => {
+  const t = {
+    modus: "pruefen" as const,
+    hypothese: "h",
+    belege: ["angst-e", "frass-e"],
+    urteile: { "angst-e": "stuetzt" as const, "frass-e": "widerspricht" as const },
+  };
+  expect(check(t, { urteile: t.urteile, entscheidung: "aendern" })).toBe(true);
+  expect(check(t, { urteile: t.urteile, entscheidung: "verwerfen" })).toBe(false);
+  const nur = { ...t, belege: ["frass-e"], urteile: { "frass-e": "widerspricht" as const } };
+  expect(check(nur, { urteile: nur.urteile, entscheidung: "verwerfen" })).toBe(true);
+  expect(check(nur, { urteile: nur.urteile, entscheidung: "aendern" })).toBe(false);
+});

@@ -29,6 +29,8 @@ const props = defineProps<{
   checked: boolean;
   /** Where the text comes from and its licence, one line below the text. */
   credit: string;
+  /** A line number stands at every n-th line, 5 when not given. */
+  numberEvery?: number;
   /** The page's language, which the explainer gives. */
   lang: string;
 }>();
@@ -44,6 +46,7 @@ const task = computed(() => generate(props.seed, props));
     :task="task.task"
     :category="task.category"
     :credit="credit"
+    :number-every="numberEvery ?? 5"
     :checked="checked"
     :lang="lang"
     @answer="(answer: MarkAnswer | undefined) => emit('answer', answer)"

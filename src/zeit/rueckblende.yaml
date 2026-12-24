@@ -91,6 +91,7 @@ blocks:
         props:
           text: { file: zeit-das-fahrrad }
           credit: { file: zeit-das-fahrrad, as: credit }
+          numberEvery: 1
           tasks:
             - task: Markiere jede Rückblende.
               category: Rückblende
@@ -114,7 +115,7 @@ blocks:
           Jetzt kommt beides zusammen. Die Karten stehen so, wie der Text sie erzählt. Lege sie auf den Strahl so, wie
           alles geschah: ganz links das Früheste. Tippe zuerst eine Karte an, dann den Platz. Sag dann bei jeder Karte,
           ob sie in der Reihe erzählt wird. Darunter siehst du, wie viele Zeilen jede Stelle bekommt: Das ist die Erzählzeit.
-          Sie hat mit der Lage auf dem Strahl nichts zu tun.
+          Sie hat mit der Lage auf dem Strahl nichts zu tun. Unten fragt dich die Aufgabe danach.
       - type: vue-component
         id: zeitstrahl
         component: Zeitstrahl
@@ -142,10 +143,12 @@ blocks:
             reihe: in der Reihe
             rueck: Rückblende
             voraus: Vorausdeutung
-            unbeantwortet: Lege jede Karte auf den Strahl und wähle bei jeder, wie sie erzählt wird.
+            unbeantwortet: Lege jede Karte auf den Strahl, wähle bei jeder, wie sie erzählt wird, und beantworte die letzte Frage.
+            dehntFrage: Welche Karte dehnt am stärksten?
+            falschDehnung: "Strahl und Markierungen stimmen. Nr. {nr} dehnt aber nicht am stärksten: Vergleiche bei jeder Karte die erzählte Zeit mit den Zeilen."
             textfolge: Du hast die Reihenfolge gelegt, in der der Text erzählt. Gefragt ist, in welcher Reihenfolge alles geschah. Achte auf die Zeitangaben.
             falschPlatz: "Noch nicht alle Karten liegen richtig. Sieh dir Nr. {nr} an. {hinweis}"
-            uebersehen: "Die Karten liegen richtig. Vergleiche bei Nr. {nr} die Nummer mit ihrem Platz auf dem Strahl und achte auf die Verbform."
+            uebersehen: "Die Karten liegen richtig. Vergleiche bei Nr. {nr} die Nummer mit ihrem Platz auf dem Strahl und achte auf Verbform und Zeitwörter."
             keinSprung: "Die Karten liegen richtig. Prüfe Nr. {nr}: Geht die Geschichte hier einfach der Reihe nach weiter?"
             richtung: "Die Karten liegen richtig. Bei Nr. {nr}: Blickt der Text zurück oder nach vorn?"
         examples:
@@ -155,18 +158,19 @@ blocks:
                 seed: 1,
                 answer:
                   {
-                    "noten": 1,
-                    "art:noten": "reihe",
-                    "riss": 3,
-                    "art:riss": "reihe",
-                    "laden": 4,
-                    "art:laden": "reihe",
-                    "buehne": 5,
-                    "art:buehne": "reihe",
-                    "urlaub": 6,
-                    "art:urlaub": "reihe",
-                    "ueben": 2,
-                    "art:ueben": "rueck",
+                    "wecker": 1,
+                    "art:wecker": "reihe",
+                    "rennen": 3,
+                    "art:rennen": "reihe",
+                    "bus": 4,
+                    "art:bus": "reihe",
+                    "laufen": 5,
+                    "art:laufen": "reihe",
+                    "lehrer": 6,
+                    "art:lehrer": "reihe",
+                    "schlaf": 2,
+                    "art:schlaf": "rueck",
+                    "dehnt": "bus",
                   },
               },
             ]
@@ -176,18 +180,19 @@ blocks:
                 seed: 1,
                 answer:
                   {
-                    "noten": 3,
-                    "art:noten": "reihe",
-                    "riss": 1,
-                    "art:riss": "reihe",
-                    "laden": 4,
-                    "art:laden": "reihe",
-                    "buehne": 5,
-                    "art:buehne": "reihe",
-                    "urlaub": 6,
-                    "art:urlaub": "reihe",
-                    "ueben": 2,
-                    "art:ueben": "rueck",
+                    "wecker": 3,
+                    "art:wecker": "reihe",
+                    "rennen": 1,
+                    "art:rennen": "reihe",
+                    "bus": 4,
+                    "art:bus": "reihe",
+                    "laufen": 5,
+                    "art:laufen": "reihe",
+                    "lehrer": 6,
+                    "art:lehrer": "reihe",
+                    "schlaf": 2,
+                    "art:schlaf": "rueck",
+                    "dehnt": "bus",
                   },
               },
             ]

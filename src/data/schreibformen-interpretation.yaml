@@ -7,7 +7,7 @@
     - Steht die Hypothese in der Einleitung?
     - Hat jeder Absatz im Hauptteil Beobachtung, Zitat mit Zeile und Deutung?
     - Steht der Text im Präsens?
-    - Prüft der Schluss die Hypothese?
+    - Prüft der Schluss die Hypothese und bewertet er den Text?
   auftraege:
     - id: fabel
       anlass: Die Klasse liest Kafkas „Kleine Fabel“ und du sollst sie deuten.
@@ -22,15 +22,11 @@
     - { id: wer, text: "Ich kläre, wer meine Deutung liest und was diese Leute schon wissen.", stationen: [1] }
     - { id: ziel, text: "Ich lege fest, was die Leserinnen und Leser am Ende verstehen sollen.", stationen: [1] }
     - { id: lesen, text: "Ich lese den Text zweimal und markiere Stellen.", stationen: [2] }
-    - { id: treppe, text: "Ich baue zu jeder Stelle Beobachtung, Beleg und Deutung.", stationen: [2] }
-    - { id: hypothese, text: "Ich formuliere eine Deutungshypothese zu meinen Ketten.", stationen: [2] }
-    - { id: einleitung, text: "Ich schreibe die Einleitung mit Basissatz und Hypothese als Sätze aus.", stationen: [3] }
-    - { id: absatz, text: "Ich mache aus jeder Kette einen Absatz in ganzen Sätzen.", stationen: [3] }
-    - { id: schluss, text: "Ich schreibe den Schluss und sage, ob die Hypothese hält.", stationen: [3] }
-    - {
-        id: praesens,
-        text: "Ich suche in meinem Text nach Verben in der Vergangenheit und ändere sie.",
-        stationen: [4],
-      }
+    - { id: treppe, text: "Ich sammle zu jeder Stelle Beobachtung, Beleg und Deutung.", stationen: [2] }
+    - { id: hypothese, text: "Ich überlege, worum es im ganzen Text gehen könnte.", stationen: [2] }
+    - { id: einleitung, text: "Aus Basissatz und Hypothese wird der Anfang meines Textes.", stationen: [3] }
+    - { id: absatz, text: "Jede Kette der Treppe wird zu einem zusammenhängenden Absatz.", stationen: [3] }
+    - { id: schluss, text: "Zum Abschluss urteile ich im Text, ob meine Hypothese hält.", stationen: [3] }
+    - { id: praesens, text: "Ich suche nach Verben in der Vergangenheit und ändere sie.", stationen: [4] }
     - { id: zitate, text: "Ich vergleiche jedes Zitat Wort für Wort mit dem Text.", stationen: [4] }
-    - { id: fragen, text: "Ich gehe die fünf Fragen der Checkliste durch.", stationen: [4] }
+    - { id: nacherzaehlt, text: "Ich streiche einen Satz, der nur nacherzählt.", stationen: [4] }

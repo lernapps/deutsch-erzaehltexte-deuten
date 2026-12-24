@@ -73,25 +73,21 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                {
-                  w-ruth-n: raetseln,
-                  w-fenster: raetseln,
-                  w-zug: miterleben,
-                  w-karte: vorwissen,
-                  w-ruth-a: vorwissen,
-                  w-ruth-p: miterleben,
-                }
+                w-brief: vorwissen
+                w-drachen: vorwissen
+                w-tuer: raetseln
+                w-brot: raetseln
+                w-fenster: raetseln
+                w-ruth-p: miterleben
           rejected:
             - seed: 1
               answer:
-                {
-                  w-ruth-n: miterleben,
-                  w-fenster: raetseln,
-                  w-zug: miterleben,
-                  w-karte: vorwissen,
-                  w-ruth-a: vorwissen,
-                  w-ruth-p: miterleben,
-                }
+                w-brief: raetseln
+                w-drachen: vorwissen
+                w-tuer: raetseln
+                w-brot: raetseln
+                w-fenster: raetseln
+                w-ruth-p: miterleben
   - type: section
     id: beobachtung
     title: Von der Erzählweise zur Beobachtung

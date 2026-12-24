@@ -250,6 +250,23 @@
             stufe: neutral,
             hinweis: "Lies Zeile 2 noch einmal: Steht da mehr, als man sehen und hören kann?",
           }
+    - id: er-personal
+      saetze:
+        - "Der Junge stand am Becken, und seine Knie fühlten sich an wie Pudding."
+        - "Rutschte diese blöde Badekappe etwa schon wieder?"
+        - "Die Trainerin sah auf ihre Uhr, hatte sie denn keine Lust auf ihn?"
+        - "„Rein mit dir!“, rief sie, und zum Überlegen blieb ihm keine Zeit."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: personal,
+            hinweis: "Lies Zeile 2 noch einmal: Wessen Stimme oder Gedanken hörst du da?",
+          }
 - id: flohmarkt
   titel: "Auf dem Flohmarkt"
   fassungen:
@@ -287,6 +304,23 @@
             stufe: neutral,
             hinweis: "Lies Zeile 1 noch einmal: Steht da mehr, als man sehen und hören kann?",
           }
+    - id: er-auktorial
+      saetze:
+        - "Das Mädchen hielt sich für eine große Händlerin, wie das in diesem Alter so ist."
+        - "Dass sie den Globus abends wieder nach Hause schleppen würde, wusste sie noch nicht."
+        - "„Was kostet der?“, fragte ein Mann, der in Wahrheit nur drei Euro bei sich hatte."
+        - "„Zehn Euro“, sagte das Mädchen, und damit war die Sache entschieden."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: auktorial,
+            hinweis: "Lies Zeile 2 noch einmal: Wer spricht hier, und wie viel kann diese Stimme wissen?",
+          }
 - id: referat
   titel: "Das Referat"
   fassungen:
@@ -323,4 +357,21 @@
             regler: verhalten,
             stufe: neutral,
             hinweis: "Lies Zeile 3 noch einmal: Steht da mehr, als man sehen und hören kann?",
+          }
+    - id: er-auktorial
+      saetze:
+        - "Ben stand neben dem Beamer und war sicher, alles zu vergessen, doch darin sollte er sich täuschen."
+        - "Auf der Leinwand war nur ein blaues Rechteck, und so würde es noch zehn Minuten bleiben."
+        - "Frau Yildiz hatte, ohne es zu merken, das falsche Kabel eingesteckt."
+        - "„Fang ruhig an“, sagte sie, was sich leichter sagt als tut."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: auktorial,
+            hinweis: "Lies Zeile 1 noch einmal: Wer spricht hier, und wie viel kann diese Stimme wissen?",
           }

@@ -10,7 +10,8 @@
 //   Stufe 2, sagt die Rückmeldung, dass der Beleg fehlt. Bei zwei Ketten wählt das Kind zusätzlich zu jeder Deutung
 //   ihren Beleg (Antwort `paar:<Deutung>`: Kennung des Belegs); welche Belege gelten, steht in den Daten (`kette`).
 // - pruefen: eine Hypothese, dazu Belege. Antwort: je Beleg ein Urteil und eine Entscheidung. Widerspricht ein Beleg,
-//   gelten „ändern“ und „verwerfen“, sonst nur „halten“.
+//   gilt „ändern“, wenn ein anderer Beleg stützt, sonst „verwerfen“; ohne Widerspruch nur „halten“.
+// - bauen mit Stufe 4: Gezogen werden nur Ketten, für die es eine gemeinsame Hypothese gibt, und nur eine solche.
 
 import { fuellen, mischen, zufall } from "./Zufall.ts";
 
@@ -91,6 +92,8 @@ export interface Texte {
   entscheidungen?: { id: Entscheidung; name: string }[] | undefined;
   /** Rückmeldung pruefen: {zeile}, {grund}. */
   falschUrteil?: string | undefined;
+  /** Rückmeldung pruefen, wenn „ändern“ und „verwerfen“ verwechselt sind. */
+  aendernOderVerwerfen?: string | undefined;
   widerspruch?: string | undefined;
   unnoetig?: string | undefined;
 }
@@ -194,6 +197,15 @@ export function vollstaendigeKetten(props: Props): string[] {
   );
 }
 
+/** Ob der Baustein eine Hypothese ist, die alle diese Ketten erklärt. */
+const deckt = (b: Baustein, ketten: string[]) => stufeVon(b) === 4 && ketten.every((k) => b.ketten?.includes(k));
+
+/** Alle Auswahlen von `anzahl` Einträgen, ohne Reihenfolge. */
+const auswahlen = (liste: string[], anzahl: number): string[][] =>
+  anzahl === 0
+    ? [[]]
+    : liste.flatMap((erste, i) => auswahlen(liste.slice(i + 1), anzahl - 1).map((rest) => [erste, ...rest]));
+
 export function generate(seed: number, props: Props): Task {
   const next = zufall(seed);
   if (props.modus === "pruefen") {
@@ -209,7 +221,14 @@ export function generate(seed: number, props: Props): Task {
   }
   const n = stufenZahl(props);
   const anzahl = Math.min(2, Math.max(1, Math.round(props.ketten ?? 1)));
-  const ketten = mischen(vollstaendigeKetten(props), next).slice(0, anzahl);
+  let ketten = mischen(vollstaendigeKetten(props), next).slice(0, anzahl);
+  if (n === 4) {
+    // nur Ketten ziehen, die eine Hypothese gemeinsam deckt
+    const gedeckt = auswahlen(vollstaendigeKetten(props), anzahl).filter((ks) =>
+      props.bausteine.some((b) => deckt(b, ks)),
+    );
+    ketten = mischen(gedeckt, next)[0] ?? ketten;
+  }
   const gewaehlt: Baustein[] = [];
   const eines = (liste: Baustein[]) => liste[Math.floor(next() * liste.length)];
   for (const kette of ketten) {
@@ -219,9 +238,7 @@ export function generate(seed: number, props: Props): Task {
     }
   }
   if (n === 4) {
-    const h = eines(
-      props.bausteine.filter((b) => stufeVon(b) === 4 && (b.ketten ?? []).some((k) => ketten.includes(k))),
-    );
+    const h = eines(props.bausteine.filter((b) => deckt(b, ketten)));
     if (h !== undefined) gewaehlt.push(h);
   }
   const fehl = mischen(
@@ -262,6 +279,10 @@ const falschesPaar = (task: Bauen, a: Record<string, number | string>) =>
 
 const widerspricht = (task: Pruefen) => task.belege.some((b) => task.urteile[b] === "widerspricht");
 
+/** Die richtige Entscheidung: Ohne Widerspruch halten, mit Stütze ändern, ohne Stütze verwerfen. */
+const sollEntscheidung = (task: Pruefen): Entscheidung =>
+  !widerspricht(task) ? "halten" : task.belege.some((b) => task.urteile[b] === "stuetzt") ? "aendern" : "verwerfen";
+
 export function check(task: Task, answer: Answer | undefined): boolean {
   if (answer === undefined || answer === null || typeof answer !== "object") return false;
   if (task.modus === "bauen") {
@@ -270,9 +291,7 @@ export function check(task: Task, answer: Answer | undefined): boolean {
   }
   const a = answer as { urteile?: Record<string, Urteil>; entscheidung?: Entscheidung };
   if (!task.belege.every((b) => a.urteile?.[b] === task.urteile[b])) return false;
-  return widerspricht(task)
-    ? a.entscheidung === "aendern" || a.entscheidung === "verwerfen"
-    : a.entscheidung === "halten";
+  return a.entscheidung === sollEntscheidung(task);
 }
 
 export function solution(task: Task): Answer {
@@ -281,7 +300,7 @@ export function solution(task: Task): Answer {
       ...task.richtig,
       ...Object.fromEntries(Object.entries(task.paare ?? {}).map(([d, b]) => [paarSchluessel(d), b[0] as string])),
     };
-  return { urteile: { ...task.urteile }, entscheidung: widerspricht(task) ? "aendern" : "halten" };
+  return { urteile: { ...task.urteile }, entscheidung: sollEntscheidung(task) };
 }
 
 export function wrong(task: Task): Answer {
@@ -373,6 +392,8 @@ function reasonPruefen(task: Pruefen, answer: Answer, props: Props): string | un
     });
   }
   const gegen = task.belege.find((b) => task.urteile[b] === "widerspricht");
+  if (gegen !== undefined && a.entscheidung !== undefined && a.entscheidung !== "halten")
+    return props.texte.aendernOderVerwerfen;
   if (gegen !== undefined)
     return fuellen(props.texte.widerspruch ?? "", {
       zeile: zeilenangabe(bausteinVon(props, gegen), props.texte),
@@ -420,10 +441,10 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
 }
 
 export const about = {
-  task: "Deutungstreppe: Neben einem Text mit Zeilennummern legt das Kind Bausteine auf die Stufen Beobachtung, Beleg und Deutung (und je nach Aufgabe Hypothese) oder auf „passt nicht“. Im Modus „prüfen“ urteilt es je Beleg, ob er eine Hypothese stützt, ihr widerspricht oder nichts dazu sagt, und entscheidet: halten, ändern oder verwerfen. Dann drückt es „Prüfen“.",
+  task: "Deutungstreppe: Neben einem Text mit Zeilennummern legt das Kind Bausteine auf die Stufen Beobachtung, Beleg und Deutung (und je nach Aufgabe Hypothese) oder auf „passt nicht“. Im Modus „prüfen“ urteilt es je Beleg, ob er eine Hypothese stützt, ihr widerspricht oder nichts dazu sagt, und entscheidet: halten, ändern (wenn ein anderer Beleg stützt) oder verwerfen (wenn keiner stützt). Dann drückt es „Prüfen“.",
   answer: "Je Baustein die Stufe (oder „passt nicht“), oder die Urteile mit Entscheidung.",
   correct:
-    "Jeder Baustein auf seiner Stufe, Fehlgriffe auf „passt nicht“. Jede Deutung, die ein Beleg der Treppe stützt, zählt; bei zwei Ketten muss zu jeder Deutung ihr Beleg gewählt sein. Widerspricht ein Beleg, darf die Hypothese nicht bleiben.",
+    "Jeder Baustein auf seiner Stufe, Fehlgriffe auf „passt nicht“. Jede Deutung, die ein Beleg der Treppe stützt, zählt; bei zwei Ketten muss zu jeder Deutung ihr Beleg gewählt sein. Widerspricht ein Beleg, wird die Hypothese geändert, wenn ein anderer sie stützt, sonst verworfen.",
   mistakes: [
     "Eine Deutung als Beobachtung gelegt, obwohl sie so nicht im Text steht.",
     "Eine Deutung ohne Grundlage im Text oder ein Beleg, der etwas anderes zeigt, auf eine Stufe gelegt.",

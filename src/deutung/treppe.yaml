@@ -19,6 +19,12 @@ blocks:
 
           Die Schritte dahin sind wie eine Treppe: Jede Stufe steht auf der darunter. Eine Deutung ohne Beleg hat keine
           Stufe unter sich und fällt herunter.
+      - type: definition
+        term: Beobachtung
+        explanation: Was im Text steht oder wie erzählt wird, noch ohne Schluss daraus.
+      - type: definition
+        term: Deutung
+        explanation: Was eine Stelle bedeutet. Du schließt es aus dem Text, und es braucht einen Beleg.
       - type: table
         caption: Die Deutungstreppe, von unten nach oben gelesen. Beispiel aus einer erfundenen Geschichte über eine Mutter, deren Sohn ausgezogen ist
         header: [Stufe, Beispiel]
@@ -30,6 +36,9 @@ blocks:
           - ["**3 · Deutung:** Was bedeutet es?", "Die Mutter wartet noch immer darauf, dass ihr Sohn zurückkommt."]
           - ["**2 · Beleg:** Wo steht es?", "„Sie stellte auch den Teller ihres Sohnes auf den Tisch“ (Z. 2)"]
           - ["**1 · Beobachtung:** Was steht da?", "Die Mutter deckt jeden Abend auch für ihren Sohn."]
+      - type: definition
+        term: Beleg
+        explanation: Ein wörtliches Zitat mit Zeile, das zeigt, wo etwas steht.
       - type: definition
         term: Deutungshypothese
         explanation: Ein Satz darüber, worum es im ganzen Text geht. Er ist vorläufig. Belege können ihn stützen, ihm widersprechen oder nichts zu ihm sagen.
@@ -76,13 +85,33 @@ blocks:
           - text: Die Katze will der Maus mit ihrem Rat wirklich helfen.
             correct: false
             info: Gleich nach dem Rat frisst die Katze die Maus. Das spricht gegen eine Hilfe.
+          - text: Die Maus will aus den Mauern zurück in die weite Welt.
+            correct: false
+            info: Davon steht nichts da. In Zeile 2 machte ihr die Weite Angst, in Zeile 3 ist sie über die Mauern froh.
           - text: Die Maus sieht am Ende keinen Weg mehr, der sie rettet.
             correct: true
             info: In Zeile 7 steht vor ihr die Falle, und dann frisst die Katze sie.
-          - text: Die Maus will aus den Mauern zurück in die weite Welt.
-            correct: false
-            info: In Zeile 2 sagt sie, dass sie vor der Weite Angst hatte. Nirgends will sie zurück.
+          - text: Die Maus hat die offene Welt am Anfang nicht als Freiheit erlebt, sondern als Bedrohung.
+            correct: true
+            info: In Zeile 2 sagt sie, dass sie vor der Weite Angst hatte.
         explanation: Mehrere Deutungen können richtig sein, auch wenn sie in verschiedene Richtungen zeigen. Jede braucht eine Stelle im Text.
+      - type: single-choice
+        id: deutung-oder-nacherzaehlung
+        text: "In Kafkas „Kleiner Fabel“ läuft eine Maus zwischen Mauern auf eine Falle zu, am Ende frisst eine Katze sie. Welcher Satz ist eine Deutung, die am Text hält?"
+        options:
+          - text: Die Maus hat Angst, weil die Welt breit ist, und ist dann froh über die Mauern.
+            correct: false
+            info: Das erzählt nur nach, was in den Zeilen 2 bis 4 steht.
+          - text: Die Mauern, über die sich die Maus freut, werden für sie zur Falle.
+            correct: true
+            info: Das steht so nicht da. Du schließt es aus den Zeilen 3 bis 7.
+          - text: Die Maus hätte mutiger sein sollen.
+            correct: false
+            info: Das ist eine Meinung. Sie sagt nicht, was der Text bedeutet, und hat keine Zeile.
+          - text: Die Katze hat der Maus schon lange nachgestellt.
+            correct: false
+            info: Davon steht nichts im Text. Die Katze erscheint erst in Zeile 9.
+        explanation: Eine Deutung geht über das hinaus, was dasteht, bleibt aber an einer Stelle festgemacht.
   - type: section
     id: treppe
     title: Die Treppe bauen
@@ -140,8 +169,8 @@ blocks:
               paarFalsch: "„{baustein}“: Der gewählte Beleg zeigt etwas anderes. Lies seine Zeile noch einmal."
               fehltBeleg: "Hier fehlt noch der Beleg: {baustein} – Ohne Stelle mit Zeile trägt die Deutung nicht."
         examples:
-          accepted: [{ seed: 1, answer: { "rat-e": 2, "fehl-katze": 0, "h-rat": 4, "rat-b": 1, "rat-d1": 3 } }]
-          rejected: [{ seed: 1, answer: { "rat-e": 1, "fehl-katze": 0, "h-rat": 4, "rat-b": 1, "rat-d1": 3 } }]
+          accepted: [{ seed: 1, answer: { "h-halt": 4, "fehl-katze": 0, "angst-d1": 3, "angst-e": 2, "angst-b": 1 } }]
+          rejected: [{ seed: 1, answer: { "h-halt": 4, "fehl-katze": 0, "angst-d1": 3, "angst-e": 1, "angst-b": 1 } }]
       - type: text
         text: Jetzt liegen zwei Ketten vor dir. Lege auch die Deutungen ab, dann erscheint darunter eine Auswahl. Wähle für jede Deutung den Beleg, der sie stützt. Eine Hypothese genügt für beide.
       - type: vue-component
@@ -158,49 +187,40 @@ blocks:
           texte: *treppe
         examples:
           accepted:
-            - seed: 1
-              answer:
-                {
-                  "angst-e": 2,
-                  "angst-d1": 3,
-                  "h-rat": 4,
-                  "rat-e": 2,
-                  "fehl-eng": 0,
-                  "rat-d1": 3,
-                  "rat-b": 1,
-                  "angst-b": 1,
-                  "paar:rat-d1": "rat-e",
-                  "paar:angst-d1": "angst-e",
-                }
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "h-selbst": 4,
+                    "angst-e": 2,
+                    "fehl-zeile": 0,
+                    "enge-e": 2,
+                    "angst-d1": 3,
+                    "angst-b": 1,
+                    "enge-d1": 3,
+                    "enge-b": 1,
+                    "paar:enge-d1": "enge-e",
+                    "paar:angst-d1": "angst-e",
+                  },
+              },
+            ]
           rejected:
-            - seed: 1
-              answer:
-                {
-                  "angst-e": 2,
-                  "angst-d1": 3,
-                  "h-rat": 4,
-                  "rat-e": 2,
-                  "fehl-eng": 0,
-                  "rat-d1": 3,
-                  "rat-b": 1,
-                  "angst-b": 1,
-                  "paar:rat-d1": "angst-e",
-                  "paar:angst-d1": "rat-e",
-                }
-      - type: single-choice
-        id: deutung-oder-nacherzaehlung
-        text: Welcher Satz ist eine Deutung, die am Text hält?
-        options:
-          - text: Die Maus hat Angst, weil die Welt breit ist, und ist dann froh über die Mauern.
-            correct: false
-            info: Das erzählt nur nach, was in den Zeilen 2 bis 4 steht.
-          - text: Die Mauern, über die sich die Maus freut, werden für sie zur Falle.
-            correct: true
-            info: Das steht so nicht da. Du schließt es aus den Zeilen 3 bis 7.
-          - text: Die Maus hätte mutiger sein sollen.
-            correct: false
-            info: Das ist eine Meinung. Sie sagt nicht, was der Text bedeutet, und hat keine Zeile.
-          - text: Die Katze hat der Maus schon lange nachgestellt.
-            correct: false
-            info: Davon steht nichts im Text. Die Katze erscheint erst in Zeile 9.
-        explanation: Eine Deutung geht über das hinaus, was dasteht, bleibt aber an einer Stelle festgemacht.
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "h-selbst": 4,
+                    "angst-e": 2,
+                    "fehl-zeile": 0,
+                    "enge-e": 2,
+                    "angst-d1": 3,
+                    "angst-b": 1,
+                    "enge-d1": 3,
+                    "enge-b": 1,
+                    "paar:enge-d1": "angst-e",
+                    "paar:angst-d1": "enge-e",
+                  },
+              },
+            ]

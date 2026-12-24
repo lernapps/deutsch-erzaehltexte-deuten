@@ -6,9 +6,10 @@ scope: |
   Der Plan für den Hauptteil ist die Deutungstreppe: je Kette ein Absatz mit Beobachtung, Zitat mit Zeile und Deutung.
   Die Checkliste fragt: Nennt der Basissatz Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema? Steht die
   Hypothese in der Einleitung? Hat jeder Absatz Beobachtung, Zitat mit Zeile und Deutung? Steht der Text im Präsens?
-  Prüft der Schluss die Hypothese? „Unser Zelt“ ist eine für diese App geschriebene Erzählung: Lena will ihrer
+  Prüft der Schluss die Hypothese und bewertet er den Text? „Unser Zelt“ ist eine für diese App geschriebene Erzählung (erfundener Autorenname Timo Falk): Lena will ihrer
   weggezogenen Freundin Mira schreiben, löscht, tippt neu und geht zum Essen, ohne die Nachricht zu löschen. Mehrere
-  Deutungen sind vertretbar, wenn sie belegt sind.
+  Deutungen sind vertretbar, wenn sie belegt sind. Auch die Erzählweise ist eine Beobachtung: Der Erzähler sagt
+  nicht, was Lena denkt oder fühlt.
 blocks:
   - type: section
     id: weg
@@ -43,7 +44,7 @@ blocks:
             - Steht die Hypothese in der Einleitung?
             - Hat jeder Absatz im Hauptteil Beobachtung, Zitat mit Zeile und Deutung?
             - Steht der Text im Präsens?
-            - Prüft der Schluss die Hypothese?
+            - Prüft der Schluss die Hypothese und bewertet er den Text?
         nojs: |
           Vier Stationen: Ziel und Adressat, Plan (die Deutungstreppe), Schreiben, Überarbeiten. Beim Überarbeiten hilft
           die Checkliste unter der Aufgabe.
@@ -70,7 +71,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          „Unser Zelt“ ist eine kurze Erzählung, die für diese App geschrieben wurde. Lies sie zweimal. Markiere Stellen,
+          „Unser Zelt“ ist eine kurze Erzählung, die für diese App geschrieben wurde. Der Autorenname Timo Falk ist erfunden. Lies sie zweimal. Markiere Stellen,
           die dir wichtig sind. Das ist nur für dich und wird nicht geprüft.
       - type: vue-component
         id: zelt-lesen
@@ -99,7 +100,7 @@ blocks:
           stufen: 4
           ketten: 2
           text: { file: unser-zelt }
-          credit: Eigene Erzählung dieser App (2026), CC BY 4.0
+          credit: "Timo Falk (erfundener Name), Unser Zelt (2026), Text dieser App, CC BY 4.0"
           numberEvery: 1
           bausteine: { data: deutungen-zelt }
           texte:
@@ -134,7 +135,7 @@ blocks:
               zuHoch: "Auf {stufe} liegt: {baustein} – Frag dich: Gilt das für eine Stelle oder für den ganzen Text?"
               passtDoch: "Bei „{stufe}“ liegt: {baustein} – Lies den Text noch einmal: Gibt es dafür nicht doch eine Stufe?"
               belegAnderes: "Auf {stufe} liegt: {baustein} – Diese Stelle zeigt nichts, was zu den anderen Bausteinen passt. Lies sie noch einmal."
-              ohneGrundlage: "Auf {stufe} liegt: {baustein} – Dafür findest du keine Zeile im Text."
+              ohneGrundlage: "Auf {stufe} liegt: {baustein} – Das steht so nicht im Text. Lies genau nach."
               nacherzaehlung: "Auf {stufe} liegt: {baustein} – Das erzählt nur nach, was passiert. Eine Deutung sagt, was es bedeutet."
               hypotheseEng: "Auf {stufe} liegt: {baustein} – Das gilt nur für eine Stelle. Eine Hypothese erklärt den ganzen Text."
               paarFalsch: "„{baustein}“: Der gewählte Beleg zeigt etwas anderes. Lies seine Zeile noch einmal."
@@ -144,31 +145,33 @@ blocks:
             - seed: 1
               answer:
                 {
-                  "zoegern-e": 2,
-                  "ende-d1": 3,
-                  "zoegern-d1": 3,
-                  "h-mut": 4,
-                  "fehl-essen": 0,
-                  "ende-b": 1,
+                  "fehl-rufen": 0,
+                  "h-schwer-weise": 4,
+                  "fehl-schickt": 0,
                   "zoegern-b": 1,
-                  "ende-e": 2,
-                  "paar:ende-d1": "ende-e",
+                  "weise-d1": 3,
+                  "weise-b": 1,
+                  "weise-e": 2,
+                  "zoegern-e": 2,
+                  "zoegern-d1": 3,
                   "paar:zoegern-d1": "zoegern-e",
+                  "paar:weise-d1": "weise-e",
                 }
           rejected:
             - seed: 1
               answer:
                 {
-                  "zoegern-e": 1,
-                  "ende-d1": 3,
-                  "zoegern-d1": 3,
-                  "h-mut": 4,
-                  "fehl-essen": 0,
-                  "ende-b": 1,
+                  "fehl-rufen": 1,
+                  "h-schwer-weise": 4,
+                  "fehl-schickt": 0,
                   "zoegern-b": 1,
-                  "ende-e": 2,
-                  "paar:ende-d1": "ende-e",
+                  "weise-d1": 3,
+                  "weise-b": 1,
+                  "weise-e": 2,
+                  "zoegern-e": 2,
+                  "zoegern-d1": 3,
                   "paar:zoegern-d1": "zoegern-e",
+                  "paar:weise-d1": "weise-e",
                 }
   - type: section
     id: eigene
@@ -186,14 +189,14 @@ blocks:
           - ["**Absatz**", "Zu Beginn … Im Text heißt es „…“ (Z. …). Das zeigt, dass …"]
           - ["**Schluss**", "Die Hypothese hält (nicht), weil … Ich finde den Text …, weil …"]
       - type: text
-        text: Tipp für den Start. Schreib zuerst nur einen Absatz und prüf ihn. Dann folgen Einleitung, zweiter Absatz und Schluss.
+        text: Tipp für den Start. Schreib zuerst nur einen Absatz und prüf ihn. Dann folgen Einleitung, weitere Absätze und Schluss. Schau auch, wie erzählt wird.
       - type: open-task
         id: eigene-interpretation
         task: |
-          Schreib eine Interpretation zu „Unser Zelt“ mit Einleitung, Hauptteil (zwei Absätze) und Schluss. Prüfe sie
+          Schreib eine Interpretation zu „Unser Zelt“ mit Einleitung, Hauptteil (mindestens zwei Absätze, gern auch einer zur Erzählweise) und Schluss. Prüfe sie
           danach mit der Checkliste.
         points:
-          - text: "Mein Basissatz nennt Autorin oder Autor (hier: aus dieser App), Titel, Textsorte, Jahr und Thema."
+          - text: Mein Basissatz nennt Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema.
             source: /interpretation/aufbau/#bauplan
           - text: In der Einleitung steht meine Deutungshypothese.
             source: /interpretation/aufbau/#bauplan
@@ -206,7 +209,7 @@ blocks:
         solution: |
           Das ist **ein** Beispiel. Andere Deutungen sind auch richtig, wenn sie belegt sind.
 
-          **Einleitung:** In der Erzählung „Unser Zelt“ aus dieser App (2026) geht es um Lena, die ihrer weggezogenen
+          **Einleitung:** In der Erzählung „Unser Zelt“ (2026) von Timo Falk geht es um Lena, die ihrer weggezogenen
           Freundin Mira schreiben möchte. Die Erzählung zeigt, wie viel Mut der erste Schritt nach einer Trennung kosten
           kann.
 
@@ -217,8 +220,12 @@ blocks:
           **Hauptteil, Absatz 2:** Lena wischt das Foto ab und stellt es „etwas weiter nach vorn“ (Z. 5). Damit holt sie
           die alte Nähe hervor. Deshalb wagt sie einen zweiten Versuch.
 
-          **Schluss:** Die Hypothese hält, denn Lena schickt die Nachricht nicht sofort ab, löscht sie aber auch nicht
-          (vgl. Z. 12). Ich finde das offene Ende gelungen, weil ich selbst überlegen muss, was Lena tut.
+          **Hauptteil, Absatz 3:** Der Erzähler erzählt überwiegend neutral. Er sagt nicht, was Lena denkt, sondern zeigt, was sie tut: „Sie sah lange
+          auf das kleine Wort ‚Senden‘“ (Z. 8). Was in ihr vorgeht, muss man selbst erschließen. So wird das Zögern
+          spürbar.
+
+          **Schluss:** Die Hypothese hält, denn Lena geht „ohne die Nachricht zu löschen“ (Z. 12), schickt sie aber
+          auch nicht sofort ab. Ich finde das offene Ende gelungen, weil ich selbst überlegen muss, was Lena tut.
 
           Vertretbar ist auch: Die Freundschaft ist schon fern, und Lena hält an etwas fest, das vorbei ist. Dafür
           kannst du Zeile 1 und das verstaubte Foto in Zeile 4 belegen.

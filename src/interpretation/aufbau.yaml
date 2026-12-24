@@ -59,8 +59,8 @@ blocks:
         items:
           - "„Der Schal“ (2026) ist eine Kurzgeschichte von Ina Holm über das Vermissen."
           - Die Geschichte zeigt, dass ein Geschenk Halt geben kann.
-          - Jonas trägt den Schal noch im Juni (vgl. Z. 2). Er will Nele nah sein.
-          - Auch ohne ihren Geruch räumt er ihn nicht weg (vgl. Z. 7). Er hält an ihr fest.
+          - Jonas trägt den Schal „noch im Juni“ (Z. 2). Er will Nele nah sein.
+          - Auch ohne ihren Geruch legt er ihn „nicht in den Schrank“ (Z. 7). Er hält an ihr fest.
           - Der Schal gibt Jonas also Halt. Ich finde das fein erzählt.
         explanation: Basissatz und Hypothese bilden die Einleitung. Der Hauptteil folgt den Stellen im Text, der Schluss prüft die Hypothese und wertet.
   - type: section
@@ -90,34 +90,37 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: definition
+        term: Basissatz
+        explanation: "Der erste Satz der Einleitung. Er nennt Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema, ohne Wertung."
       - type: single-choice
         id: einleitung-waehlen
         text: "Ein Entwurf zu „Der Schal“: „In der Kurzgeschichte ‚Der Schal‘ (2026) von Ina Holm geht es um einen Jungen, der seine Schwester vermisst. Die Geschichte zeigt, dass Jonas den Schal noch im Juni trägt.“ Was muss besser werden?"
         options:
-          - text: Im Basissatz fehlt die Textsorte.
+          - text: Die Hypothese steht an der falschen Stelle, sie gehört erst in den Schluss.
             correct: false
-            info: Die Textsorte steht da, es ist die „Kurzgeschichte“.
-          - text: Im Basissatz fehlt das Thema.
+            info: Die Hypothese gehört in die Einleitung. Der Schluss prüft sie.
+          - text: Der Basissatz wertet die Geschichte, obwohl er nur sachlich informieren soll.
             correct: false
-            info: Das Thema steht da, ein Junge vermisst seine Schwester.
+            info: Der erste Satz enthält kein Urteil wie „schön“ oder „spannend“.
           - text: Der zweite Satz ist keine Hypothese, er nennt nur eine Einzelheit.
             correct: true
             info: Eine Hypothese sagt, worum es im ganzen Text geht.
-          - text: Im Basissatz fehlt das Erscheinungsjahr.
+          - text: Der zweite Satz steht in der Vergangenheit, er gehört aber ins Präsens.
             correct: false
-            info: Das Jahr steht in der Klammer hinter dem Titel.
+            info: „zeigt“ und „trägt“ stehen beide im Präsens.
         explanation: Die Einleitung braucht einen vollständigen Basissatz und eine Hypothese zum ganzen Text.
       - type: single-choice
         id: schluss-waehlen
-        text: "Ein Schluss zu „Der Schal“: „Die Hypothese hält, denn Jonas legt den Schal bis zu Neles Rückkehr nicht ab (vgl. Z. 9). Das Geschenk gibt ihm also Halt.“ Was fehlt?"
+        text: "Ein Schluss zu „Der Schal“: „Die Hypothese hält, denn bis Nele heimkommt, hat Jonas den Schal ‚nie mehr abgelegt‘ (Z. 9). Das Geschenk gibt ihm also Halt.“ Was fehlt?"
         options:
-          - text: Die Prüfung der Hypothese fehlt.
+          - text: Die Prüfung der Hypothese fehlt, also „hält“ oder nicht.
             correct: false
             info: Der erste Satz sagt, dass die Hypothese hält, und begründet es.
-          - text: Die Bewertung des Textes fehlt.
+          - text: Die Bewertung des Textes fehlt, also dein Urteil.
             correct: true
             info: Nirgends steht, wie du den Text findest und warum.
-          - text: Die Begründung mit einer Textstelle fehlt.
+          - text: Die Begründung mit einer Stelle aus dem Text fehlt.
             correct: false
             info: Der erste Satz nennt Zeile 9.
           - text: Der Basissatz fehlt am Anfang des Schlusses.
@@ -132,6 +135,9 @@ blocks:
         text: |
           Eine Interpretation entsteht nicht in einem Zug. Der **Schreibfahrplan** hat vier Stationen: Du klärst Ziel und
           Adressat, planst (hier mit der Deutungstreppe), schreibst und überarbeitest. Tippe eine Karte an, dann eine Station.
+      - type: definition
+        term: Schreibfahrplan
+        explanation: "Vier Stationen beim Schreiben: Ziel und Adressat klären, planen, schreiben, überarbeiten."
       - type: vue-component
         id: fahrplan-interpretation
         component: Schreibfahrplan
@@ -156,5 +162,5 @@ blocks:
             falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
             unbeantwortet: Lege jede Karte an eine Station.
         examples:
-          accepted: [{ seed: 1, answer: { "wer": 1, "treppe": 2, "ziel": 1, "fragen": 4, "schluss": 3 } }]
-          rejected: [{ seed: 1, answer: { "wer": 2, "treppe": 2, "ziel": 1, "fragen": 4, "schluss": 3 } }]
+          accepted: [{ seed: 1, answer: { "wer": 1, "treppe": 2, "ziel": 1, "nacherzaehlt": 4, "schluss": 3 } }]
+          rejected: [{ seed: 1, answer: { "wer": 2, "treppe": 2, "ziel": 1, "nacherzaehlt": 4, "schluss": 3 } }]

@@ -104,3 +104,27 @@
       fach: vorwissen
       text: Fröhlich steckte Aylin die Karte ein, die sie später vergeblich suchen sollte.
       hinweis: Weiß Aylin in diesem Augenblick, was mit der Karte geschieht?
+    - id: w-brot
+      fach: raetseln
+      text: "Frau Berg schnitt das Brot, legte das Messer weg und schwieg."
+      hinweis: Sagt dir jemand, warum sie schweigt?
+    - id: w-tuer
+      fach: raetseln
+      text: "„Du gehst?“, fragte Ali. Sein Vater zog die Schuhe an."
+      hinweis: Erfährst du, was die beiden denken oder fühlen?
+    - id: w-note
+      fach: miterleben
+      text: Gleich kam die Note. Bitte, bitte keine Fünf!
+      hinweis: Wessen Bitte steht hier, und weißt du mehr als diese Person?
+    - id: w-schritte
+      fach: miterleben
+      text: Ich hörte Schritte im Treppenhaus. Kamen die etwa zu uns?
+      hinweis: Weiß die Stimme in diesem Augenblick, wer da kommt?
+    - id: w-drachen
+      fach: vorwissen
+      text: Tom ließ den Drachen steigen, nichts ahnend von dem Sturm, der hinter dem Hügel aufzog.
+      hinweis: Kann Tom sehen, was hinter dem Hügel geschieht?
+    - id: w-brief
+      fach: vorwissen
+      text: Lea lachte über den Brief. Wir wissen schon, dass ihr das Lachen bald vergehen wird.
+      hinweis: Wer weiß hier, was bald geschieht?

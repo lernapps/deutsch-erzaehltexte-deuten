@@ -1,6 +1,8 @@
 # Bausteine für die Deutungstreppe zur Erzählung „Unser Zelt“ (für diese App geschrieben, CC BY 4.0). Zeilen ohne
 # Leerzeilen. Es gibt gegensätzliche, am Text vertretbare Deutungen: Lena will die Freundschaft halten (foto, ende),
-# Lena traut sich nicht (zoegern, warten), die beiden sind sich fern geworden (fern).
+# Lena traut sich nicht (zoegern), die beiden sind sich fern geworden (fern). Die Kette „weise“ betrifft die
+# Erzählweise (überwiegend neutral: keine Gedanken und Gefühle). Jedes Paar aus zwei Ketten hat eine Hypothese, deren
+# `ketten` beide nennt und die von beiden gestützt wird.
 - id: fern-b
   kette: fern
   stufe: 1
@@ -30,10 +32,12 @@
 - id: zoegern-d1
   kette: zoegern
   stufe: 3
+  auchBelege: [weise-e]
   text: Lena weiß nicht, wie Mira auf sie reagieren wird.
 - id: zoegern-d2
   kette: zoegern
   stufe: 3
+  auchBelege: [weise-e]
   text: Der erste Schritt fällt Lena schwer.
 - id: foto-b
   kette: foto
@@ -70,27 +74,79 @@
 - id: ende-d2
   kette: ende
   stufe: 3
+  auchBelege: [weise-e]
   text: Lena hält sich die Entscheidung offen.
+- id: weise-b
+  kette: weise
+  stufe: 1
+  text: Der Erzähler sagt nicht, was Lena denkt oder fühlt, er zeigt vor allem, was sie tut.
+- id: weise-e
+  kette: weise
+  stufe: 2
+  zitat: Sie sah lange auf das kleine Wort ‚Senden‘
+  zeilen: [8]
+- id: weise-d1
+  kette: weise
+  stufe: 3
+  auchBelege: [zoegern-e, foto-e, ende-e]
+  text: Was in Lena vorgeht, muss man aus ihrem Handeln selbst erschließen.
+- id: weise-d2
+  kette: weise
+  stufe: 3
+  auchBelege: [ende-e]
+  text: Weil der Erzähler nichts erklärt, bleibt offen, wie Lena sich entscheidet.
 - id: h-nah
   stufe: 4
   ketten: [foto, ende]
-  text: Die Erzählung zeigt, dass Lena eine alte Freundschaft noch nicht aufgeben will.
+  text: Lena will eine alte Freundschaft noch nicht aufgeben.
+- id: h-naehe-schwer
+  stufe: 4
+  ketten: [zoegern, foto]
+  text: Die Erzählung zeigt, dass man sich nach Nähe sehnen und trotzdem zögern kann.
 - id: h-mut
   stufe: 4
   ketten: [zoegern, ende]
-  text: Die Erzählung zeigt, wie viel Mut der erste Schritt nach einer Trennung kosten kann.
+  text: Wie viel Mut ein erster Schritt nach einer Trennung kosten kann, zeigt Lenas Abend.
 - id: h-fern
   stufe: 4
-  ketten: [fern]
-  text: Die Erzählung zeigt, wie eine Freundschaft durch die Entfernung still wird.
-- id: fehl-streit
+  ketten: [fern, zoegern]
+  text: Nach einer Trennung ist es schwer, wieder ins Gespräch zu kommen.
+- id: h-viel
+  stufe: 4
+  ketten: [fern, foto]
+  text: Auch eine still gewordene Freundschaft kann jemandem noch viel bedeuten.
+- id: h-vorbei
+  stufe: 4
+  ketten: [fern, ende]
+  text: Still geworden ist diese Freundschaft, aber vorbei ist sie noch nicht.
+- id: h-still-weise
+  stufe: 4
+  ketten: [fern, weise]
+  text: Die Erzählung zeigt eine still gewordene Freundschaft und überlässt das Fühlen den Lesenden.
+- id: h-tun
+  stufe: 4
+  ketten: [foto, weise]
+  text: Was Lena an Mira liegt, verraten nur ihre Handlungen.
+- id: h-schwer-weise
+  stufe: 4
+  ketten: [zoegern, weise]
+  text: Ohne ein Wort über Gefühle wird spürbar, wie schwer ein erster Schritt sein kann.
+- id: h-offen
+  stufe: 4
+  ketten: [ende, weise]
+  text: Die Erzählung zeigt einen Abend, an dem sich zwischen Zögern und Festhalten noch nichts entscheidet.
+- id: fehl-beleidigt
   passt: false
   fehler: ohne-grundlage
-  text: Mira ist seit einem Streit wütend auf Lena.
+  text: Lena ist beleidigt, weil Mira sich nicht meldet.
 - id: fehl-antwort
   passt: false
   fehler: ohne-grundlage
-  text: Mira hat längst geantwortet, aber Lena liest es nicht.
+  text: Mira antwortet nicht auf die Frage nach dem Zelt.
+- id: fehl-schickt
+  passt: false
+  fehler: ohne-grundlage
+  text: Lena schickt Mira eine Frage nach der neuen Schule (Z. 2).
 - id: fehl-rufen
   passt: false
   fehler: beleg-anderes
@@ -103,4 +159,4 @@
 - id: fehl-foto
   passt: false
   fehler: hypothese-eng
-  text: Die Erzählung handelt davon, dass Lena ein altes Foto abwischt.
+  text: Lena will ihr altes Foto endlich wieder sauber haben.

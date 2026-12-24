@@ -1,7 +1,7 @@
 # Karten zum Kontext von „Nachts schlafen die Ratten doch“ (CC BY 4.0). Angaben nach den Quellen auf der Seite
 # kontext/aussen (LeMO, Wikipedia).
 - id: art
-  auftrag: Worüber sagt die Angabe etwas, über die Entstehungszeit, die Epoche oder das Leben des Autors?
+  auftrag: "Es geht um Wolfgang Borchert und seine Geschichte „Nachts schlafen die Ratten doch“. Worüber sagt die Angabe etwas?"
   faecher:
     - { id: zeit, name: Entstehungszeit }
     - { id: epoche, name: Epoche }
@@ -49,8 +49,8 @@
     - {
         id: e3,
         fach: epoche,
-        text: "Diese Strömung klingt in den frühen 1950er-Jahren aus.",
-        hinweis: "Geht es um eine Person oder um eine Strömung mit Anfang und Ende?",
+        text: "Die Trümmerliteratur beginnt gleich nach 1945.",
+        hinweis: "Geht es um eine Person oder um eine Richtung, in der mehrere schreiben?",
       }
     - {
         id: e4,

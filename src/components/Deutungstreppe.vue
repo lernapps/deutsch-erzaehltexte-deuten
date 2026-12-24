@@ -108,6 +108,8 @@ const props = defineProps<{
       name: string;
     }[];
     falschUrteil?: string;
+    /** Rückmeldung pruefen, wenn „ändern“ und „verwerfen“ verwechselt sind. */
+    aendernOderVerwerfen?: string;
     widerspruch?: string;
     unnoetig?: string;
   };

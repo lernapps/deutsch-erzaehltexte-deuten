@@ -17,26 +17,26 @@ blocks:
 
           Vergleiche immer die beiden Uhren: die erzählte Zeit in der Geschichte und die Erzählzeit beim Lesen.
       - type: table
-        caption: Wie verhalten sich die beiden Zeiten zueinander?
-        header: [Tempo, Verhältnis und Beispiel]
+        caption: Woran erkennst du die drei Tempos?
+        header: [Tempo, Beispiel]
         rows:
-          - ["**Zeitraffung**", "Erzählte Zeit ist länger als Erzählzeit: „Die Jahre vergingen.“"]
-          - ["**Zeitdeckung**", "Beide sind etwa gleich: „Komm her“, sagte sie."]
-          - ["**Zeitdehnung**", "Erzählzeit ist länger als erzählte Zeit: ein Blinzeln in fünf Sätzen."]
+          - ["**Zeitraffung**", "„Die Jahre vergingen.“"]
+          - ["**Zeitdeckung**", "„Komm her“, sagte sie."]
+          - ["**Zeitdehnung**", "Ein Blinzeln in fünf Sätzen"]
+      - type: definition
+        term: Zeitraffung
+        explanation: Die erzählte Zeit ist länger als die Erzählzeit.
+      - type: definition
+        term: Zeitdeckung
+        explanation: Erzählte Zeit und Erzählzeit sind etwa gleich lang.
+      - type: definition
+        term: Zeitdehnung
+        explanation: Die Erzählzeit ist länger als die erzählte Zeit.
       - type: note
         title: Die Probe
         blocks:
           - type: text
             text: Spiel die Stelle nach und lies dabei laut mit. Bist du viel früher fertig als das Geschehen, ist es Raffung. Bist du gleichzeitig fertig, Deckung. Liest du noch, wenn alles schon passiert ist, Dehnung.
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Über viele Jahre hinweg wuchs der Baum.“ Jemand sagt: „Viel Zeit, also Dehnung.“
-
-              Falsch herum: Dehnung heißt, das **Erzählen** dauert länger als das Geschehen. Hier vergehen Jahre in einem Satz,
-              das ist **Raffung**.
   - type: section
     id: kamera
     title: Das Tempo einstellen
@@ -60,6 +60,15 @@ blocks:
         examples:
           accepted: [{ seed: 1, answer: { "tempo": "raffung" } }]
           rejected: [{ seed: 1, answer: { "tempo": "nicht-raffung" } }]
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Über viele Jahre hinweg wuchs der Baum.“ Jemand sagt: „Viel Zeit, also Dehnung.“
+
+              Falsch herum: Dehnung heißt, das **Erzählen** dauert länger als das Geschehen. Hier vergehen Jahre in einem Satz,
+              das ist **Raffung**.
       - type: vue-component
         id: tempo-waehlen
         component: ErzaehlerKamera

@@ -5,8 +5,7 @@
   belege:
     - { beleg: frass-e, urteil: widerspricht, grund: "Frag dich: Wie geht es der Maus nach diesem Satz?" }
     - { beleg: falle-e, urteil: widerspricht, grund: "Frag dich: Wohin läuft die Maus hier, und ist das gut für sie?" }
-    - { beleg: breit-e, urteil: nichts, grund: "Frag dich: Spricht die Zeile vom Ende oder vom Anfang?" }
-    - { beleg: fehl-maus, urteil: nichts, grund: "Frag dich: Was erfährst du hier außer, wer spricht?" }
+    - { beleg: lauf-e, urteil: nichts, grund: "Frag dich: Sagt das Laufen allein, wie es ausgeht?" }
 - id: wege
   text: Die Fabel zeigt, wie jemandem nach und nach die Wege ausgehen.
   belege:
@@ -14,13 +13,18 @@
     - { beleg: eilen-e, urteil: stuetzt, grund: "Frag dich: Was machen die Mauern mit dem Platz dazwischen?" }
     - { beleg: zimmer-e, urteil: stuetzt, grund: "Frag dich: Wie viele Räume bleiben nach dem letzten Zimmer?" }
     - { beleg: fehl-maus, urteil: nichts, grund: "Frag dich: Was erfährst du hier außer, wer spricht?" }
+- id: rettet
+  text: Die Fabel zeigt, dass Mauern jemanden, der Angst hat, retten.
+  belege:
+    - { beleg: angst-e, urteil: stuetzt, grund: "Frag dich: Wie geht es der Maus, als sie die Mauern sieht?" }
+    - { beleg: frass-e, urteil: widerspricht, grund: "Frag dich: Ist die Maus am Ende gerettet?" }
+    - { beleg: lauf-e, urteil: nichts, grund: "Frag dich: Steht hier, ob die Maus gerettet wird?" }
 - id: weite
   text: Die Fabel zeigt eine Maus, die sich in der weiten Welt wohlfühlt und Mauern meidet.
   belege:
     - { beleg: breit-e, urteil: widerspricht, grund: "Frag dich: Wie ging es der Maus in der breiten Welt?" }
     - { beleg: angst-e, urteil: widerspricht, grund: "Frag dich: Was fühlt die Maus, als sie die Mauern sieht?" }
     - { beleg: rat-e, urteil: nichts, grund: "Frag dich: Sagt dieser Rat etwas über Weite oder Mauern?" }
-    - { beleg: fehl-maus, urteil: nichts, grund: "Frag dich: Was erfährst du hier außer, wer spricht?" }
 - id: selbst
   text: Die Fabel zeigt, wie jemand aus Angst vor der Weite selbst in die Enge gerät.
   belege:

@@ -56,14 +56,14 @@ blocks:
           rejected: [{ seed: 1, answer: { n3: aussen, a3: aussen, x2: text, a1: aussen, n2: nichts, x3: text } }]
       - type: single-choice
         id: welche-begruendung
-        text: "Deutung: „Der Mann will Jürgen Hoffnung geben.“ Welche Begründung hängt am Text?"
+        text: "In Borcherts „Nachts schlafen die Ratten doch“ wacht der neunjährige Jürgen an einer Ruine, und ein Mann mit einem Korb spricht ihn an. Deutung: „Der Mann will Jürgen Hoffnung geben.“ Welche Begründung hängt am Text?"
         options:
-          - text: Borchert war selbst schwer krank und brauchte Hoffnung.
+          - text: Borchert war 1945 selbst schwer krank und wusste, wie sehr ein Mensch Hoffnung braucht.
             correct: false
             info: Das ist eine Angabe über den Autor. Sie sagt nichts über den Mann in der Geschichte.
-          - text: 1947 war die Not groß, also wollten alle Figuren Hoffnung.
+          - text: Der Mann setzt den Korb ab und wischt das Messer an seinem Hosenboden hin und her (Z. 22–23).
             correct: false
-            info: Die Zeit allein sagt nicht, was diese Figur tut. Es fehlt eine Zeile.
+            info: Die Zeile steht im Text, hat aber mit Hoffnung für Jürgen nichts zu tun.
           - text: Der Mann verspricht, Jürgen abzuholen und vielleicht ein Kaninchen mitzubringen (Z. 90–92).
             correct: true
             info: Das steht im Text, und das Versprechen zeigt, dass er Jürgen etwas in Aussicht stellt.
@@ -81,9 +81,9 @@ blocks:
           - text: Der Mann will Jürgen trösten und ihm die Sorge um den Bruder nehmen.
             correct: true
             info: Nach dem Satz bietet er ein Kaninchen an und will mit Jürgen nach Hause gehen (Z. 90–92 und 104–105).
-          - text: Der Mann will Jürgen das Brot wegnehmen.
-            correct: false
-            info: Das Brot sieht er zwar (Z. 51), aber er nimmt und verlangt nichts davon.
+          - text: Der Mann will Jürgen auf etwas Lebendiges neugierig machen, das auf ihn wartet.
+            correct: true
+            info: Er bietet an, ein Kaninchen mitzubringen (Z. 90–92), und Jürgen fragt nach (Z. 101–102).
         explanation: Mehrere Deutungen können am selben Satz hängen. Jede braucht Zeilen, die zu ihr passen.
   - type: section
     id: eigene
