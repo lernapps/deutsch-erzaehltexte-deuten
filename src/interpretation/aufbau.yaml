@@ -1,0 +1,139 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: So ist eine Interpretation gebaut
+description: Einleitung, Hauptteil und Schluss kennen, ordnen und das Schreiben planen.
+competencies: [interpretation-schreiben]
+scope: |
+  Die Einleitung besteht aus Basissatz (Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr, Thema) und
+  Deutungshypothese. Der Hauptteil hat je Kette der Deutungstreppe einen Absatz mit Beobachtung, Zitat mit Zeile und
+  Deutung. Der Schluss prüft die Hypothese und bewertet. Der Text steht im Präsens. Nacherzählen ist nicht deuten.
+  Der Schreibfahrplan hat die Stationen Ziel und Adressat, Plan, Schreiben, Überarbeiten.
+blocks:
+  - type: section
+    id: bauplan
+    title: Der Bauplan
+    blocks:
+      - type: text
+        text: |
+          Du kannst eine Deutungshypothese aufbauen. Jetzt schreibst du sie auf: Ich kann die Teile einer
+          **Interpretation** ordnen und mein Schreiben planen. Eine Interpretation ist ein eigener Text, in dem du
+          sagst, was ein Erzähltext bedeutet, und es am Text zeigst. Die Deutungstreppe ist dafür dein Plan.
+      - type: table
+        caption: Welcher Teil hat welche Aufgabe?
+        header: [Teil, Was steht darin?]
+        rows:
+          - ["**Einleitung**", "Basissatz und deine Deutungshypothese"]
+          - ["**Hauptteil**", "Je Kette ein Absatz: Beobachtung, Zitat mit Zeile, Deutung"]
+          - ["**Schluss**", "Hält die Hypothese? Dazu deine Bewertung des Textes"]
+      - type: definition
+        term: Interpretation
+        explanation: "Ein eigener Text, der sagt, was ein literarischer Text bedeutet, und es mit Belegen zeigt. Er steht im Präsens."
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Schreibe im **Präsens**: „Die Maus sucht Halt“, nicht „Die Maus suchte Halt“. Der Text ist immer noch so, wie du ihn liest."
+      - type: ordering
+        id: teile-ordnen
+        text: Diese Sätze aus einer Interpretation zu „Der Schal“ sind durcheinander. Ordne sie nach dem Bauplan.
+        items:
+          - „Der Schal“ (2024) ist eine Kurzgeschichte von Ina Holm über einen Abschied.
+          - Die Geschichte zeigt, dass Erinnerung trösten kann.
+          - Zu Beginn trägt Jonas den Schal im Sommer (vgl. Z. 2).
+          - "Am Ende legt er ihn nie mehr ab (vgl. Z. 9): Er hält an ihr fest."
+          - Die Hypothese hält. Ich finde das Ende berührend.
+        explanation: Basissatz und Hypothese bilden die Einleitung, dann folgt der Hauptteil in der Reihenfolge der Stellen, zuletzt der Schluss.
+  - type: section
+    id: beispiel
+    title: Ein Beispiel
+    blocks:
+      - type: text
+        text: Die „Kleine Fabel“ von Franz Kafka kennst du aus dem Kapitel Deutungshypothese. So könnte eine kurze Interpretation aussehen.
+      - type: example
+        title: Kurz und vollständig
+        blocks:
+          - type: text
+            text: |
+              **Einleitung:** In der Fabel „Kleine Fabel“ von Franz Kafka (1931 erschienen) geht es um eine Maus, deren
+              Welt immer enger wird. Die Fabel zeigt, wie jemand aus Angst vor der Weite selbst in die Enge gerät.
+
+              **Hauptteil:** Zu Beginn ist die Maus froh über die Mauern. Sie „war glücklich“ (Z. 3), endlich Mauern zu
+              sehen. Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht.
+
+              **Schluss:** Die Hypothese hält, denn die Mauern führen die Maus in die Falle. Ich finde das Ende hart,
+              weil es keinen Ausweg lässt.
+      - type: text
+        text: |
+          **Typischer Fehler:** „Die Maus läuft und läuft, dann kommt die Katze und frisst sie.“ Das ist nur
+          **nacherzählt**. Eine Interpretation sagt, was das bedeutet.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: schluss-waehlen
+        text: Welcher Satz gehört in den Schluss einer Interpretation zu „Der Schal“?
+        options:
+          - text: In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied.
+            correct: false
+            info: Das ist der Basissatz. Er steht ganz am Anfang.
+          - text: Jonas trägt den Schal auch im Sommer (vgl. Z. 2), das zeigt, wie sehr er seine Schwester vermisst.
+            correct: false
+            info: Das ist ein Absatz aus dem Hauptteil mit Stelle und Deutung.
+          - text: Die Hypothese lässt sich halten, weil auch die letzte Zeile Trost zeigt; ich halte die Geschichte für gelungen.
+            correct: true
+            info: Hier wird die Hypothese geprüft und der Text bewertet.
+          - text: Jonas zieht den Schal an und geht in die Schule, wo ihn alle fragen.
+            correct: false
+            info: Das erzählt nur nach.
+        explanation: Im Schluss prüfst du die Hypothese und bewertest den Text. Neue Belege kommen nicht mehr dazu.
+      - type: single-choice
+        id: einleitung-waehlen
+        text: Welche Einleitung zu „Der Schal“ ist vollständig?
+        options:
+          - text: In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied. Die Geschichte zeigt, dass Erinnerungen Trost geben.
+            correct: true
+            info: Basissatz mit allen Angaben und eine Hypothese.
+          - text: In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied. Jonas hat eine Schwester und eine Katze.
+            correct: false
+            info: Der zweite Satz ist eine Einzelheit, keine Hypothese über den ganzen Text.
+          - text: "„Der Schal“ ist eine schöne Geschichte. Die Geschichte zeigt, dass Erinnerungen Trost geben."
+            correct: false
+            info: Es gibt eine Hypothese, aber kein Basissatz mit Autorin, Textsorte und Jahr.
+          - text: In „Der Schal“ von Ina Holm nimmt Jonas Abschied. Die Geschichte zeigt, dass Erinnerungen Trost geben.
+            correct: false
+            info: Im Basissatz fehlen Textsorte und Erscheinungsjahr.
+        explanation: Die Einleitung braucht beides, den Basissatz und die Hypothese.
+  - type: section
+    id: fahrplan
+    title: Der Schreibfahrplan
+    blocks:
+      - type: text
+        text: |
+          Eine Interpretation entsteht nicht in einem Zug. Der **Schreibfahrplan** hat vier Stationen: Du klärst Ziel und
+          Adressat, planst (hier mit der Deutungstreppe), schreibst und überarbeitest. Tippe eine Karte an, dann eine Station.
+      - type: vue-component
+        id: fahrplan-interpretation
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen-interpretation }
+          anzahl: 5
+          texte:
+            aufgabe: An welche Station gehört jede Karte?
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Stellen und Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Karten
+            station: "Station {nr}, {name}, Karten: {n}"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Karten"
+            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
+            unbeantwortet: Lege jede Karte an eine Station.
+        examples:
+          accepted: [{ seed: 1, answer: { "wer": 1, "treppe": 2, "ziel": 1, "fragen": 4, "schluss": 3 } }]
+          rejected: [{ seed: 1, answer: { "wer": 2, "treppe": 2, "ziel": 1, "fragen": 4, "schluss": 3 } }]

@@ -1,0 +1,138 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Raffen, decken, dehnen
+description: Zeitraffung, Zeitdeckung und Zeitdehnung an Textstellen erkennen.
+competencies: [erzaehlzeit-und-erzaehlte-zeit]
+scope: |
+  Zeitraffung (erzählte Zeit länger als Erzählzeit), Zeitdeckung (beide etwa gleich, vor allem in wörtlicher Rede und
+  bei genau beschriebenen kurzen Handlungen), Zeitdehnung (Erzählzeit länger als erzählte Zeit, etwa mit Gedanken in
+  einem Augenblick). Wörtliche Rede ist nicht automatisch Zeitdeckung.
+blocks:
+  - type: section
+    id: prinzip
+    title: Drei Tempos
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du sagen: **Ich kann Zeitraffung, Zeitdeckung und Zeitdehnung erkennen.**
+
+          Vergleiche immer die beiden Uhren: die erzählte Zeit in der Geschichte und die Erzählzeit beim Lesen.
+      - type: table
+        caption: Wie verhalten sich die beiden Zeiten zueinander?
+        header: [Tempo, Verhältnis und Beispiel]
+        rows:
+          - ["**Zeitraffung**", "Erzählte Zeit ist länger als Erzählzeit: „Die Jahre vergingen.“"]
+          - ["**Zeitdeckung**", "Beide sind etwa gleich: „Komm her“, sagte sie."]
+          - ["**Zeitdehnung**", "Erzählzeit ist länger als erzählte Zeit: ein Blinzeln in fünf Sätzen."]
+      - type: note
+        title: Die Probe
+        blocks:
+          - type: text
+            text: Spiel die Stelle nach und lies dabei laut mit. Bist du viel früher fertig als das Geschehen, ist es Raffung. Bist du gleichzeitig fertig, Deckung. Liest du noch, wenn alles schon passiert ist, Dehnung.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Über viele Jahre hinweg wuchs der Baum.“ Jemand sagt: „Viel Zeit, also Dehnung.“
+
+              Falsch herum: Dehnung heißt, das **Erzählen** dauert länger als das Geschehen. Hier vergehen Jahre in einem Satz,
+              das ist **Raffung**.
+  - type: section
+    id: kamera
+    title: Das Tempo einstellen
+    blocks:
+      - type: vue-component
+        id: tempo-bestimmen
+        component: ErzaehlerKamera
+        props:
+          regler: { data: regler-tempo }
+          szenen: { data: szenen-tempo }
+          modus: bestimmen
+          fragen: tempo
+          texte: &kamera
+            bestimmen: Lies die Stelle. Stell den Regler „Tempo“ passend ein.
+            waehlen: Der Regler steht fest. Wähle die Fassung, die zu diesem Tempo passt.
+            fassung: "Fassung {n}"
+            falschBestimmen: "Der Regler {regler} passt nicht: „{gewaehlt}“. {hinweis}"
+            falschWaehlen: "Diese Fassung passt nicht zum Regler {regler}. {hinweis}"
+            weitere: "Insgesamt passen {n} Regler noch nicht."
+            unbeantwortet: Stell zuerst den Regler ein oder wähle eine Fassung.
+        examples:
+          accepted: [{ seed: 1, answer: { "tempo": "raffung" } }]
+          rejected: [{ seed: 1, answer: { "tempo": "nicht-raffung" } }]
+      - type: vue-component
+        id: tempo-waehlen
+        component: ErzaehlerKamera
+        props:
+          regler: { data: regler-tempo }
+          szenen: { data: szenen-tempo }
+          modus: waehlen
+          fragen: tempo
+          texte: *kamera
+        examples:
+          accepted: [{ seed: 1, answer: { "fassung": "raffung" } }]
+          rejected: [{ seed: 1, answer: { "fassung": "deckung" } }]
+  - type: section
+    id: sortieren
+    title: Stellen sortieren
+    blocks:
+      - type: vue-component
+        id: tempo-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-zeit }
+          auswahl: tempo
+          anzahl: 6
+          texte:
+            karte: Wie ist das Tempo an jeder Stelle?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Stelle an: {karte} – „{gewaehlt}“ passt hier nicht. {hinweis}"
+            unbeantwortet: Ordne jede Stelle zu.
+            grenzfall: Gut gelöst. Diese Stellen waren knifflig
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "r3": "raffung",
+                    "r4": "raffung",
+                    "d3": "dehnung",
+                    "r2": "raffung",
+                    "k2": "deckung",
+                    "d2": "dehnung",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "r3": "dehnung",
+                    "r4": "raffung",
+                    "d3": "dehnung",
+                    "r2": "raffung",
+                    "k2": "deckung",
+                    "d2": "dehnung",
+                  },
+              },
+            ]
+      - type: single-choice
+        id: dehnung-warum
+        text: "In einer Geschichte fällt ein Glas vom Tisch. Der Text braucht dafür eine halbe Seite. Warum nennt man das Zeitdehnung?"
+        options:
+          - text: Weil das Glas sehr lange braucht, bis es am Boden ist.
+            correct: false
+            info: In der Geschichte dauert der Fall weiterhin nur einen Augenblick.
+          - text: Weil das Lesen länger dauert als der Fall in der Geschichte.
+            correct: true
+            info: Die Erzählzeit ist länger als die erzählte Zeit.
+          - text: Weil die Geschichte über viele Jahre geht und dabei lang wird.
+            correct: false
+            info: Viele Jahre in wenig Text wären das Gegenteil, nämlich Raffung.
+          - text: Weil eine Figur dabei in wörtlicher Rede spricht.
+            correct: false
+            info: Wörtliche Rede ist eher Zeitdeckung.
+        explanation: Bei der Zeitdehnung ist die Erzählzeit länger als die erzählte Zeit. So wird ein Augenblick wichtig und spannend.

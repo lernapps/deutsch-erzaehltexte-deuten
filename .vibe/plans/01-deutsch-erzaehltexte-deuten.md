@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: deutsch-erzaehltexte-deuten, first version
@@ -224,13 +224,14 @@ Nicht prüfbar: eigene Texte und Vermutungen (dafür Checkliste und Musterlösun
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel verhalten: Wiederholung und drei Seiten mit Sortieren, ErzaehlerKamera (Regler verhalten) und Anzeige; zeigt Signale, Einstellen, Wirkung
-- [ ] Komponente Zeitstrahl (Modus erzaehlung) mit Test; Kapitel zeit mit vier Seiten; zeigt Zeit und Text, Tempo, Rückblende, ganzen Text
-- [ ] Kapitel deutung fertig: Wiederholung, Hypothese wählen und prüfen, eigene Hypothese
-- [ ] Kapitel kontext: Borchert-Text und geprüfte Kontextangaben, drei Seiten
-- [ ] Kapitel interpretation: Wiederholung, Aufbau, Hauptteil, Schreiben mit Schreibfahrplan und Checkliste
+      Creator: Ja, die anderen Seiten folgen diesem Muster. numberEvery und den Fund zu {zeile} trage ich in K-09 ein. Auf deutung/eigene selbst formulieren; Rückmeldung fragt nach Beleg und Begründung, nicht nach einer Musterdeutung.
+- [x] Kapitel verhalten: Wiederholung und drei Seiten mit Sortieren, ErzaehlerKamera (Regler verhalten) und Anzeige; zeigt Signale, Einstellen, Wirkung
+- [x] Komponente Zeitstrahl (Modus erzaehlung) mit Test; Kapitel zeit mit vier Seiten; zeigt Zeit und Text, Tempo, Rückblende, ganzen Text
+- [x] Kapitel deutung fertig: Wiederholung, Hypothese wählen und prüfen, eigene Hypothese
+- [x] Kapitel kontext: Borchert-Text und geprüfte Kontextangaben, drei Seiten
+- [x] Kapitel interpretation: Wiederholung, Aufbau, Hauptteil, Schreiben mit Schreibfahrplan und Checkliste
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

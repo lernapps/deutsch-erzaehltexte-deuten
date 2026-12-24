@@ -1,0 +1,36 @@
+# Schreibfahrplan (K-01) für die Interpretation, für diese App geschrieben (CC BY 4.0). Checkliste nach
+# lernapps/apps#1505.
+- id: interpretation
+  name: Interpretation
+  checkliste:
+    - Nennt der Basissatz Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema?
+    - Steht die Hypothese in der Einleitung?
+    - Hat jeder Absatz im Hauptteil Beobachtung, Zitat mit Zeile und Deutung?
+    - Steht der Text im Präsens?
+    - Prüft der Schluss die Hypothese?
+  auftraege:
+    - id: fabel
+      anlass: Die Klasse liest Kafkas „Kleine Fabel“ und du sollst sie deuten.
+      adressat: Mitschülerinnen und Mitschüler, die den Text kennen, aber deine Deutung noch nicht
+      schreibform: Interpretation
+      zusatz:
+        - Was sollen die anderen an deiner Deutung verstehen?
+        - Deine Deutungstreppe
+        - Einleitung, Hauptteil, Schluss
+        - Die Checkliste
+  karten:
+    - { id: wer, text: "Ich kläre, wer meine Deutung liest und was diese Leute schon wissen.", stationen: [1] }
+    - { id: ziel, text: "Ich lege fest, was die Leserinnen und Leser am Ende verstehen sollen.", stationen: [1] }
+    - { id: lesen, text: "Ich lese den Text zweimal und markiere Stellen.", stationen: [2] }
+    - { id: treppe, text: "Ich baue zu jeder Stelle Beobachtung, Beleg und Deutung.", stationen: [2] }
+    - { id: hypothese, text: "Ich formuliere eine Deutungshypothese zu meinen Ketten.", stationen: [2] }
+    - { id: einleitung, text: "Ich schreibe die Einleitung mit Basissatz und Hypothese als Sätze aus.", stationen: [3] }
+    - { id: absatz, text: "Ich mache aus jeder Kette einen Absatz in ganzen Sätzen.", stationen: [3] }
+    - { id: schluss, text: "Ich schreibe den Schluss und sage, ob die Hypothese hält.", stationen: [3] }
+    - {
+        id: praesens,
+        text: "Ich suche in meinem Text nach Verben in der Vergangenheit und ändere sie.",
+        stationen: [4],
+      }
+    - { id: zitate, text: "Ich vergleiche jedes Zitat Wort für Wort mit dem Text.", stationen: [4] }
+    - { id: fragen, text: "Ich gehe die fünf Fragen der Checkliste durch.", stationen: [4] }

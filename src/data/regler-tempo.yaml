@@ -1,0 +1,7 @@
+# Der Regler „Tempo“ der Erzähler-Kamera (K-08). Erzählzeit im Verhältnis zur erzählten Zeit.
+- id: tempo
+  name: Tempo
+  stufen:
+    - { id: raffung, wort: Zeitraffung }
+    - { id: deckung, wort: Zeitdeckung }
+    - { id: dehnung, wort: Zeitdehnung }

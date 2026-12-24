@@ -1,0 +1,101 @@
+# Szenen zum Regler „Tempo“, für diese App geschrieben (CC BY 4.0). Jeder Satz ist eine Zeile. Alle Fassungen haben
+# gleich viele Sätze, damit die Länge allein nichts verrät.
+- id: kuchen
+  titel: Der Kuchen
+  fassungen:
+    - id: raffung
+      saetze:
+        - "Drei Wochen lang probierte Ole jeden Samstag ein neues Rezept."
+        - "Zweimal brannte der Kuchen an, einmal fiel er zusammen."
+        - "Erst im Mai gelang ihm einer, den alle essen wollten."
+        - "Danach buk er das ganze Jahr über nichts anderes."
+      stellungen:
+        - regler: tempo
+          stufe: raffung
+          hinweis: "Achte auf die Zeitangaben: Vergehen Tage, Wochen oder Jahre in einem einzigen Satz?"
+    - id: deckung
+      saetze:
+        - "„Ist er fertig?“, fragte Ida."
+        - "„Noch nicht“, sagte Ole und öffnete die Ofentür."
+        - "Er stach mit einem Holzstab in die Mitte."
+        - "„Da klebt noch Teig dran.“"
+      stellungen:
+        - regler: tempo
+          stufe: deckung
+          hinweis: "Sprich die Sätze laut und spiel die Handlungen mit: Dauert beides ungefähr gleich lang wie das Lesen?"
+    - id: dehnung
+      saetze:
+        - "Die Form glitt aus dem Lappen."
+        - "Ole sah, wie sie sich langsam drehte, wie ein Rand sich hob."
+        - "Er dachte an die Eier, an die Butter, an Idas Gesicht."
+        - "Noch hatte der Kuchen den Boden nicht berührt."
+      stellungen:
+        - regler: tempo
+          stufe: dehnung
+          hinweis: "Stopp die Zeit: Wie lange dauert das, was passiert, und wie lange liest du daran?"
+- id: boot
+  titel: Das Boot
+  fassungen:
+    - id: raffung
+      saetze:
+        - "Den ganzen Winter über baute Nuri an dem Boot."
+        - "Er sägte, schliff und strich, Abend für Abend."
+        - "Im Frühling war der Rumpf dicht."
+        - "Im Sommer fuhr er damit bis ans Ende des Sees."
+      stellungen:
+        - regler: tempo
+          stufe: raffung
+          hinweis: "Achte auf die Zeitangaben: Vergehen Tage, Wochen oder Jahre in einem einzigen Satz?"
+    - id: deckung
+      saetze:
+        - "Nuri schob das Boot ins Wasser."
+        - "„Halt das Seil fest!“, rief er."
+        - "Mia wickelte es zweimal um ihre Hand."
+        - "„Ich hab es. Steig ein.“"
+      stellungen:
+        - regler: tempo
+          stufe: deckung
+          hinweis: "Sprich die Sätze laut und spiel die Handlungen mit: Dauert beides ungefähr gleich lang wie das Lesen?"
+    - id: dehnung
+      saetze:
+        - "Sein Fuß rutschte auf dem nassen Brett."
+        - "Der Himmel kippte, weiß und sehr weit."
+        - "Er konnte jeden Tropfen sehen, der von seinem Schuh flog."
+        - "Er überlegte in aller Ruhe, ob das Wasser wohl kalt sei."
+      stellungen:
+        - regler: tempo
+          stufe: dehnung
+          hinweis: "Stopp die Zeit: Wie lange dauert das, was passiert, und wie lange liest du daran?"
+- id: elfmeter
+  titel: Der Elfmeter
+  fassungen:
+    - id: raffung
+      saetze:
+        - "Die ganze Saison trainierte Sami nach dem Unterricht Elfmeter."
+        - "Anfangs ging fast jeder Ball daneben."
+        - "Von Monat zu Monat wurden es weniger."
+        - "Als das Endspiel kam, hatte er Hunderte Male geschossen."
+      stellungen:
+        - regler: tempo
+          stufe: raffung
+          hinweis: "Achte auf die Zeitangaben: Vergehen Tage, Wochen oder Jahre in einem einzigen Satz?"
+    - id: deckung
+      saetze:
+        - "Sami legte den Ball auf den Punkt."
+        - "Er ging fünf Schritte zurück."
+        - "„Lass dir Zeit!“, rief jemand."
+        - "Er nickte, lief an und schoss."
+      stellungen:
+        - regler: tempo
+          stufe: deckung
+          hinweis: "Sprich die Sätze laut und spiel die Handlungen mit: Dauert beides ungefähr gleich lang wie das Lesen?"
+    - id: dehnung
+      saetze:
+        - "Der Ball verließ seinen Fuß."
+        - "Sami sah die Naht sich drehen, einmal, zweimal."
+        - "Die Torfrau hob die linke Hand, Finger um Finger."
+        - "Ein ganzes Leben schien zwischen Schuh und Netz zu passen."
+      stellungen:
+        - regler: tempo
+          stufe: dehnung
+          hinweis: "Stopp die Zeit: Wie lange dauert das, was passiert, und wie lange liest du daran?"

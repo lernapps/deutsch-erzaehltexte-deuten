@@ -1,0 +1,117 @@
+# Geschichten für den Zeitstrahl (K-12, Modus erzaehlung), für diese App geschrieben (CC BY 4.0). Die Ereignisse stehen
+# in zeitlicher Folge. Jeder Satz trägt seine eigene Zeitangabe, damit die Folge an jeder Stelle des Textes erkennbar
+# bleibt. rueck: so wird das Ereignis nachgeholt; voraus: so wird es vorweggenommen.
+- id: radieschen
+  titel: Frau Lindgrün und das Riesenradieschen
+  ereignisse:
+    - id: samen
+      satz: Im Februar kaufte Frau Lindgrün eine Tüte Samen.
+      dauer: eine Viertelstunde
+      zeilen: 2
+      hinweis: Achte auf den Monat. Welche Monate stehen auf den anderen Karten?
+      rueck: { satz: Die Samen hatte Frau Lindgrün schon im Februar gekauft. }
+    - id: saeen
+      satz: Im März säte sie die Samen ins Beet.
+      dauer: ein Nachmittag
+      zeilen: 1
+      hinweis: Achte auf den Monat. Was braucht man, bevor man säen kann?
+      rueck: { satz: Gesät hatte sie die Samen an einem kalten Nachmittag im März. }
+    - id: giessen
+      satz: Den ganzen April lang goss sie das Beet jeden Abend.
+      dauer: ein Monat
+      zeilen: 1
+      hinweis: Achte auf den Monat und vergleiche mit den anderen Karten.
+      rueck: { satz: Den ganzen April lang hatte sie das Beet jeden Abend gegossen. }
+    - id: ziehen
+      satz: Am ersten Juni packte sie das Kraut und zog mit aller Kraft.
+      dauer: drei Sekunden
+      zeilen: 7
+      hinweis: Achte auf das Datum. Kann man ziehen, bevor etwas gewachsen ist?
+    - id: karren
+      satz: Am zweiten Juni karrte sie das Radieschen auf den Marktplatz.
+      dauer: eine Stunde
+      zeilen: 3
+      hinweis: Achte auf das Datum. Was muss vorher aus der Erde sein?
+      voraus: { satz: "Am zweiten Juni würde sie mit dem Ding quer durch die Stadt karren.", zeilen: 1 }
+    - id: preis
+      satz: Im Herbst gewann das Radieschen den ersten Preis.
+      dauer: ein Vormittag
+      zeilen: 2
+      hinweis: Achte auf die Jahreszeit und vergleiche mit den Monaten.
+      voraus: { satz: "Noch ahnte sie nicht, dass es im Herbst den ersten Preis gewinnen würde.", zeilen: 1 }
+- id: probe
+  titel: Jonas und das Konzert
+  ereignisse:
+    - id: noten
+      satz: Am Montag holte Jonas die Noten aus der Bibliothek.
+      dauer: zehn Minuten
+      zeilen: 2
+      hinweis: Achte auf den Wochentag. Welche Tage stehen auf den anderen Karten?
+      rueck: { satz: Die Noten hatte Jonas am Montag aus der Bibliothek geholt. }
+    - id: ueben
+      satz: Am Dienstag und Mittwoch übte er jeden Nachmittag.
+      dauer: zwei Tage
+      zeilen: 1
+      hinweis: Achte auf die Wochentage und vergleiche.
+      rueck: { satz: Am Dienstag und Mittwoch hatte er jeden Nachmittag geübt. }
+    - id: riss
+      satz: Am Donnerstag riss ihm mitten in der Probe eine Saite.
+      dauer: eine Sekunde
+      zeilen: 6
+      hinweis: Achte auf den Wochentag. Welcher Tag kommt davor, welcher danach?
+      rueck: { satz: "Am Donnerstag war ihm mitten in der Probe eine Saite gerissen.", zeilen: 3 }
+    - id: laden
+      satz: Am Freitag früh kaufte er eine neue Saite.
+      dauer: eine halbe Stunde
+      zeilen: 2
+      hinweis: Achte auf den Tag und die Uhrzeit. Warum braucht Jonas etwas Neues?
+    - id: buehne
+      satz: Am Freitagabend spielte er auf der Bühne sein Stück.
+      dauer: vier Minuten
+      zeilen: 9
+      hinweis: Achte auf die Tageszeit. Was geschah am selben Tag davor?
+      voraus: { satz: "Am Freitagabend würde er vor zweihundert Leuten auf der Bühne stehen.", zeilen: 1 }
+    - id: urlaub
+      satz: Im Sommer spielte er nur noch zum Spaß auf dem Balkon.
+      dauer: sechs Wochen
+      zeilen: 1
+      hinweis: Achte auf die Jahreszeit. Sie liegt nach dieser Woche.
+      voraus: { satz: "Im Sommer würde er nur noch zum Spaß auf dem Balkon spielen." }
+- id: bus
+  titel: Ela verpasst den Bus
+  ereignisse:
+    - id: wecker
+      satz: Um sechs Uhr klingelte der Wecker, und Ela drehte sich um.
+      dauer: eine Minute
+      zeilen: 3
+      hinweis: Achte auf die Uhrzeit und vergleiche sie mit den anderen Karten.
+      rueck: { satz: "Um sechs Uhr hatte der Wecker geklingelt, und Ela hatte sich umgedreht." }
+    - id: schlaf
+      satz: Bis sieben Uhr schlief sie fest.
+      dauer: eine Stunde
+      zeilen: 1
+      hinweis: "Achte auf das Wort „bis“ und die Uhrzeit."
+      rueck: { satz: Bis sieben Uhr hatte sie fest geschlafen. }
+    - id: rennen
+      satz: Um fünf nach sieben rannte sie mit offener Jacke los.
+      dauer: zwei Minuten
+      zeilen: 4
+      hinweis: Achte auf die Minuten. Was geschah kurz davor?
+      rueck: { satz: "Um fünf nach sieben war sie mit offener Jacke losgerannt.", zeilen: 2 }
+    - id: bus
+      satz: Um zehn nach sieben fuhr der Bus vor ihrer Nase ab.
+      dauer: fünf Sekunden
+      zeilen: 8
+      hinweis: Achte auf die Uhrzeit. Muss Ela schon unterwegs sein?
+    - id: laufen
+      satz: Bis acht Uhr lief sie den ganzen Weg zu Fuß.
+      dauer: fast eine Stunde
+      zeilen: 2
+      hinweis: "Achte auf „bis acht Uhr“. Warum läuft sie wohl?"
+      voraus: { satz: Bis acht Uhr würde sie den ganzen Weg zu Fuß laufen müssen. }
+    - id: lehrer
+      satz: Am Nachmittag erzählte sie alles ihrer Oma.
+      dauer: eine Viertelstunde
+      zeilen: 2
+      hinweis: Achte auf die Tageszeit. Die anderen Karten spielen am Morgen.
+      voraus: { satz: "Am Nachmittag würde sie ihrer Oma lachend davon erzählen.", zeilen: 1 }

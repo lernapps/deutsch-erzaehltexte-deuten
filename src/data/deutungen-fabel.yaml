@@ -111,3 +111,20 @@
   passt: false
   fehler: hypothese-eng
   text: Die Fabel handelt davon, dass Katzen Mäuse fressen.
+# Belege für „Hypothese prüfen“ (ohne Kette: beim Bauen kommen sie nicht vor).
+- id: breit-e
+  stufe: 2
+  zitat: Zuerst war sie so breit, dass ich Angst hatte
+  zeilen: [2]
+- id: eilen-e
+  stufe: 2
+  zitat: diese langen Mauern eilen so schnell aufeinander zu
+  zeilen: [5]
+- id: frass-e
+  stufe: 2
+  zitat: sagte die Katze und fraß sie
+  zeilen: [9]
+- id: zimmer-e
+  stufe: 2
+  zitat: dass ich schon im letzten Zimmer bin
+  zeilen: [6]

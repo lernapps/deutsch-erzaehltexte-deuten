@@ -1,0 +1,184 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Drei Arten zu erzählen
+description: Auktoriales, personales und neutrales Erzählverhalten an Signalen im Text erkennen.
+competencies: [erzaehlverhalten]
+scope: |
+  Auktoriales Erzählverhalten: Der Erzähler weiß mehr als die Figuren, kommentiert, deutet voraus oder spricht die
+  Leser an. Personales Erzählverhalten: Erzählt wird aus der Wahrnehmung einer Figur, mit ihren Gedanken und Gefühlen.
+  Neutrales Erzählverhalten: nur, was man sehen und hören kann. Er-Form bedeutet nicht auktorial.
+blocks:
+  - type: section
+    id: einstieg
+    title: Dreimal derselbe Morgen
+    blocks:
+      - type: single-choice
+        id: mehr-wissen
+        text: In welcher Fassung erfährst du etwas, das Ole in diesem Augenblick noch nicht wissen kann?
+        material:
+          - type: table
+            caption: Ole am Fahrradständer, dreimal erzählt
+            header: [Fassung, Wortlaut]
+            rows:
+              - ["A", "Ole starrte auf den platten Reifen. Nicht schon wieder, und das ausgerechnet heute!"]
+              - [
+                  "B",
+                  "Ole starrte auf den platten Reifen. Dass er gerade deshalb bald Jana treffen würde, ahnte er nicht.",
+                ]
+              - ["C", "Ole starrte auf den Reifen, ging in die Hocke und drückte mit dem Daumen darauf."]
+        options:
+          - text: In Fassung A
+            correct: false
+            info: Hier steht Oles Ärger. Den kennt er selbst gut.
+          - text: In Fassung B
+            correct: true
+            info: Von dem Treffen kann Ole jetzt noch nichts wissen. Die Erzählstimme weiß es.
+          - text: In Fassung C
+            correct: false
+            info: Hier steht nur, was Ole tut. Das könnte jeder sehen, der daneben steht.
+        explanation: Wie viel die Erzählstimme weiß und ob sie sich einmischt, nennt man Erzählverhalten.
+  - type: section
+    id: regel
+    title: Die drei Erzählverhalten
+    blocks:
+      - type: definition
+        term: Erzählverhalten
+        explanation: Es sagt, wie viel der Erzähler weiß und ob er sich einmischt.
+      - type: table
+        caption: Woran du die drei erkennst
+        header: [Erzählverhalten, Signale im Text]
+        rows:
+          - [
+              "**auktorial** (von oben, mit Überblick)",
+              "weiß mehr als die Figuren, schaut in mehrere Köpfe, deutet voraus, kommentiert, spricht die Leser an",
+            ]
+          - [
+              "**personal** (aus einer Figur heraus)",
+              "Gedanken, Gefühle und Wahrnehmungen **einer** Figur, ohne Kommentar; du weißt nicht mehr als sie",
+            ]
+          - [
+              "**neutral** (nur von außen)",
+              "nur, was man sehen und hören kann, oft viel wörtliche Rede; kein Gedanke, kein Urteil",
+            ]
+      - type: note
+        title: Die Probe in drei Fragen
+        blocks:
+          - type: text
+            text: |
+              1. Weiß die Erzählstimme mehr als die Figuren, oder mischt sie sich ein? Dann ist es **auktorial**.
+              2. Sonst: Erfährst du Gedanken oder Gefühle einer Figur, oder erlebst du alles so, wie sie es wahrnimmt? Dann ist es **personal**.
+              3. Sonst: Die Stimme zeigt nur, was man sehen und hören kann. Dann ist es **neutral**.
+      - type: text
+        text: |
+          Personales Erzählen braucht nicht immer „dachte“ oder „fühlte“. Manchmal steht der Gedanke einfach da, als käme er gerade aus dem Kopf der Figur: „Nicht schon wieder!“ Das nennt man **erlebte Rede**.
+
+          Nachlesen: [Erzählperspektive (Wikipedia)](https://de.wikipedia.org/wiki/Erzählperspektive).
+  - type: section
+    id: form-und-verhalten
+    title: Form ist nicht Verhalten
+    blocks:
+      - type: text
+        text: |
+          Die **Erzählform** sagt, *wer* erzählt: ich oder er/sie. Das **Erzählverhalten** sagt, *wie viel* diese Stimme weiß und ob sie sich einmischt. Beides bestimmst du getrennt.
+      - type: table
+        caption: Form und Verhalten lassen sich mischen
+        header: [Form und Verhalten, Beispiel]
+        rows:
+          - [Er-Form und personal, "Er sah zur Uhr. Hoffentlich war bald Schluss!"]
+          - [Er-Form und auktorial, "Er sah zur Uhr und ahnte nicht, dass sie falsch ging."]
+          - [Ich-Form und personal, "Ich sah zur Uhr. Hoffentlich war bald Schluss!"]
+          - [Ich-Form und auktorial, "Damals sah ich zur Uhr. Heute weiß ich, dass sie falsch ging."]
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Er-Form, also auktorial.“ Das stimmt nicht. Ein Er-Erzähler kann ganz in einer Figur stecken (personal) oder nur von außen berichten (neutral). Such immer ein Signal aus der Tabelle oben.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: er-form-falle
+        text: "Im Text steht: „Finn trat ans Fenster. Hoffentlich kam Oma bald!“ Mila sagt: „Da steht kein ich, also ist es auktorial.“ Was stimmt?"
+        options:
+          - text: Mila hat recht, denn wer in der Er-Form erzählt, steht über allem.
+            correct: false
+            info: Die Er-Form sagt nur, dass nicht „ich“ erzählt wird. Über das Wissen der Stimme sagt sie nichts.
+          - text: Mila irrt, denn der Text ist neutral, weil Oma noch nicht da ist.
+            correct: false
+            info: Wer anwesend ist, entscheidet nichts. Lies den zweiten Satz und frag, wer da hofft.
+          - text: Mila irrt, denn der zweite Satz ist Finns Hoffnung, also erzählt der Text hier personal.
+            correct: true
+            info: Die Hoffnung steht als erlebte Rede da, und du weißt nicht mehr als Finn.
+        explanation: Die Erzählform und das Erzählverhalten bestimmst du getrennt.
+      - type: text
+        text: Ordne jetzt die Signale zu. Mit „Neue Aufgabe“ bekommst du andere Karten.
+      - type: vue-component
+        id: signale
+        component: Sortieren
+        props:
+          runden: { data: sortieren-verhalten }
+          bausteine: { data: textbausteine-verhalten }
+          anzahl: 6
+          texte:
+            karte: Wähle für jeden Ausschnitt das Erzählverhalten.
+            falsch: "So viele Karten liegen noch nicht richtig: {n}. Sieh dir diese an: „{karte}“. Du hast „{gewaehlt}“ gewählt. {hinweis}"
+            unbeantwortet: Wähle erst für jede Karte ein Erzählverhalten.
+            grenzfall: Hier hätte man leicht danebenliegen können
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                {
+                  p-name: personal,
+                  g2-1: neutral,
+                  n-tasche: neutral,
+                  p-nora: personal,
+                  a-kommentar: auktorial,
+                  g0-1: auktorial,
+                }
+          rejected:
+            - seed: 1
+              answer:
+                {
+                  p-name: neutral,
+                  g2-1: neutral,
+                  n-tasche: neutral,
+                  p-nora: personal,
+                  a-kommentar: auktorial,
+                  g0-1: auktorial,
+                }
+      - type: multiple-choice
+        id: auktorial-finden
+        text: "Welche Sätze zeigen ein auktoriales Erzählverhalten? Wähle alle aus."
+        options:
+          - text: Frau Aydin öffnete den Briefkasten und zog drei Umschläge heraus.
+            correct: false
+            info: Das kann man von außen sehen. Die Stimme weiß und wertet hier nichts darüber hinaus.
+          - text: Frau Aydin öffnete den Briefkasten, und das sollte sie noch bereuen.
+            correct: true
+            info: "Die Stimme deutet voraus: Sie weiß, was später geschieht."
+          - text: Frau Aydin öffnete den Briefkasten. Bitte keine Rechnung, nicht heute!
+            correct: false
+            info: Der zweite Satz ist Frau Aydins Wunsch in diesem Augenblick.
+          - text: Frau Aydin öffnete den Briefkasten, neugierig wie alle Menschen, die auf gute Post hoffen.
+            correct: true
+            info: Die Stimme urteilt über alle Menschen. Sie mischt sich ein.
+        explanation: Vorausdeutung und Kommentar sind Signale für auktoriales Erzählen.
+      - type: single-choice
+        id: form-verhalten-zusammen
+        text: "Bestimme beides: „Als ich klein war, hielt ich den Keller für gefährlich. Wie sehr man sich doch irren kann!“"
+        options:
+          - text: Ich-Form und personal
+            correct: false
+            info: Die Form stimmt. Aber schau auf den zweiten Satz. Spricht da das Kind von damals?
+          - text: Er-/Sie-Form und auktorial
+            correct: false
+            info: Das Verhalten ist gut beobachtet. Aber wie nennt sich die Figur selbst?
+          - text: Er-/Sie-Form und personal
+            correct: false
+            info: Prüf beides noch einmal. Wie nennt sich die Figur, und wer kommentiert den Irrtum?
+          - text: Ich-Form und auktorial
+            correct: true
+            info: Ein „ich“ erzählt, und die Stimme von heute kommentiert, was das Kind damals nicht wusste.
+        explanation: Auch ein Ich-Erzähler kann auktorial erzählen, wenn er zurückblickt, mehr weiß und kommentiert.

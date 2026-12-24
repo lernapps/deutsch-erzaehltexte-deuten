@@ -1,0 +1,114 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zeit und Text
+description: Erzählzeit und erzählte Zeit unterscheiden und vergleichen.
+competencies: [erzaehlzeit-und-erzaehlte-zeit]
+scope: |
+  Erzählzeit (wie lange das Erzählen oder Lesen dauert, gemessen auch in Zeilen oder Seiten) und erzählte Zeit (wie
+  lange das Geschehen in der Geschichte dauert). Beide hängen nicht fest zusammen: Viel erzählte Zeit kann in wenig
+  Erzählzeit stehen und umgekehrt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Sätze
+    blocks:
+      - type: single-choice
+        id: mehr-zeit
+        text: "Satz A: „Zehn Jahre lang wohnte er in der Stadt.“ Satz B: „Er hob die Hand und drückte, ganz langsam, mit dem Zeigefinger auf den runden Knopf an der Tür.“ Welcher Satz erzählt von einer längeren Zeit in der Geschichte?"
+        options:
+          - text: Satz B, weil er viel länger ist
+            correct: false
+            info: Die Länge des Satzes sagt nur, wie lange du liest. In B passiert ein Knopfdruck, der einen Augenblick dauert.
+          - text: Satz A, obwohl er kürzer ist
+            correct: true
+            info: In wenigen Wörtern vergehen zehn Jahre.
+          - text: Beide gleich viel, weil jeder ein Satz ist
+            correct: false
+            info: Ein Satz kann beliebig viel Zeit umfassen. Es kommt darauf an, was in ihm geschieht.
+        explanation: Wie lange ein Satz ist und wie viel Zeit in ihm vergeht, sind zwei verschiedene Dinge.
+  - type: section
+    id: prinzip
+    title: Zwei Uhren
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du sagen: **Ich kann Erzählzeit und erzählte Zeit unterscheiden.**
+
+          Stell dir zwei Uhren vor. Die eine läuft **in der Geschichte**: Sie misst, wie lange das Geschehen dauert. Die
+          andere läuft **bei dir**: Sie misst, wie lange du zum Lesen brauchst oder wie viele Zeilen der Text dafür hat.
+      - type: definition
+        term: Erzählte Zeit
+        explanation: Die Zeit, die das Geschehen in der Geschichte dauert, zum Beispiel drei Sekunden oder zehn Jahre.
+      - type: definition
+        term: Erzählzeit
+        explanation: Die Zeit, die man zum Erzählen oder Lesen braucht. Du kannst sie auch in Zeilen oder Seiten messen.
+      - type: table
+        caption: Wie viel Erzählzeit und wie viel erzählte Zeit haben diese Stellen?
+        header: [Stelle, erzählte Zeit, Erzählzeit]
+        rows:
+          - ["„Er war zwölf Jahre auf See.“", "zwölf Jahre", "1 Zeile"]
+          - ["Ein Sturz vom Stuhl mit allen Gedanken", "1 Sekunde", "10 Zeilen"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Viel erzählte Zeit heißt nicht viel Erzählzeit. Du musst beide Uhren einzeln ablesen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: generated
+        id: lesezeit
+        given:
+          z: { int: [20, 200], step: 10 }
+          j: { oneOf: [25, 30, 40, 50, 60, 80] }
+        task:
+          text: "Eine Erzählung hat {{z}} Zeilen und erzählt von {{j}} Jahren im Leben einer Frau. Du liest 10 Zeilen in einer Minute. Wie viele Minuten beträgt die Erzählzeit?"
+        answer: { value: "z / 10", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "j"
+            message: Das ist die erzählte Zeit, also wie lange das Geschehen dauert. Gefragt ist, wie lange du liest.
+          - value: "z"
+            message: Das ist die Zahl der Zeilen. Rechne aus, wie viele Minuten du dafür brauchst.
+        hint: Frag, welche Uhr gemeint ist, die in der Geschichte oder die bei dir.
+        steps:
+          - "Die Erzählzeit ist die Zeit zum Lesen: {{z}} Zeilen geteilt durch 10 Zeilen pro Minute sind {{answer}} Minuten."
+          - "Die {{j}} Jahre sind die erzählte Zeit. Sie spielen für die Rechnung keine Rolle."
+      - type: multiple-choice
+        id: aussagen
+        text: Welche Aussagen stimmen? Wähle alle aus.
+        options:
+          - text: Ein Text mit drei Seiten kann von einer einzigen Minute erzählen.
+            correct: true
+            info: Dann ist die Erzählzeit lang und die erzählte Zeit kurz.
+          - text: Wenn eine Geschichte über hundert Jahre geht, ist auch die Erzählzeit sehr lang.
+            correct: false
+            info: Hundert Jahre passen auch in einen Satz. Die Länge des Textes ist eine eigene Sache.
+          - text: Die Erzählzeit kann man an Zeilen oder Seiten messen.
+            correct: true
+            info: Mehr Zeilen bedeuten mehr Zeit zum Lesen.
+          - text: Die erzählte Zeit hängt davon ab, wie schnell du liest.
+            correct: false
+            info: Wie schnell du liest, ändert nur die Uhr bei dir. In der Geschichte vergeht dieselbe Zeit.
+        explanation: Die erzählte Zeit gehört zur Geschichte, die Erzählzeit zum Erzählen und Lesen.
+      - type: single-choice
+        id: groesster-unterschied
+        text: In welcher Stelle ist die erzählte Zeit im Vergleich zur Erzählzeit am längsten?
+        material:
+          - type: table
+            caption: Drei Stellen aus einer Geschichte
+            header: [Stelle, erzählte Zeit, Erzählzeit]
+            rows:
+              - [A, "2 Stunden", "40 Zeilen"]
+              - [B, "3 Jahre", "2 Zeilen"]
+              - [C, "1 Minute", "30 Zeilen"]
+        options:
+          - text: Stelle A
+            correct: false
+            info: Zwei Stunden auf 40 Zeilen sind viel weniger Zeit je Zeile als bei einer anderen Stelle.
+          - text: Stelle C
+            correct: false
+            info: Eine Minute auf 30 Zeilen ist sehr wenig Zeit je Zeile.
+          - text: Stelle B
+            correct: true
+            info: Drei Jahre in zwei Zeilen. Je Zeile vergehen mehr als ein Jahr.
+        explanation: Vergleiche immer beide Spalten miteinander, nicht nur eine.

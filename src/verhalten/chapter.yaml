@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Erzählverhalten
+summary: Weiß der Erzähler alles, sitzt er in einer Figur oder zeigt er nur, was man sieht und hört?
+pages: [das-brauchst-du, drei-arten, einstellen, wirkung]
+scope: |
+  Auktoriales, personales und neutrales Erzählverhalten unterscheiden und ihre Wirkung beschreiben. Die Erzählform
+  (Ich oder Er/Sie) und das Erzählverhalten sind zwei verschiedene Dinge.

@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Deine Interpretation
+description: Die Deutungstreppe als Plan nutzen, eine eigene Interpretation schreiben und überarbeiten.
+competencies: [interpretation-schreiben]
+scope: |
+  Der Plan für den Hauptteil ist die Deutungstreppe: je Kette ein Absatz mit Beobachtung, Zitat mit Zeile und Deutung.
+  Die Checkliste fragt: Nennt der Basissatz Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema? Steht die
+  Hypothese in der Einleitung? Hat jeder Absatz Beobachtung, Zitat mit Zeile und Deutung? Steht der Text im Präsens?
+  Prüft der Schluss die Hypothese? „Unser Zelt“ ist eine für diese App geschriebene Erzählung: Lena will ihrer
+  weggezogenen Freundin Mira schreiben, löscht, tippt neu und geht zum Essen, ohne die Nachricht zu löschen. Mehrere
+  Deutungen sind vertretbar, wenn sie belegt sind.
+blocks:
+  - type: section
+    id: weg
+    title: Vom Plan zum Text
+    blocks:
+      - type: text
+        text: |
+          Ich kann zu einem kurzen Erzähltext eine **Interpretation** mit Einleitung, Hauptteil und Schluss schreiben.
+          Plane zuerst: Jede Kette deiner Treppe wird ein Absatz. Deine Hypothese kommt in die Einleitung.
+      - type: vue-component
+        id: fahrplan-anzeige
+        component: SchreibfahrplanAnzeige
+        props:
+          auftrag:
+            anlass: Du deutest die Erzählung „Unser Zelt“ für deine Klasse.
+            adressat: Mitschülerinnen und Mitschüler, die den Text gelesen haben
+            schreibform: Interpretation
+          texte:
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            duBistHier: Du bist hier
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Stellen und Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+          station: 2
+          planHinweis: "Dein Plan: die Deutungstreppe unten"
+          checkliste:
+            - Nennt der Basissatz Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema?
+            - Steht die Hypothese in der Einleitung?
+            - Hat jeder Absatz im Hauptteil Beobachtung, Zitat mit Zeile und Deutung?
+            - Steht der Text im Präsens?
+            - Prüft der Schluss die Hypothese?
+        nojs: |
+          Vier Stationen: Ziel und Adressat, Plan (die Deutungstreppe), Schreiben, Überarbeiten. Beim Überarbeiten hilft
+          die Checkliste unter der Aufgabe.
+      - type: single-choice
+        id: absatz-ueberarbeiten
+        text: "Vor dem Abgeben prüfst du diesen Absatz: „Die Maus sah Mauern und war froh. Sie sagte, sie sei „glücklich“ (Z. 3) gewesen.“ Was ändert die Überarbeitung?"
+        options:
+          - text: Die Verben kommen ins Präsens, und es fehlt noch die Deutung.
+            correct: true
+            info: "„sah“ und „war“ stehen in der Vergangenheit, und kein Satz sagt, was das bedeutet."
+          - text: Nur das Zitat fällt weg, weil man Belege nur im Schluss nennt.
+            correct: false
+            info: Belege gehören in den Hauptteil, zu jeder Deutung.
+          - text: Es ist nichts zu ändern, weil der Absatz mit dem Text übereinstimmt.
+            correct: false
+            info: Er erzählt nur nach und steht in der Vergangenheit.
+          - text: Ein Basissatz muss an den Anfang dieses Absatzes.
+            correct: false
+            info: Der Basissatz steht einmal in der Einleitung, nicht in jedem Absatz.
+        explanation: "Die Checkliste fragt nach Präsens und nach Beobachtung, Zitat und Deutung in jedem Absatz."
+  - type: section
+    id: text
+    title: Der Text
+    blocks:
+      - type: text
+        text: |
+          „Unser Zelt“ ist eine kurze Erzählung, die für diese App geschrieben wurde. Lies sie zweimal. Markiere Stellen,
+          die dir wichtig sind. Das ist nur für dich und wird nicht geprüft.
+      - type: vue-component
+        id: zelt-lesen
+        component: TextReader
+        props:
+          id: unser-zelt
+          name: Unser Zelt
+          text: { file: unser-zelt }
+          credit: { file: unser-zelt, as: credit }
+          categories:
+            - { id: beleg, name: Beleg }
+            - { id: beobachtung, name: Beobachtung }
+          numberEvery: 1
+        nojs: { file: unser-zelt }
+  - type: section
+    id: plan
+    title: Plane mit der Treppe
+    blocks:
+      - type: text
+        text: Lege die Bausteine auf die Treppe. Jede Kette kann ein Absatz werden. Wähle für jede Deutung den Beleg, der sie stützt.
+      - type: vue-component
+        id: treppe-zelt
+        component: Deutungstreppe
+        props:
+          modus: bauen
+          stufen: 4
+          ketten: 2
+          text: { file: unser-zelt }
+          credit: Eigene Erzählung dieser App (2026), CC BY 4.0
+          numberEvery: 1
+          bausteine: { data: deutungen-zelt }
+          texte:
+            bauen: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“.
+            pruefen: Was sagen die Belege zur Hypothese? Entscheide dann.
+            stufen:
+              - { stufe: 1, name: Beobachtung, frage: Was steht da? }
+              - { stufe: 2, name: Beleg, frage: Wo steht es? }
+              - { stufe: 3, name: Deutung, frage: Was bedeutet es? }
+              - { stufe: 4, name: Hypothese, frage: Worum geht es im ganzen Text? }
+            passtNicht: passt nicht
+            vorrat: Bausteine
+            ablegen: hier ablegen
+            textAufklappen: Der Text zum Nachlesen
+            zeilen: Text mit Zeilennummern
+            zeilename: "Zeile {zeile}"
+            zeileKurz: "Z. {zeile}"
+            zeilenKurz: "Z. {von}–{bis}"
+            stufe: "Stufe {stufe} {name}, {n} Bausteine"
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Wieder bei den Bausteinen: {karte}"
+            unbeantwortet: Lege erst jeden Baustein auf eine Stufe oder auf „passt nicht“. Fehlt noch ein Beleg zu einer Deutung, wähle ihn aus.
+            paarFrage: Welcher Beleg stützt das?
+            paarLeer: Beleg wählen
+            meldungen:
+              deutungAlsBeobachtung: "Auf {stufe} liegt: {baustein} – Steht das so im Text, oder schließt du es? Lies Zeile {zeile}."
+              obenBeobachtung: "Auf {stufe} liegt: {baustein} – Das steht so im Text (Zeile {zeile}). Du schließt hier noch nichts."
+              belegVerlegt: "Auf {stufe} liegt: {baustein} – Ein Zitat mit Zeile zeigt, wo etwas steht."
+              keinBeleg: "Auf {stufe} liegt: {baustein} – Ein Beleg ist ein Zitat mit Zeile. Dieser Satz zeigt keine Stelle."
+              deutungTief: "Auf {stufe} liegt: {baustein} – Frag dich: Gilt das für eine Stelle oder für den ganzen Text?"
+              hypotheseTief: "Auf {stufe} liegt: {baustein} – Frag dich: Gilt das für eine Stelle oder für den ganzen Text?"
+              zuHoch: "Auf {stufe} liegt: {baustein} – Frag dich: Gilt das für eine Stelle oder für den ganzen Text?"
+              passtDoch: "Bei „{stufe}“ liegt: {baustein} – Lies den Text noch einmal: Gibt es dafür nicht doch eine Stufe?"
+              belegAnderes: "Auf {stufe} liegt: {baustein} – Diese Stelle zeigt nichts, was zu den anderen Bausteinen passt. Lies sie noch einmal."
+              ohneGrundlage: "Auf {stufe} liegt: {baustein} – Dafür findest du keine Zeile im Text."
+              nacherzaehlung: "Auf {stufe} liegt: {baustein} – Das erzählt nur nach, was passiert. Eine Deutung sagt, was es bedeutet."
+              hypotheseEng: "Auf {stufe} liegt: {baustein} – Das gilt nur für eine Stelle. Eine Hypothese erklärt den ganzen Text."
+              paarFalsch: "„{baustein}“: Der gewählte Beleg zeigt etwas anderes. Lies seine Zeile noch einmal."
+              fehltBeleg: "Hier fehlt noch der Beleg: {baustein} – Ohne Stelle mit Zeile trägt die Deutung nicht."
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                {
+                  "zoegern-e": 2,
+                  "ende-d1": 3,
+                  "zoegern-d1": 3,
+                  "h-mut": 4,
+                  "fehl-essen": 0,
+                  "ende-b": 1,
+                  "zoegern-b": 1,
+                  "ende-e": 2,
+                  "paar:ende-d1": "ende-e",
+                  "paar:zoegern-d1": "zoegern-e",
+                }
+          rejected:
+            - seed: 1
+              answer:
+                {
+                  "zoegern-e": 1,
+                  "ende-d1": 3,
+                  "zoegern-d1": 3,
+                  "h-mut": 4,
+                  "fehl-essen": 0,
+                  "ende-b": 1,
+                  "zoegern-b": 1,
+                  "ende-e": 2,
+                  "paar:ende-d1": "ende-e",
+                  "paar:zoegern-d1": "zoegern-e",
+                }
+  - type: section
+    id: eigene
+    title: Jetzt du
+    blocks:
+      - type: text
+        text: |
+          Schreib deine Interpretation zu „Unser Zelt“. Du darfst andere Stellen und eine andere Hypothese wählen als in
+          der Treppe. Es gibt nicht nur eine richtige Deutung, aber jede braucht einen Beleg.
+      - type: open-task
+        id: eigene-interpretation
+        task: |
+          Schreib eine Interpretation zu „Unser Zelt“ mit Einleitung, Hauptteil (zwei Absätze) und Schluss. Prüfe sie
+          danach mit der Checkliste.
+        points:
+          - text: "Mein Basissatz nennt Autorin oder Autor (hier: aus dieser App), Titel, Textsorte, Jahr und Thema."
+            source: /interpretation/aufbau/#bauplan
+          - text: In der Einleitung steht meine Deutungshypothese.
+            source: /interpretation/aufbau/#bauplan
+          - text: Jeder Absatz im Hauptteil hat Beobachtung, wortgetreues Zitat mit Zeile und Deutung.
+            source: /interpretation/hauptteil/#absatz
+          - text: Mein Text steht im Präsens.
+            source: /interpretation/aufbau/#bauplan
+          - text: Mein Schluss prüft die Hypothese und bewertet den Text.
+            source: /interpretation/aufbau/#bauplan
+        solution: |
+          Das ist **ein** Beispiel. Andere Deutungen sind auch richtig, wenn sie belegt sind.
+
+          **Einleitung:** In der Erzählung „Unser Zelt“ aus dieser App (2026) geht es um Lena, die ihrer weggezogenen
+          Freundin Mira schreiben möchte. Die Erzählung zeigt, wie viel Mut der erste Schritt nach einer Trennung kosten
+          kann.
+
+          **Hauptteil, Absatz 1:** Zu Beginn tippt Lena eine Frage und löscht sie wieder: Sie „las den Satz dreimal und
+          löschte ihn wieder“ (Z. 3). Das zeigt, dass ihr der erste Schritt schwerfällt, vielleicht weil sie nicht weiß,
+          wie Mira antwortet.
+
+          **Hauptteil, Absatz 2:** Lena wischt das Foto ab und „stellte es etwas weiter nach vorn“ (Z. 5). Damit holt sie
+          die alte Nähe hervor. Deshalb wagt sie einen zweiten Versuch.
+
+          **Schluss:** Die Hypothese hält, denn Lena schickt die Nachricht nicht sofort ab, löscht sie aber auch nicht
+          (vgl. Z. 12). Ich finde das offene Ende gelungen, weil ich selbst überlegen muss, was Lena tut.
+
+          Vertretbar ist auch: Die Freundschaft ist schon fern, und Lena hält an etwas fest, das vorbei ist. Dafür
+          kannst du Zeile 1 und das verstaubte Foto in Zeile 4 belegen.

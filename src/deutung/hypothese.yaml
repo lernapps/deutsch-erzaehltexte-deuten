@@ -1,0 +1,168 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Hypothese prüfen
+description: Eine Hypothese an Belegen prüfen und sie halten, ändern oder verwerfen.
+competencies: [deutungshypothese]
+scope: |
+  Eine Deutungshypothese wird an Belegen geprüft: Ein Beleg stützt sie, widerspricht ihr oder sagt nichts dazu.
+  Widerspricht ein Beleg, wird die Hypothese geändert oder verworfen. Es kann mehrere haltbare Hypothesen geben.
+blocks:
+  - type: section
+    id: prinzip
+    title: Hält die Hypothese?
+    blocks:
+      - type: text
+        text: |
+          Ich kann eine **Deutungshypothese** am Text prüfen. Sie ist erst einmal nur ein Vorschlag, deshalb suchst du
+          nicht nur Stellen, die zu ihr passen. Du suchst auch Stellen, die dagegen sprechen.
+
+          Für jede Stelle stellst du dir eine Frage: Was sagt sie zu meiner Hypothese?
+      - type: table
+        caption: Drei mögliche Urteile über einen Beleg. Beispiel ist die erfundene Geschichte von der Mutter mit der Hypothese „Die Mutter wartet noch auf ihren Sohn“
+        header: [Urteil, Beleg und Grund]
+        rows:
+          - ["**stützt**", "„Sie stellte auch den Teller ihres Sohnes auf den Tisch.“ Sie rechnet mit ihm."]
+          - ["**widerspricht**", "„Sie räumte sein Zimmer aus und verschenkte das Bett.“ Wer wartet, tut das kaum."]
+          - ["**sagt nichts dazu**", "„Draußen begann es zu regnen.“ Mit dem Warten hat das nichts zu tun."]
+      - type: text
+        text: |
+          Danach entscheidest du. Stützt jeder Beleg oder sagt nichts dazu, **hältst** du die Hypothese. Widerspricht
+          auch nur ein Beleg, **änderst** du sie oder **verwirfst** sie. Beim Ändern formulierst du den Satz so um, dass
+          auch die Gegenstelle zu ihm passt.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              Jemand sucht nur Stellen, die passen, und übersieht die Zeile, die widerspricht. Dann wirkt jede Hypothese
+              richtig. Genauso falsch: eine Zeile, die nichts zum Thema sagt, als Stütze zu zählen.
+  - type: section
+    id: waehlen
+    title: Welche Hypothese passt zum ganzen Text?
+    blocks:
+      - type: vue-component
+        id: fabel-lesen
+        component: TextReader
+        props:
+          id: kleine-fabel
+          name: Kleine Fabel
+          text: { file: kleine-fabel }
+          credit: { file: kleine-fabel, as: credit }
+          categories:
+            - { id: beleg, name: Beleg }
+            - { id: beobachtung, name: Beobachtung }
+          numberEvery: 1
+        nojs: { file: kleine-fabel, as: markdown }
+      - type: single-choice
+        id: hypothese-waehlen
+        text: Welche Hypothese lässt sich mit allen Teilen der Fabel vereinbaren, mit der Weite, den Mauern, der Falle und dem Rat?
+        options:
+          - text: Die Fabel zeigt, dass Katzen gern gute Ratschläge geben.
+            correct: false
+            info: Sie erklärt nur den Schluss. Weite, Mauern und Falle kommen darin nicht vor.
+          - text: Die Fabel zeigt, wie jemand in immer engere Grenzen gerät und am Ende keinen Ausweg hat.
+            correct: true
+            info: Die Zeilen 1, 5, 7 und 9 passen dazu. Kein Beleg spricht dagegen.
+          - text: Die Fabel zeigt, wie jemand durch die Mauern endlich in Sicherheit ist.
+            correct: false
+            info: Die Zeilen 3 und 4 klingen danach. Die Zeilen 7 bis 9 widersprechen aber.
+        explanation: Eine Hypothese gilt für den ganzen Text. Sie darf keiner Stelle widersprechen und muss mehr als eine erklären.
+        hint: Prüfe jeden Satz zuerst am Ende der Fabel.
+  - type: section
+    id: pruefen
+    title: Belege beurteilen und entscheiden
+    blocks:
+      - type: text
+        text: Zu jeder Hypothese stehen einige Stellen. Urteile bei jeder und entscheide dann. Mit „Neue Aufgabe“ kommt die nächste Hypothese.
+      - type: vue-component
+        id: hypothese-pruefen
+        component: Deutungstreppe
+        props:
+          modus: pruefen
+          stufen: 4
+          text: { file: kleine-fabel }
+          credit: Franz Kafka, Kleine Fabel (1920), gemeinfrei
+          numberEvery: 1
+          bausteine: { data: deutungen-fabel }
+          hypothesen: { data: deutungen-hypothesen }
+          texte:
+            bauen: ""
+            pruefen: Was sagen die Stellen zur Hypothese? Entscheide dann.
+            stufen:
+              - { stufe: 1, name: Beobachtung, frage: Was steht da? }
+              - { stufe: 2, name: Beleg, frage: Wo steht es? }
+              - { stufe: 3, name: Deutung, frage: Was bedeutet es? }
+              - { stufe: 4, name: Hypothese, frage: Worum geht es im ganzen Text? }
+            passtNicht: passt nicht
+            vorrat: Bausteine
+            ablegen: hier ablegen
+            textAufklappen: Der Text zum Nachlesen
+            zeilen: Text mit Zeilennummern
+            zeilename: "Zeile {zeile}"
+            zeileKurz: "Z. {zeile}"
+            zeilenKurz: "Z. {von}–{bis}"
+            stufe: "Stufe {stufe} {name}, {n} Bausteine"
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Wieder bei den Bausteinen: {karte}"
+            unbeantwortet: Beurteile jede Stelle und triff dann eine Entscheidung.
+            meldungen:
+              deutungAlsBeobachtung: ""
+              obenBeobachtung: ""
+              belegVerlegt: ""
+              keinBeleg: ""
+              deutungTief: ""
+              hypotheseTief: ""
+              zuHoch: ""
+              passtDoch: ""
+              belegAnderes: ""
+              ohneGrundlage: ""
+              nacherzaehlung: ""
+              hypotheseEng: ""
+              fehltBeleg: ""
+            hypotheseKopf: "Hypothese:"
+            urteile:
+              - { id: stuetzt, name: stützt }
+              - { id: widerspricht, name: widerspricht }
+              - { id: nichts, name: sagt nichts dazu }
+            entscheidungName: Was machst du mit der Hypothese?
+            entscheidungen:
+              - { id: halten, name: halten }
+              - { id: aendern, name: ändern }
+              - { id: verwerfen, name: verwerfen }
+            falschUrteil: "Sieh dir die Stelle {zeile} noch einmal an. {grund}"
+            widerspruch: "Die Stelle {zeile} spricht gegen die Hypothese. Kann sie dann so stehen bleiben?"
+            unnoetig: Keine dieser Stellen spricht gegen die Hypothese. Braucht sie dann eine Änderung?
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                {
+                  urteile: { frass-e: widerspricht, falle-e: widerspricht, breit-e: nichts, fehl-maus: nichts },
+                  entscheidung: verwerfen,
+                }
+            - seed: 2
+              answer:
+                {
+                  urteile: { enge-e: stuetzt, eilen-e: stuetzt, zimmer-e: stuetzt, fehl-maus: nichts },
+                  entscheidung: halten,
+                }
+          rejected:
+            - seed: 1
+              answer:
+                {
+                  urteile: { frass-e: widerspricht, falle-e: widerspricht, breit-e: nichts, fehl-maus: nichts },
+                  entscheidung: halten,
+                }
+      - type: single-choice
+        id: hypothese-aendern
+        text: "Die Hypothese „Die Mauern retten die Maus.“ wird durch Zeile 9 widerlegt. Welche Änderung passt am besten zum Text?"
+        options:
+          - text: Die Mauern sind der Maus zuerst lieb, werden aber am Ende zur Falle.
+            correct: true
+            info: Die Freude in den Zeilen 3 und 4 bleibt, und das Ende in den Zeilen 7 bis 9 passt auch.
+          - text: Die Mauern retten die Maus, weil die Katze zu spät kommt.
+            correct: false
+            info: In Zeile 9 frisst die Katze die Maus. Die Katze kommt also nicht zu spät.
+          - text: Die Katze frisst die Maus.
+            correct: false
+            info: Das erzählt nur nach, was geschieht. Es ist keine Deutung der Fabel.
+        explanation: Eine geänderte Hypothese nimmt die Gegenstelle auf und bleibt trotzdem eine Deutung.

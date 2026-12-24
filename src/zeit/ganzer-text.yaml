@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein ganzer Text
+description: In einer kurzen Geschichte die Zeit untersuchen und eine Vermutung zur Wirkung begründen.
+competencies: [erzaehlzeit-und-erzaehlte-zeit]
+scope: |
+  Die eigene Geschichte „Der Sprung“: Zeitraffung, Zeitdeckung, Zeitdehnung, Rückblende und Vorausdeutung finden. Zur
+  Wirkung gibt es keine einzige richtige Antwort; jede Vermutung braucht eine Textstelle. Dehnung kann eine Stelle
+  wichtig oder spannend machen.
+blocks:
+  - type: section
+    id: text
+    title: Der Text
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du sagen: **Ich kann in einer Geschichte zeigen, wie sie mit der Zeit umgeht, und
+          vermuten, wozu.**
+
+          Lies die Geschichte einmal ganz. Markiere dann die Stellen, nach denen der Auftrag fragt. Mit „Neue Aufgabe“
+          kommt der nächste Auftrag zum selben Text.
+      - type: vue-component
+        id: sprung-markieren
+        component: MarkingExercise
+        props:
+          text: { file: zeit-der-sprung }
+          credit: { file: zeit-der-sprung, as: credit }
+          tasks:
+            - task: Markiere die Stelle, an der der Text am stärksten dehnt.
+              category: Zeitdehnung
+              passages:
+                - "Ihre Zehen lösten sich von der Kante, eine nach der anderen. Sie sah das Wasser, blau und glatt wie ein Teller. Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte. Eine Mücke schien neben ihr in der Luft stillzustehen. Und noch immer war sie nicht auf der Höhe des Fünfers."
+            - task: Markiere die Rückblende.
+              category: Rückblende
+              passages:
+                - "Im Juni hatte sie sich zum ersten Mal auf das Einmeterbrett getraut. Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer."
+            - task: Markiere die Vorausdeutung.
+              category: Vorausdeutung
+              passages:
+                - "Noch ahnte sie nicht, dass sie im nächsten Sommer jeden Tag von ganz oben springen würde."
+            - task: Markiere die Stelle, an der Erzählzeit und erzählte Zeit etwa gleich sind.
+              category: Zeitdeckung
+              passages:
+                - "„Na los!“, rief Kai. „Gleich“, sagte Lina."
+        nojs: { file: zeit-der-sprung }
+        examples:
+          accepted: [{ seed: 1, answer: [{ "from": 51, "to": 105 }] }]
+          rejected: [{ seed: 1, answer: [{ "from": 0, "to": 5 }] }]
+      - type: single-choice
+        id: sprung-zeit
+        text: Wie viel erzählte Zeit steckt in den Zeilen 4 und 5, und wie viel Erzählzeit brauchen sie?
+        options:
+          - text: Viel erzählte Zeit, viel Erzählzeit
+            correct: false
+            info: Es sind nur zwei Zeilen. Sie zu lesen dauert wenige Sekunden.
+          - text: Wenig erzählte Zeit, viel Erzählzeit
+            correct: false
+            info: Juni bis August sind drei Monate, das ist nicht wenig.
+          - text: Viel erzählte Zeit, wenig Erzählzeit
+            correct: true
+            info: Drei Monate stehen in zwei Zeilen. Das ist Zeitraffung.
+          - text: Wenig erzählte Zeit, wenig Erzählzeit
+            correct: false
+            info: Drei Monate vergehen in diesen Zeilen.
+        explanation: Die Rückblende rafft zugleich. Rückblende und Raffung sind also zwei verschiedene Dinge, die zusammen vorkommen können.
+  - type: section
+    id: vermutung
+    title: Wozu das Tempo?
+    blocks:
+      - type: open-task
+        id: tempo-wirkung
+        task: |
+          Der Sprung selbst dauert nur etwa anderthalb Sekunden, der Text braucht dafür mehrere Zeilen. **Vermute**, warum
+          die Geschichte hier so langsam erzählt. Nenne mindestens eine Textstelle mit Zeile und sage in zwei bis vier
+          Sätzen, was die Dehnung bei dir bewirkt.
+        points:
+          - {
+              text: "Du nennst das Tempo beim Namen (Zeitdehnung) und vergleichst beide Zeiten.",
+              source: /zeit/tempo/#prinzip,
+            }
+          - { text: "Du belegst deine Vermutung mit einem Zitat und der Zeile.", source: /zeit/ganzer-text/#text }
+          - {
+              text: "Deine Vermutung sagt, wozu die Stelle so erzählt wird, und erzählt nicht nur nach.",
+              source: /zeit/ganzer-text/#vermutung,
+            }
+          - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
+        solution: |
+          Eine mögliche Vermutung: In den Zeilen 8 bis 12 dehnt der Text den Sprung, weil er der Höhepunkt ist. Linas
+          Gedanken („an Kai, an Mama, an das Eis“, Z. 10) brauchen viel Erzählzeit, obwohl kaum Zeit vergeht. So fühlt man
+          mit, wie lang dieser Augenblick für sie ist. Andere Vermutungen sind auch möglich, wenn eine Stelle sie stützt.
+        hint: Frag dich, was Lina in den gedehnten Zeilen wahrnimmt und denkt.

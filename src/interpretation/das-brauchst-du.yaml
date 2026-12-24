@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Wiederholung zum Basissatz und zum Zitieren.
+recap: [deutsch/basissatz, deutsch/zitieren]
+recapTitles:
+  deutsch/basissatz: Basissatz
+  deutsch/zitieren: Zitieren
+scope: |
+  Wiederholung: Der Basissatz nennt Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema. Ein Zitat steht
+  wortgetreu in Anführungszeichen und hat eine Zeilenangabe.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann einen **Basissatz** mit Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und
+      Thema eines Textes formulieren. Ich kann Textstellen wörtlich **zitieren** und mit Anführungszeichen und
+      Zeilenangabe richtig in meinen Text einbauen.
+  - type: table
+    caption: Zwei Muster zu einer erfundenen Geschichte „Der Schal“
+    header: [Was?, Beispiel]
+    rows:
+      - ["Basissatz", "In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied."]
+      - ["Zitat mit Zeile", "Der Erzähler sagt, Jonas habe „den Schal nie mehr abgelegt“ (Z. 9)."]
+  - type: single-choice
+    id: basissatz-vollstaendig
+    text: "Welcher Basissatz zu „Der Schal“ nennt alle fünf Angaben?"
+    options:
+      - text: "„Der Schal“ ist eine schöne Kurzgeschichte von Ina Holm über einen Abschied."
+        correct: false
+        info: Das Erscheinungsjahr fehlt, und „schön“ ist eine Wertung.
+      - text: In der Kurzgeschichte „Der Schal“ (2024) von Ina Holm geht es um einen Abschied.
+        correct: true
+        info: Autorin, Titel, Textsorte, Jahr und Thema stehen alle darin.
+      - text: In „Der Schal“ (2024) von Ina Holm nimmt Jonas Abschied von seiner Schwester.
+        correct: false
+        info: Die Textsorte fehlt.
+      - text: In der Kurzgeschichte „Der Schal“ (2024) geht es um einen Abschied.
+        correct: false
+        info: Die Autorin fehlt.
+    explanation: Im Basissatz stehen Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema, ohne Wertung.

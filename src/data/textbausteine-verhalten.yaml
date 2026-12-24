@@ -1,0 +1,40 @@
+# Baupläne für zusätzliche Karten (Textbaukasten). Selten ein unsinniger, grammatisch richtiger Satz.
+- runde: signale
+  fach: auktorial
+  saetze: ["{a} ahnte noch nicht, dass {b}.", "Noch wusste {a} nicht, dass {b}."]
+  woerter:
+    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    b:
+      - der Tag ganz anders enden würde
+      - das Fahrrad schon wieder einen Platten hatte
+      - am Abend eine Überraschung warten würde
+      - der Schlüssel längst im Gartenbeet lag
+      - der Bus heute eine Umleitung fuhr
+      - die Lösung auf der Rückseite stand
+      - der Toaster heimlich Urlaub plante
+  hinweis: Kann jemand, der mitten im Geschehen steckt, das wissen?
+- runde: signale
+  fach: personal
+  saetze: ["{a} spürte, wie {b}. Hoffentlich sah das keiner!", "{a} spürte, wie {b}. Was, wenn das jetzt schiefging?"]
+  woerter:
+    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    b:
+      - das Herz bis zum Hals schlug
+      - die Knie weich wurden
+      - der Magen grummelte
+      - die Ohren heiß wurden
+      - die Kehle trocken wurde
+  hinweis: Wessen Gefühl und wessen Sorge stehen hier?
+- runde: signale
+  fach: neutral
+  saetze: ["{a} {b} und sah zur Tür.", "{a} {b}. Im Flur klingelte ein Telefon."]
+  woerter:
+    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    b:
+      - stellte die Tasche ab
+      - zog die Jacke aus
+      - klopfte mit dem Stift auf den Tisch
+      - band den Schuh neu
+      - goss ein Glas Wasser ein
+      - balancierte einen Löffel auf der Nase
+  hinweis: Erfährst du hier mehr, als man sehen und hören kann?

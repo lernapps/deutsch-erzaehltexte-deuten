@@ -1,0 +1,326 @@
+# Szenen der Erzähler-Kamera (K-08), für diese App geschrieben (CC BY 4.0). Jeder Satz ist eine Zeile.
+# Jede Fassung setzt Form und Erzählverhalten; die erste Fassung einer Szene ist der Start beim Verschieben.
+- id: kuchen
+  titel: "Der Kuchen"
+  fassungen:
+    - id: er-personal
+      saetze:
+        - "Lina trug den Kuchen in den Klassenraum, und ihre Hände waren feucht."
+        - "Hoffentlich merkte keiner, dass die Mitte eingesunken war!"
+        - "Herr Öz hob die Haube an, und Lina hielt die Luft an."
+        - "„Sieht lecker aus“, sagte er, und Lina wurde warm vor Erleichterung."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: personal,
+            hinweis: "Lies Zeile 2 noch einmal: Wessen Stimme oder Gedanken hörst du da?",
+          }
+    - id: er-auktorial
+      saetze:
+        - "Lina trug den Kuchen in den Klassenraum, ohne zu ahnen, dass er der Star des Tages werden sollte."
+        - "Backen, das sei schon verraten, gehörte nicht zu ihren Stärken."
+        - "Herr Öz hob die Haube an und dachte an seinen ersten Kuchen, den damals niemand probieren wollte."
+        - "„Sieht lecker aus“, sagte er, und Lina glaubte ihm kein Wort."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: auktorial,
+            hinweis: "Lies Zeile 2 noch einmal: Wer spricht hier, und wie viel kann diese Stimme wissen?",
+          }
+    - id: er-neutral
+      saetze:
+        - "Lina trug den Kuchen in den Klassenraum und stellte ihn auf das Pult."
+        - "In der Mitte war er eingesunken."
+        - "Herr Öz hob die Haube an und beugte sich darüber."
+        - "„Sieht lecker aus“, sagte er, und Lina nickte."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: neutral,
+            hinweis: "Lies Zeile 2 noch einmal: Steht da mehr, als man sehen und hören kann?",
+          }
+    - id: ich-personal
+      saetze:
+        - "Ich trug den Kuchen in den Klassenraum, und meine Hände waren feucht."
+        - "Hoffentlich merkte keiner, dass die Mitte eingesunken war!"
+        - "Herr Öz hob die Haube an, und ich hielt die Luft an."
+        - "„Sieht lecker aus“, sagte er, und mir wurde warm vor Erleichterung."
+      stellungen:
+        - {
+            regler: form,
+            stufe: ich,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: personal,
+            hinweis: "Lies Zeile 2 noch einmal: Wessen Stimme oder Gedanken hörst du da?",
+          }
+- id: haltestelle
+  titel: "An der Haltestelle"
+  fassungen:
+    - id: er-personal
+      saetze:
+        - "Tarek stand an der Haltestelle und starrte auf die Anzeige."
+        - "Schon wieder zehn Minuten Verspätung, ausgerechnet heute!"
+        - "Hoffentlich wartete Herr Brandt mit dem Probetraining auf ihn."
+        - "„Kommt der Bus noch?“, fragte eine Frau, und Tarek fiel auf, wie kalt ihm war."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: personal,
+            hinweis: "Lies Zeile 3 noch einmal: Wessen Stimme oder Gedanken hörst du da?",
+          }
+    - id: er-auktorial
+      saetze:
+        - "Tarek stand an der Haltestelle und ahnte nicht, dass dieser Bus nie kommen würde."
+        - "Wie so viele Menschen hielt er die Anzeige für verlässlich."
+        - "Herr Brandt saß derweil zwei Stadtteile weiter und hatte das Probetraining längst vergessen."
+        - "„Kommt der Bus noch?“, fragte eine Frau, die es genauso wenig wusste wie er."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: auktorial,
+            hinweis: "Lies Zeile 3 noch einmal: Wer spricht hier, und wie viel kann diese Stimme wissen?",
+          }
+    - id: er-neutral
+      saetze:
+        - "Tarek stand an der Haltestelle und sah auf die Anzeige."
+        - "Dort stand: zehn Minuten Verspätung."
+        - "Er zog das Handy heraus, tippte etwas und steckte es wieder ein."
+        - "„Kommt der Bus noch?“, fragte eine Frau neben ihm."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: neutral,
+            hinweis: "Lies Zeile 3 noch einmal: Steht da mehr, als man sehen und hören kann?",
+          }
+    - id: ich-personal
+      saetze:
+        - "Ich stand an der Haltestelle und starrte auf die Anzeige."
+        - "Schon wieder zehn Minuten Verspätung, ausgerechnet heute!"
+        - "Hoffentlich wartete Herr Brandt mit dem Probetraining auf mich."
+        - "„Kommt der Bus noch?“, fragte eine Frau, und mir fiel auf, wie kalt mir war."
+      stellungen:
+        - {
+            regler: form,
+            stufe: ich,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: personal,
+            hinweis: "Lies Zeile 3 noch einmal: Wessen Stimme oder Gedanken hörst du da?",
+          }
+- id: nachricht
+  titel: "Die Nachricht"
+  fassungen:
+    - id: er-personal
+      saetze:
+        - "Jonas las die Nachricht zum dritten Mal."
+        - "„Bin heute leider raus“, stand da, kein Grund, kein Gruß."
+        - "War Amir etwa sauer wegen gestern?"
+        - "Jonas legte das Handy weg und nahm es sofort wieder in die Hand."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: personal,
+            hinweis: "Lies Zeile 3 noch einmal: Wessen Stimme oder Gedanken hörst du da?",
+          }
+    - id: er-auktorial
+      saetze:
+        - "Jonas las die Nachricht zum dritten Mal, und er sollte sie an diesem Abend noch oft lesen."
+        - "„Bin heute leider raus“, stand da."
+        - "Dass Amir nur mit Fieber im Bett lag, konnte er natürlich nicht wissen."
+        - "So geht es uns allen, wenn ein Gruß fehlt: Wir denken gleich das Schlimmste."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: auktorial,
+            hinweis: "Lies Zeile 3 noch einmal: Wer spricht hier, und wie viel kann diese Stimme wissen?",
+          }
+    - id: er-neutral
+      saetze:
+        - "Jonas las die Nachricht, scrollte nach oben und las sie noch einmal."
+        - "„Bin heute leider raus“, stand da."
+        - "Er tippte ein paar Wörter und löschte sie wieder."
+        - "Dann legte er das Handy mit dem Bildschirm nach unten auf den Tisch."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: neutral,
+            hinweis: "Lies Zeile 3 noch einmal: Steht da mehr, als man sehen und hören kann?",
+          }
+    - id: ich-personal
+      saetze:
+        - "Ich las die Nachricht zum dritten Mal."
+        - "„Bin heute leider raus“, stand da, kein Grund, kein Gruß."
+        - "War Amir etwa sauer wegen gestern?"
+        - "Ich legte das Handy weg und nahm es sofort wieder in die Hand."
+      stellungen:
+        - {
+            regler: form,
+            stufe: ich,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: personal,
+            hinweis: "Lies Zeile 3 noch einmal: Wessen Stimme oder Gedanken hörst du da?",
+          }
+- id: schwimmhalle
+  titel: "In der Schwimmhalle"
+  fassungen:
+    - id: ich-auktorial
+      saetze:
+        - "Als ich zum ersten Mal am Becken stand, ahnte ich nicht, dass ich sieben Jahre bleiben würde."
+        - "Heute muss ich über die viel zu große Badekappe lachen."
+        - "Frau Keller, die Trainerin, hatte selbst keine Lust, wie sie mir viel später erzählte."
+        - "„Rein mit dir!“, rief sie, und ich sprang."
+      stellungen:
+        - {
+            regler: form,
+            stufe: ich,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: auktorial,
+            hinweis: "Lies Zeile 1 noch einmal: Wer spricht hier, und wie viel kann diese Stimme wissen?",
+          }
+    - id: er-neutral
+      saetze:
+        - "Ein Junge stand am Beckenrand."
+        - "Die Badekappe rutschte ihm bis über die Augenbrauen."
+        - "Die Trainerin sah auf ihre Uhr und gähnte."
+        - "„Rein mit dir!“, rief sie, und er sprang."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: neutral,
+            hinweis: "Lies Zeile 2 noch einmal: Steht da mehr, als man sehen und hören kann?",
+          }
+- id: flohmarkt
+  titel: "Auf dem Flohmarkt"
+  fassungen:
+    - id: ich-auktorial
+      saetze:
+        - "Damals hielt ich mich für eine große Händlerin, das könnt ihr mir glauben."
+        - "Dass ich den alten Globus abends wieder nach Hause schleppen würde, wusste ich noch nicht."
+        - "„Was kostet der?“, fragte ein Mann, und ich verlangte frech zehn Euro."
+        - "So ist das eben mit Kindern und Preisen."
+      stellungen:
+        - {
+            regler: form,
+            stufe: ich,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: auktorial,
+            hinweis: "Lies Zeile 2 noch einmal: Wer spricht hier, und wie viel kann diese Stimme wissen?",
+          }
+    - id: er-neutral
+      saetze:
+        - "Ein Mädchen saß hinter einer Decke mit Büchern und einem Globus."
+        - "Ein Mann nahm den Globus und drehte ihn."
+        - "„Was kostet der?“, fragte er."
+        - "„Zehn Euro“, sagte das Mädchen."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: neutral,
+            hinweis: "Lies Zeile 1 noch einmal: Steht da mehr, als man sehen und hören kann?",
+          }
+- id: referat
+  titel: "Das Referat"
+  fassungen:
+    - id: ich-auktorial
+      saetze:
+        - "Vor meinem ersten Referat war ich sicher, alles zu vergessen; heute weiß ich, dass das Unsinn war."
+        - "Auf der Leinwand war nur ein blaues Rechteck, und das sollte noch zehn Minuten so bleiben."
+        - "Frau Yildiz hatte, wie sie mir Jahre später verriet, das falsche Kabel eingesteckt."
+        - "„Fang ruhig an“, sagte sie."
+      stellungen:
+        - {
+            regler: form,
+            stufe: ich,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: auktorial,
+            hinweis: "Lies Zeile 1 noch einmal: Wer spricht hier, und wie viel kann diese Stimme wissen?",
+          }
+    - id: er-neutral
+      saetze:
+        - "Ben stand neben dem Beamer und hielt drei Karteikarten."
+        - "Auf der Leinwand war nur ein blaues Rechteck."
+        - "Frau Yildiz zog ein Kabel heraus und steckte es neu ein."
+        - "„Fang ruhig an“, sagte sie."
+      stellungen:
+        - {
+            regler: form,
+            stufe: er,
+            hinweis: "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+          }
+        - {
+            regler: verhalten,
+            stufe: neutral,
+            hinweis: "Lies Zeile 3 noch einmal: Steht da mehr, als man sehen und hören kann?",
+          }

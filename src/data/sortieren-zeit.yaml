@@ -1,0 +1,94 @@
+# Sortier-Runden zum Kapitel Zeit, für diese App geschrieben (CC BY 4.0).
+- id: tempo
+  auftrag: Jede Karte ist eine Stelle aus einer Geschichte. Wie geht der Text mit der Zeit um?
+  faecher:
+    - { id: raffung, name: Zeitraffung }
+    - { id: deckung, name: Zeitdeckung }
+    - { id: dehnung, name: Zeitdehnung }
+  karten:
+    - id: r1
+      fach: raffung
+      text: "Sieben Jahre lang trug der Briefträger dieselben Schuhe."
+      hinweis: "Wie lange dauern sieben Jahre, und wie lange liest du den Satz?"
+    - id: r2
+      fach: raffung
+      text: "Im Laufe des Nachmittags füllte sich der Keller mit Wasser."
+      hinweis: "Wie viel Zeit vergeht in diesem einen Satz?"
+    - id: r3
+      fach: raffung
+      text: "Jeden Morgen fütterte sie die Krähen, bis eines Tages hundert kamen."
+      hinweis: "Achte auf „jeden Morgen“ und „eines Tages“."
+    - id: r4
+      fach: raffung
+      text: "„Und so“, sagte Opa, „vergingen vierzig Winter.“"
+      hinweis: Es wird zwar gesprochen. Aber wie viel Zeit steckt in dem, was gesagt wird?
+      grenzfall: Wörtliche Rede ist nicht immer Zeitdeckung. Der Satz selbst fasst vierzig Jahre zusammen, also Zeitraffung.
+    - id: k1
+      fach: deckung
+      text: "„Wo warst du?“, fragte er. „Beim Bäcker“, sagte sie."
+      hinweis: "Wie lange dauert das Gespräch, und wie lange das Lesen?"
+    - id: k2
+      fach: deckung
+      text: "Sie klopfte dreimal, wartete kurz und klopfte noch einmal."
+      hinweis: "Spiel die Handlung mit und lies dabei."
+    - id: k3
+      fach: deckung
+      text: "Er zählte laut: „Eins, zwei, drei, vier, fünf.“"
+      hinweis: "Zähl selbst mit und vergleiche mit dem Lesen."
+    - id: d1
+      fach: dehnung
+      text: "Die Tasse kippte, und während der Kaffee noch in der Luft stand, dachte sie an das weiße Tischtuch, an die Gäste und an die Uhr."
+      hinweis: "Wie lange braucht Kaffee zum Fallen, und wie lange liest du?"
+    - id: d2
+      fach: dehnung
+      text: "In diesem einen Atemzug sah er die Küche, den Garten seiner Kindheit, den Hund von damals und das Gesicht seiner Schwester."
+      hinweis: Wie lange dauert ein Atemzug?
+      grenzfall: Es geht um viele Erinnerungen aus Jahren, erzählt wird aber ein einziger Atemzug. Deshalb Zeitdehnung.
+    - id: d3
+      fach: dehnung
+      text: "Ein Finger bewegte sich. Dann die Kuppe, dann das erste Glied, so langsam, dass sie jede Falte sah, und noch immer war die Sekunde nicht vorbei."
+      hinweis: "Achte auf den letzten Teil des Satzes."
+- id: sprung
+  auftrag: Jede Karte ist ein Satz mitten aus einer Geschichte, die im Präteritum erzählt wird. Springt der Text in der Zeit?
+  faecher:
+    - { id: rueck, name: Rückblende }
+    - { id: voraus, name: Vorausdeutung }
+    - { id: keins, name: kein Zeitsprung }
+  karten:
+    - id: rb1
+      fach: rueck
+      text: "Vor drei Jahren hatte er das Meer zum ersten Mal gesehen."
+      hinweis: "Achte auf „hatte … gesehen“ und „vor drei Jahren“."
+    - id: rb2
+      fach: rueck
+      text: "Als Kind war sie einmal in diesen Brunnen gefallen."
+      hinweis: "Von wann ist hier die Rede, verglichen mit dem Jetzt der Geschichte?"
+    - id: rb3
+      fach: rueck
+      text: "Den Schlüssel hatte sie schon am Morgen versteckt."
+      hinweis: "Achte auf die Verbform."
+    - id: vd1
+      fach: voraus
+      text: "Noch ahnte niemand, dass dieser Brief alles ändern würde."
+      hinweis: "Wer weiß hier schon mehr als die Figuren? Achte auf „würde“."
+    - id: vd2
+      fach: voraus
+      text: "Später sollte er diesen Tag den schlimmsten seines Lebens nennen."
+      hinweis: "Achte auf „später sollte“."
+    - id: vd3
+      fach: voraus
+      text: "Sie würde den Hund nie wiedersehen."
+      hinweis: "Schaut der Satz nach vorn oder zurück?"
+    - id: ke1
+      fach: keins
+      text: "Dann nahm er den Mantel vom Haken und ging hinaus."
+      hinweis: "„Dann“ heißt: Es geht der Reihe nach weiter."
+    - id: ke2
+      fach: keins
+      text: "Kurz darauf klingelte es an der Tür."
+      hinweis: "Folgt das einfach auf das Vorige?"
+    - id: ke3
+      fach: keins
+      text: "„Morgen kaufe ich ein neues Rad“, sagte er und goss den Tee ein."
+      hinweis: Springt die Erzählstimme selbst, oder spricht eine Figur über ihren Plan?
+      grenzfall: Eine Figur redet über morgen, die Geschichte bleibt aber im Jetzt der Szene. Das ist kein Zeitsprung des Erzählens.

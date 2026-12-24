@@ -4,7 +4,7 @@ subject: deutsch
 title: Erzähltexte deuten
 intro: Du beobachtest, wie erzählt wird, belegst es am Text, deutest es und prüfst deine Hypothese, bis du eine Interpretation schreiben kannst.
 languages: [de]
-chapters: [deutung]
+chapters: [verhalten, zeit, deutung, kontext, interpretation]
 scope:
   text: Erzähltexte deuten mit Erzählverhalten, Erzählzeit und erzählter Zeit, Deutungshypothese, Kontext und Interpretation.
   out:

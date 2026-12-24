@@ -1,0 +1,74 @@
+# Signale für das Erzählverhalten (Sortieren), eigene Sätze (CC BY 4.0).
+- id: signale
+  auftrag: Jede Karte ist ein kurzer Ausschnitt. Welches Erzählverhalten zeigt er?
+  faecher:
+    - { id: auktorial, name: auktorial }
+    - { id: personal, name: personal }
+    - { id: neutral, name: neutral }
+  karten:
+    - id: a-brief
+      fach: auktorial
+      text: Was Paul nicht wissen konnte, war, dass der Brief seit Montag beim Nachbarn lag.
+      hinweis: Weiß diese Stimme mehr als Paul?
+    - id: a-leser
+      fach: auktorial
+      text: Ihr werdet euch wundern, liebe Leser, aber diese Geschichte beginnt mit einem Gummistiefel.
+      hinweis: An wen wendet sich die Stimme hier?
+    - id: a-kommentar
+      fach: auktorial
+      text: "Es ist nun einmal so: Wer morgens trödelt, muss später rennen."
+      hinweis: Ist das ein Gedanke einer Figur, oder spricht jemand von oben über alle?
+    - id: a-zwei
+      fach: auktorial
+      text: Ida hielt die Prüfung für leicht, ihr Bruder hielt sie für unmöglich, und beide irrten sich gewaltig.
+      hinweis: In wie viele Köpfe schaut die Stimme, und wer urteilt über beide?
+      grenzfall: "Die Stimme kennt die Gedanken von zwei Figuren und urteilt über beide. Das kann keine Figur."
+    - id: a-damals
+      fach: auktorial
+      text: Ich war damals sieben und glaubte, Hunde könnten lesen. Heute weiß ich es besser.
+      hinweis: Weiß die Stimme, die erzählt, mehr als das Kind damals?
+      grenzfall: "Trotz „ich“: Die Stimme blickt zurück, weiß mehr als das Kind von damals und kommentiert es."
+    - id: p-schuh
+      fach: personal
+      text: Schon Viertel vor acht! Wo steckte bloß der zweite Schuh?
+      hinweis: Wessen Gedanken stehen hier fast wörtlich da?
+    - id: p-nora
+      fach: personal
+      text: Nora fragte sich, ob der Lehrer den Fleck auf dem Heft bemerkt hatte.
+      hinweis: Weißt du, was der Lehrer denkt, oder nur, was Nora sich fragt?
+    - id: p-flur
+      fach: personal
+      text: Der Flur kam Elif heute endlos vor, und jeder Schritt klang viel zu laut.
+      hinweis: Wem kommt der Flur so vor?
+      grenzfall: "Das Wort „denken“ fehlt. Trotzdem erlebst du den Flur so, wie Elif ihn wahrnimmt."
+    - id: p-name
+      fach: personal
+      text: Ich hielt den Atem an. Hatte da gerade jemand meinen Namen gesagt?
+      hinweis: Weiß die Stimme in diesem Augenblick mehr als die Figur?
+    - id: p-uhr
+      fach: personal
+      text: Er sah auf die Uhr. Noch zwölf Minuten, dann hatte er es endlich hinter sich.
+      hinweis: Wer freut sich hier darauf, dass es vorbei ist?
+      grenzfall: "Er-Form ist nicht auktorial: Du bist im Kopf der Figur und erfährst nicht mehr als sie."
+    - id: n-koffer
+      fach: neutral
+      text: Der Mann stellte den Koffer ab, sah auf die Uhr und setzte sich auf die Bank.
+      hinweis: Erfährst du etwas, das eine Kamera nicht aufnehmen könnte?
+    - id: n-rufen
+      fach: neutral
+      text: "„Hast du das gesehen?“, rief Ole. Mira zuckte mit den Schultern."
+      hinweis: Sagt dir die Stimme, was Ole oder Mira denken?
+    - id: n-angst
+      fach: neutral
+      text: "„Ich habe richtig Angst“, sagte Jule und zog die Decke bis ans Kinn."
+      hinweis: Wer sagt, dass Jule Angst hat, die Figur laut oder die Erzählstimme?
+      grenzfall: "Das Gefühl steht nur in der wörtlichen Rede. Die Erzählstimme berichtet, was man hört und sieht."
+    - id: n-regen
+      fach: neutral
+      text: Frau Demir schloss das Fenster. Der Regen schlug gegen die Scheibe.
+      hinweis: Wertet oder deutet die Stimme irgendetwas?
+    - id: n-tasche
+      fach: neutral
+      text: Er sah auf die Uhr, nahm seine Tasche und ging zur Tür.
+      hinweis: Erfährst du, warum er das tut oder was er dabei fühlt?
+      grenzfall: "Er-Form ist nicht auktorial: Hier siehst du nur, was der Mann tut."

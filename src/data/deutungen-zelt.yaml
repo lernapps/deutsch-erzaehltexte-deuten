@@ -1,0 +1,106 @@
+# Bausteine für die Deutungstreppe zur Erzählung „Unser Zelt“ (für diese App geschrieben, CC BY 4.0). Zeilen ohne
+# Leerzeilen. Es gibt gegensätzliche, am Text vertretbare Deutungen: Lena will die Freundschaft halten (foto, ende),
+# Lena traut sich nicht (zoegern, warten), die beiden sind sich fern geworden (fern).
+- id: fern-b
+  kette: fern
+  stufe: 1
+  text: Lena hat seit dem Umzug nichts mehr von Mira gehört.
+- id: fern-e
+  kette: fern
+  stufe: 2
+  zitat: Seit dem Umzug hatte Lena nichts mehr von Mira gehört
+  zeilen: [1]
+- id: fern-d1
+  kette: fern
+  stufe: 3
+  text: Die beiden haben sich voneinander entfernt.
+- id: fern-d2
+  kette: fern
+  stufe: 3
+  text: Die Freundschaft ist nicht mehr selbstverständlich.
+- id: zoegern-b
+  kette: zoegern
+  stufe: 1
+  text: Lena schreibt eine Frage an Mira und löscht sie wieder.
+- id: zoegern-e
+  kette: zoegern
+  stufe: 2
+  zitat: Sie las den Satz dreimal und löschte ihn wieder
+  zeilen: [3]
+- id: zoegern-d1
+  kette: zoegern
+  stufe: 3
+  text: Lena weiß nicht, wie Mira auf sie reagieren wird.
+- id: zoegern-d2
+  kette: zoegern
+  stufe: 3
+  text: Der erste Schritt fällt Lena schwer.
+- id: foto-b
+  kette: foto
+  stufe: 1
+  text: Lena wischt das Foto von sich und Mira ab und stellt es nach vorn.
+- id: foto-e
+  kette: foto
+  stufe: 2
+  zitat: stellte es etwas weiter nach vorn
+  zeilen: [5]
+- id: foto-d1
+  kette: foto
+  stufe: 3
+  auchBelege: [ende-e]
+  text: Die Freundschaft ist Lena noch wichtig.
+- id: foto-d2
+  kette: foto
+  stufe: 3
+  text: Lena holt die alte Nähe wieder hervor.
+- id: ende-b
+  kette: ende
+  stufe: 1
+  text: Am Ende geht Lena zum Essen und lässt die Nachricht stehen.
+- id: ende-e
+  kette: ende
+  stufe: 2
+  zitat: ging die Treppe hinunter, ohne die Nachricht zu löschen
+  zeilen: [12]
+- id: ende-d1
+  kette: ende
+  stufe: 3
+  auchBelege: [foto-e]
+  text: Lena hat den Kontakt noch nicht aufgegeben.
+- id: ende-d2
+  kette: ende
+  stufe: 3
+  text: Lena hält sich die Entscheidung offen.
+- id: h-nah
+  stufe: 4
+  ketten: [foto, ende]
+  text: Die Erzählung zeigt, dass Lena eine alte Freundschaft noch nicht aufgeben will.
+- id: h-mut
+  stufe: 4
+  ketten: [zoegern, ende]
+  text: Die Erzählung zeigt, wie viel Mut der erste Schritt nach einer Trennung kosten kann.
+- id: h-fern
+  stufe: 4
+  ketten: [fern]
+  text: Die Erzählung zeigt, wie eine Freundschaft durch die Entfernung still wird.
+- id: fehl-streit
+  passt: false
+  fehler: ohne-grundlage
+  text: Mira ist seit einem Streit wütend auf Lena.
+- id: fehl-antwort
+  passt: false
+  fehler: ohne-grundlage
+  text: Mira hat längst geantwortet, aber Lena liest es nicht.
+- id: fehl-rufen
+  passt: false
+  fehler: beleg-anderes
+  zitat: Unten rief ihre Mutter zum Essen
+  zeilen: [7]
+- id: fehl-essen
+  passt: false
+  fehler: hypothese-eng
+  text: Die Erzählung zeigt, dass Essen kalt wird, wenn man trödelt.
+- id: fehl-foto
+  passt: false
+  fehler: hypothese-eng
+  text: Die Erzählung handelt davon, dass Fotos verstauben.

@@ -1,0 +1,168 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Rückblende und Vorausdeutung
+description: Die Reihenfolge des Geschehens von der Reihenfolge des Erzählens unterscheiden.
+competencies: [erzaehlzeit-und-erzaehlte-zeit]
+scope: |
+  Ein Text kann von der zeitlichen Folge abweichen: Rückblende (etwas Früheres wird nachgeholt, oft im
+  Plusquamperfekt) und Vorausdeutung (etwas Späteres wird angekündigt, oft mit „würde“ oder „sollte“). Eine Figur, die
+  über Vergangenheit oder Zukunft redet, ist noch kein Zeitsprung des Erzählens.
+blocks:
+  - type: section
+    id: prinzip
+    title: Außer der Reihe
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du sagen: **Ich kann erkennen, wo ein Text zurück- oder vorausspringt.**
+
+          Das Geschehen hat eine Reihenfolge: erst Samen kaufen, dann säen, dann ernten. Der Text darf sie beim Erzählen
+          ändern. Deshalb gibt es zwei Reihenfolgen, die du vergleichen musst.
+      - type: definition
+        term: Rückblende
+        explanation: Der Text springt zurück und holt nach, was früher geschehen ist. Im Präteritum-Text steht sie oft im Plusquamperfekt, zum Beispiel „Sie hatte Samen gekauft“.
+      - type: definition
+        term: Vorausdeutung
+        explanation: Der Text weist auf etwas hin, das erst später geschieht, zum Beispiel „Noch ahnte sie nicht, dass …“ oder „Er sollte es bereuen“.
+      - type: example
+        title: Ein Beispiel
+        blocks:
+          - type: text
+            text: |
+              1. „Mira schloss die Tür auf.“
+              2. „Am Morgen hatte sie den Schlüssel im Blumentopf versteckt.“
+              3. „Sie trat in den dunklen Flur.“
+
+              Der Text erzählt 1, 2, 3. Geschehen ist zuerst 2 (am Morgen), dann 1, dann 3. Satz 2 ist eine **Rückblende**.
+      - type: single-choice
+        id: rueckblende-finden
+        text: "Ein Text erzählt nacheinander: (1) „Ben öffnete den Brief.“ (2) „Vor einer Woche hatte er auf die Zusage gehofft.“ (3) „Jetzt las er das erste Wort.“ Was geschah zuerst?"
+        options:
+          - text: Satz 1, weil er zuerst erzählt wird
+            correct: false
+            info: Die Reihenfolge im Text ist nicht immer die Reihenfolge im Geschehen. Achte auf „vor einer Woche“.
+          - text: Satz 2, weil er eine Woche zurückliegt
+            correct: true
+            info: "„Vor einer Woche hatte …“ holt etwas Früheres nach."
+          - text: Satz 3, weil „jetzt“ den Anfang meint
+            correct: false
+            info: „Jetzt“ ist der Punkt, an dem die Geschichte gerade steht, nicht der Anfang.
+        explanation: Satz 2 ist eine Rückblende. Er steht im Text in der Mitte, geschah aber vor allem anderen.
+  - type: section
+    id: sortieren
+    title: Sprung oder nicht
+    blocks:
+      - type: vue-component
+        id: sprung-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-zeit }
+          auswahl: sprung
+          anzahl: 6
+          texte:
+            karte: Springt der Text an dieser Stelle?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diesen Satz an: {karte} – „{gewaehlt}“ passt hier nicht. {hinweis}"
+            unbeantwortet: Ordne jeden Satz zu.
+            grenzfall: Gut gelöst. Dieser Satz war knifflig
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  { "ke2": "keins", "vd3": "voraus", "rb2": "rueck", "vd1": "voraus", "ke3": "keins", "rb3": "rueck" },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  { "ke2": "voraus", "vd3": "voraus", "rb2": "rueck", "vd1": "voraus", "ke3": "keins", "rb3": "rueck" },
+              },
+            ]
+  - type: section
+    id: strahl
+    title: Auf den Zeitstrahl
+    blocks:
+      - type: text
+        text: |
+          Jetzt kommt beides zusammen. Die Karten stehen so, wie der Text sie erzählt. Lege sie auf den Strahl so, wie
+          alles geschah: ganz links das Früheste. Tippe zuerst eine Karte an, dann den Platz. Sag dann bei jeder Karte,
+          ob sie in der Reihe erzählt wird. Darunter siehst du, wie viele Zeilen jede Stelle bekommt: Das ist die Erzählzeit.
+          Sie hat mit der Lage auf dem Strahl nichts zu tun.
+      - type: vue-component
+        id: zeitstrahl
+        component: Zeitstrahl
+        props:
+          geschichten: { data: zeitstrahl }
+          modus: erzaehlung
+          texte:
+            auftrag: Lege die Karten auf den Strahl, so wie alles geschah. Markiere, was außer der Reihe erzählt wird.
+            frueher: früher
+            spaeter: später
+            strahl: Zeitstrahl
+            erzaehlzeit: Erzählzeit
+            beginn: hier setzt der Text ein
+            karten: Die Karten in der Reihenfolge des Textes
+            karte: "Nr. {n}"
+            erzaehlteZeit: "erzählte Zeit: {dauer}"
+            zeile: "{n} Zeile"
+            zeilen: "{n} Zeilen"
+            aufPlatz: "liegt auf Platz {platz}"
+            nichtGelegt: noch nicht auf dem Strahl
+            platz: "Platz {platz} von {n}"
+            leer: leer
+            belegt: "Karte Nr. {nr}"
+            artFrage: Wie wird sie erzählt?
+            reihe: in der Reihe
+            rueck: Rückblende
+            voraus: Vorausdeutung
+            unbeantwortet: Lege jede Karte auf den Strahl und wähle bei jeder, wie sie erzählt wird.
+            textfolge: Du hast die Reihenfolge gelegt, in der der Text erzählt. Gefragt ist, in welcher Reihenfolge alles geschah. Achte auf die Zeitangaben.
+            falschPlatz: "Noch nicht alle Karten liegen richtig. Sieh dir Nr. {nr} an. {hinweis}"
+            uebersehen: "Die Karten liegen richtig. Vergleiche bei Nr. {nr} die Nummer mit ihrem Platz auf dem Strahl und achte auf die Verbform."
+            keinSprung: "Die Karten liegen richtig. Prüfe Nr. {nr}: Geht die Geschichte hier einfach der Reihe nach weiter?"
+            richtung: "Die Karten liegen richtig. Bei Nr. {nr}: Blickt der Text zurück oder nach vorn?"
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "noten": 1,
+                    "art:noten": "reihe",
+                    "riss": 3,
+                    "art:riss": "reihe",
+                    "laden": 4,
+                    "art:laden": "reihe",
+                    "buehne": 5,
+                    "art:buehne": "reihe",
+                    "urlaub": 6,
+                    "art:urlaub": "reihe",
+                    "ueben": 2,
+                    "art:ueben": "rueck",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "noten": 3,
+                    "art:noten": "reihe",
+                    "riss": 1,
+                    "art:riss": "reihe",
+                    "laden": 4,
+                    "art:laden": "reihe",
+                    "buehne": 5,
+                    "art:buehne": "reihe",
+                    "urlaub": 6,
+                    "art:urlaub": "reihe",
+                    "ueben": 2,
+                    "art:ueben": "rueck",
+                  },
+              },
+            ]

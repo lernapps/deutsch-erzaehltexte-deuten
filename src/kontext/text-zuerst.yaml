@@ -1,0 +1,125 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zuerst der Text
+description: Prüfen, ob eine Deutung am Text hängt, und eine Hypothese mit Beleg und Kontext begründen.
+competencies: [text-und-kontext]
+scope: |
+  Eine Deutung braucht eine Textstelle. Das Leben der Autorin oder des Autors allein belegt nichts. Der Erzähler ist
+  nicht der Autor. Gegensätzliche Deutungen sind vertretbar, wenn Text und Begründung sie tragen.
+blocks:
+  - type: section
+    id: prinzip
+    title: Text oder nur Leben?
+    blocks:
+      - type: text
+        text: |
+          Ich kann prüfen, ob eine Deutung am Text hängt oder nur am Leben des Autors.
+
+          Die Probe ist einfach: Denke dir den Namen der Autorin oder des Autors weg. Findest du dann noch eine Zeile für
+          deine Deutung? Wenn ja, hängt sie am Text. Wenn nein, weißt du es nur von außen.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Borchert war krank, also ist auch der Mann mit dem Korb krank.“ Das Leben des Autors sagt nichts über eine
+              Figur, die der Autor erfunden hat.
+  - type: section
+    id: text
+    title: Die Geschichte
+    blocks:
+      - type: vue-component
+        id: ratten-lesen
+        component: TextReader
+        props:
+          id: ratten
+          name: Nachts schlafen die Ratten doch
+          text: { file: nachts-schlafen-die-ratten-doch }
+          credit: { file: nachts-schlafen-die-ratten-doch, as: credit }
+          categories:
+            - { id: beleg, name: Beleg }
+            - { id: beobachtung, name: Beobachtung }
+        nojs: { file: nachts-schlafen-die-ratten-doch, as: markdown }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: woher
+        component: Sortieren
+        props:
+          runden: { data: sortieren-kontext }
+          auswahl: textleben
+          anzahl: 6
+          texte:
+            karte: Woher weiß man das?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Aussage an: „{karte}“. „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: Entscheide bei jeder Aussage.
+            grenzfall: Diese Aussagen waren knifflig
+        examples:
+          accepted: [{ seed: 1, answer: { n3: nichts, a3: aussen, x2: text, a1: aussen, n2: nichts, x3: text } }]
+          rejected: [{ seed: 1, answer: { n3: aussen, a3: aussen, x2: text, a1: aussen, n2: nichts, x3: text } }]
+      - type: single-choice
+        id: welche-begruendung
+        text: "Deutung: „Der Mann will Jürgen Hoffnung geben.“ Welche Begründung hängt am Text?"
+        options:
+          - text: Borchert war selbst schwer krank und brauchte Hoffnung.
+            correct: false
+            info: Das ist eine Angabe über den Autor. Sie sagt nichts über den Mann in der Geschichte.
+          - text: 1947 war die Not groß, also wollten alle Figuren Hoffnung.
+            correct: false
+            info: Die Zeit allein sagt nicht, was diese Figur tut. Es fehlt eine Zeile.
+          - text: Der Mann verspricht, Jürgen abzuholen, und vielleicht ein Kaninchen mitzubringen (Z. 90–92).
+            correct: true
+            info: Das steht im Text, und das Versprechen zeigt, dass er Jürgen etwas in Aussicht stellt.
+        explanation: Die Begründung nennt eine Stelle und sagt, was sie mit der Deutung zu tun hat.
+      - type: multiple-choice
+        id: wache
+        text: "Der Mann sagt „Nachts schlafen die Ratten doch“ (Z. 84). Welche Deutungen lassen sich am Text belegen? Wähle alle aus."
+        options:
+          - text: Der Mann will, dass Jürgen die Wache aufgibt und nachts nach Hause geht.
+            correct: true
+            info: In den Zeilen 84 und 85 sagt er, dass Jürgen nachts ruhig nach Hause gehen kann.
+          - text: Der Mann hat selbst Angst vor den Ratten.
+            correct: false
+            info: Keine Zeile zeigt Angst bei ihm.
+          - text: Der Mann will Jürgen trösten und ihm die Sorge um den Bruder nehmen.
+            correct: true
+            info: Nach dem Satz bietet er ein Kaninchen an und will mit Jürgen nach Hause gehen (Z. 90–92 und 104–105).
+          - text: Der Mann will Jürgen das Brot wegnehmen.
+            correct: false
+            info: Das Brot sieht er zwar (Z. 51), aber er nimmt und verlangt nichts davon.
+        explanation: Mehrere Deutungen können am selben Satz hängen. Jede braucht Zeilen, die zu ihr passen.
+  - type: section
+    id: eigene
+    title: Deine Begründung
+    blocks:
+      - type: open-task
+        id: ratten-hypothese
+        task: |
+          Formuliere **deine** Hypothese zur Geschichte „Nachts schlafen die Ratten doch“ in einem Satz. Stütze sie mit
+          einem Textbeleg mit Zeile und mit einer Kontextangabe. Sag in einem Satz, was der Kontext zu deiner Deutung
+          beiträgt.
+        points:
+          - { text: Deine Hypothese gilt für die ganze Geschichte., source: /deutung/treppe/#prinzip }
+          - text: "Dein Textbeleg ist ein wörtliches Zitat mit Zeile, und du sagst, warum er deine Hypothese stützt."
+            source: /kontext/text-zuerst/#prinzip
+          - {
+              text: "Du sagst, was die Kontextangabe an deiner Textstelle erklärt. Sie ersetzt den Beleg nicht.",
+              source: /kontext/stuetzen/#prinzip,
+            }
+          - {
+              text: "Du verwechselst den Erzähler oder die Figuren nicht mit dem Autor.",
+              source: /kontext/aussen/#prinzip,
+            }
+        solution: |
+          Zwei Beispiele. Beide sind vertretbar, und deine Deutung darf ganz anders sein.
+
+          **A:** „Die Geschichte zeigt, wie ein Fremder einem Kind wieder etwas Hoffnung gibt.“ Beleg: „Nachts schlafen
+          die Ratten doch.“ (Z. 84), weil er Jürgen erlaubt, die Wache zu unterbrechen. Kontext: Nach dem Krieg lebten viele
+          in Trümmern (Entstehungszeit). Das macht verständlich, warum ein Versprechen so viel bedeutet.
+
+          **B:** „Die Geschichte zeigt, dass Trost in einer zerstörten Welt nur mit einer Ausrede möglich ist.“ Beleg:
+          „wenn sie wirklich nachts schlafen“ (Z. 96–97), weil Jürgen noch zweifelt. Kontext: Die Geschichte gehört zur
+          Trümmerliteratur (Epoche), die oft ohne Schmuck von zerstörten Städten erzählt. Das passt dazu, dass nichts
+          gut ausgemalt wird.
+        hint: Suche zuerst eine Stelle, die dich bewegt. Frage dann, was man über die Zeit oder die Epoche dazu wissen kann.
