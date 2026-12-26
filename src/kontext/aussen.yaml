@@ -60,21 +60,6 @@ blocks:
       - type: definition
         term: Kontext
         explanation: Wissen von außen zum Text, etwa zur Entstehungszeit, zur Epoche oder zum Leben. Er kann eine Deutung stützen, ersetzt aber keinen Beleg.
-      - type: vue-component
-        id: art-sortieren
-        component: Sortieren
-        props:
-          runden: { data: sortieren-kontext }
-          auswahl: art
-          anzahl: 6
-          texte:
-            karte: Wähle zu jeder Angabe eine Art von Kontext.
-            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Angabe an: „{karte}“. „{gewaehlt}“ passt nicht. {hinweis}"
-            unbeantwortet: Ordne jede Angabe zu.
-            grenzfall: Diese Angaben waren knifflig
-        examples:
-          accepted: [{ seed: 1, answer: { l4: leben, z2: zeit, z4: zeit, e3: epoche, l3: leben, e4: epoche } }]
-          rejected: [{ seed: 1, answer: { l4: zeit, z2: zeit, z4: zeit, e3: epoche, l3: leben, e4: epoche } }]
   - type: section
     id: wissen
     title: Was man von außen weiß
@@ -110,6 +95,21 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: vue-component
+        id: art-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-kontext }
+          auswahl: art
+          anzahl: 6
+          texte:
+            karte: Wähle zu jeder Angabe eine Art von Kontext.
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Angabe an: „{karte}“. „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: Ordne jede Angabe zu.
+            grenzfall: Diese Angaben waren knifflig
+        examples:
+          accepted: [{ seed: 1, answer: { l4: leben, z2: zeit, z4: zeit, e3: epoche, l3: leben, e4: epoche } }]
+          rejected: [{ seed: 1, answer: { l4: zeit, z2: zeit, z4: zeit, e3: epoche, l3: leben, e4: epoche } }]
       - type: single-choice
         id: wo-spielt
         text: "Jemand schreibt: „Die Geschichte spielt in Hamburg, denn Borchert kommt aus Hamburg.“ Was stimmt?"

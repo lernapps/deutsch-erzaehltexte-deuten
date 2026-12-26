@@ -26,7 +26,7 @@ blocks:
     blocks:
       - type: single-choice
         id: ganzer-text
-        text: Welcher Satz besteht die erste Probe und ist eine Hypothese zum ganzen Text?
+        text: Welcher Satz ist eine Hypothese zum ganzen Text?
         options:
           - text: Die Fabel zeigt, wie sich eine Maus über zwei Mauern in der Ferne freuen kann.
             correct: false
@@ -46,6 +46,7 @@ blocks:
         props:
           text: { file: kleine-fabel }
           credit: { file: kleine-fabel, as: credit }
+          numberEvery: 1
           tasks:
             - task: "Deutung: „Die Maus fühlt sich in der offenen Welt unsicher.“ Markiere die Stelle, die das belegt."
               category: Beleg
@@ -92,7 +93,7 @@ blocks:
           worum es in der Fabel **deiner** Meinung nach geht. Nenne die Zeilen.
         material:
           - type: table
-            caption: "Franz Kafka, Kleine Fabel (1920): Jede Zahl ist eine Zeile"
+            caption: "Franz Kafka, Kleine Fabel (entstanden 1920, erschienen 1931): Jede Zahl ist eine Zeile"
             header: [Zeile, Wortlaut]
             rows:
               - ["1", "„Ach“, sagte die Maus, „die Welt wird enger mit jedem Tag."]

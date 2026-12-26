@@ -97,10 +97,10 @@ blocks:
     blocks:
       - type: text
         text: |
-          Wenn du später einen Text deutest, beginnst du mit **Beobachtungen**: Was steht da, und wie wird erzählt? Eine
-          gute Beobachtung zum Erzählverhalten nennt das Verhalten, das **Signal** und die **Zeile**, ohne zu urteilen
-          oder nur nachzuerzählen. Steht in Zeile 2 „Ob es wirklich reichte?“, schreibst du: „Der Erzähler verhält sich
-          personal, denn in Zeile 2 steht Milos Frage: ‚Ob es wirklich reichte?‘“
+          Wenn du später einen Text deutest, beginnst du mit **Beobachtungen**: Was steht da, und wie wird erzählt? Damit
+          man deine Beobachtung nachprüfen kann, zeigst du gleich den **Beleg**: das Signal mit Zeile. Steht in Zeile 2
+          „Ob es wirklich reichte?“, schreibst du: „Der Erzähler verhält sich personal, denn in Zeile 2 steht Milos Frage:
+          ‚Ob es wirklich reichte?‘“ Geurteilt oder nur nacherzählt wird dabei nicht.
       - type: single-choice
         id: gute-beobachtung
         text: "Text, Zeile 1: „Alma band die Schuhe zu.“ Zeile 2: „Heute musste sie es einfach schaffen.“ Welcher Satz ist eine gute Beobachtung zum Erzählverhalten?"

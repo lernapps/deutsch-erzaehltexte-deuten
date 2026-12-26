@@ -75,7 +75,7 @@ blocks:
           modus: pruefen
           stufen: 4
           text: { file: kleine-fabel }
-          credit: Franz Kafka, Kleine Fabel (1920), gemeinfrei
+          credit: Franz Kafka, Kleine Fabel (entstanden 1920, erschienen 1931), gemeinfrei
           numberEvery: 1
           bausteine: { data: deutungen-fabel }
           hypothesen: { data: deutungen-hypothesen }
@@ -158,7 +158,7 @@ blocks:
         explanation: Eine geänderte Hypothese nimmt die Gegenstelle auf und bleibt trotzdem eine Deutung.
       - type: multiple-choice
         id: hypothese-aendern-zwei
-        text: "„Man kann seine Lage jederzeit selbst ändern.“ In Kafkas „Kleiner Fabel“ rät die Katze zu einer neuen Richtung (Z. 8), dann frisst sie die Maus (Z. 9). Welche Änderungen passen? Wähle alle aus."
+        text: "Die Hypothese „Man kann seine Lage jederzeit selbst ändern“ hält nicht: In Kafkas „Kleiner Fabel“ rät die Katze zu einer neuen Richtung (Z. 8), dann frisst sie die Maus (Z. 9). Welche Änderungen passen? Wähle alle aus."
         options:
           - text: Ein Weg zur Änderung wird zwar genannt, doch für die Maus ist es dafür schon zu spät.
             correct: true

@@ -25,7 +25,7 @@ blocks:
       - text: Ole ist geizig.
         correct: false
         info: Dass er zählt, sagt nicht, dass er nichts abgeben will.
-      - text: Ole ist kurzsichtig.
+      - text: Ole ist misstrauisch.
         correct: false
-        info: Kurzsichtig ist keine Charaktereigenschaft, und das Nachzählen belegt es nicht.
+        info: Nirgends steht, dass er jemandem nicht glaubt. Er prüft nur seine eigene Zählung.
     explanation: Die Eigenschaft muss zu dem passen, was die Stelle zeigt, hier das Nachzählen.

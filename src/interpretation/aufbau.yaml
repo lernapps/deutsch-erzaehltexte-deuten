@@ -33,7 +33,7 @@ blocks:
         nojs: { file: der-schal }
       - type: single-choice
         id: sagt-mehr
-        text: Drei Sätze über „Der Schal“. Welcher sagt etwas, das du im Text nicht einfach ablesen kannst?
+        text: Drei Sätze über „Der Schal“. Welcher sagt mehr, als dasteht, und lässt sich trotzdem am Text zeigen?
         options:
           - text: Jonas trägt den Schal noch, als alle kurze Hosen anhaben.
             correct: false
@@ -41,10 +41,10 @@ blocks:
           - text: Mit dem Schal hält Jonas an seiner Schwester Nele fest.
             correct: true
             info: Kein Satz sagt das. Du schließt es aus den Zeilen, etwa aus Zeile 7.
-          - text: Nele hat den Schal gestrickt, bevor sie weggezogen ist.
+          - text: Jonas ist wütend auf Nele, weil sie ihn allein gelassen hat.
             correct: false
-            info: Das steht in Zeile 1 so da.
-        explanation: Nur dieser Satz deutet. Die anderen geben wieder, was passiert.
+            info: Das sagt mehr, als dasteht, aber keine Zeile zeigt Wut.
+        explanation: Eine Deutung sagt mehr als der Wortlaut und hängt trotzdem an einer Zeile.
   - type: section
     id: bauplan
     title: Aus der Treppe wird ein Text
@@ -64,8 +64,8 @@ blocks:
         explanation: "Der erste Satz der Einleitung. Er nennt Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema, ohne Wertung."
       - type: text
         text: |
-          Beim Erscheinungsjahr zählt, wann der Text herauskam: Die „Kleine Fabel“ ist um 1920 entstanden und 1931
-          erschienen, also steht dort 1931.
+          Beim Erscheinungsjahr zählt, wann der Text herauskam: Die „Kleine Fabel“ ist 1920 entstanden und 1931
+          erschienen. Im Basissatz steht deshalb 1931.
 
           **Merke: Jeder Teil hat eine Aufgabe: ankündigen, zeigen, prüfen.**
       - type: ordering
@@ -92,8 +92,8 @@ blocks:
               **Einleitung:** In der Fabel „Kleine Fabel“ von Franz Kafka (1931) geht es um eine Maus, deren
               Welt immer enger wird. Die Fabel zeigt, wie jemand aus Angst vor der Weite selbst in die Enge gerät.
 
-              **Hauptteil:** Zu Beginn ist die Maus froh über die Mauern. Sie sagt, sie sei „glücklich“ gewesen (Z. 3), als sie
-              endlich Mauern sah. Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht.
+              **Hauptteil:** Zuerst fürchtet die Maus die Weite. Als sie Mauern sieht, ist sie, wie sie sagt,
+              „glücklich“ (Z. 3). Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht.
 
               **Schluss:** Die Hypothese hält, denn die Mauern führen die Maus in die Falle. Ich finde das Ende hart,
               weil es keinen Ausweg lässt.

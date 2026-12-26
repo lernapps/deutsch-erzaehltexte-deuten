@@ -48,6 +48,7 @@ blocks:
           regler: { data: regler }
           szenen: { data: szenen }
           modus: bestimmen
+          auswahl: "schwimmhalle,referat"
           fragen: verhalten
           texte: &texte
             bestimmen: Lies die Szene. Stell die Kamera passend ein.
@@ -75,6 +76,7 @@ blocks:
           regler: { data: regler }
           szenen: { data: szenen }
           modus: bestimmen
+          auswahl: "flohmarkt,haltestelle"
           fragen: "form,verhalten"
           texte:
             bestimmen: Lies die Szene. Stell beide Regler ein.
@@ -124,7 +126,7 @@ blocks:
         id: satz-dazu
         text: "Neutral erzählt ist: „Herr Sommer stellte zwei Tassen auf den Tisch und sah zur Uhr.“ Welcher zweite Satz macht daraus einen personalen Text?"
         options:
-          - text: "„Er müsste längst da sein, ich warte schon ewig“, sagte Herr Sommer in die Küche."
+          - text: "„Wo bleibt er nur, ich warte schon ewig?“, fragte Herr Sommer laut in die Küche."
             correct: false
             info: Das ist wörtliche Rede. Man kann sie hören, also bleibt die Kamera außen.
           - text: Er ahnte noch nicht, dass der zweite Stuhl an diesem Abend leer bleiben würde.

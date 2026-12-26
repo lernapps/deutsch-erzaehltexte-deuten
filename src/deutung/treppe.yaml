@@ -18,7 +18,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Franz Kafka schrieb diese sehr kurze Geschichte 1920. Lies sie zweimal. Eine Maus, eine Katze, neun Zeilen:
+          Franz Kafka schrieb diese sehr kurze Geschichte 1920. Man nennt sie auch eine [Parabel](https://de.wikipedia.org/wiki/Kleine_Fabel). Lies sie zweimal. Eine Maus, eine Katze, neun Zeilen:
           Und doch streiten Menschen bis heute darüber, was sie bedeutet. Wenn du willst, markiere Stellen, die dir
           auffallen. Das ist nur für dich und wird nicht geprüft.
       - type: vue-component
@@ -38,7 +38,7 @@ blocks:
         id: erste-deutung
         text: Probier es zuerst ohne Treppe. Welche Sätze über die Maus kannst du mit dem Text belegen? Wähle alle aus.
         options:
-          - text: Die Maus hat sich die Mauern, die sie einengen, zuerst selbst gewünscht.
+          - text: Die Mauern, die die Maus einengen, waren ihr zuerst willkommen.
             correct: true
             info: In den Zeilen 3 und 4 ist sie glücklich, dass sie endlich Mauern sieht. Das stützt diese Deutung.
           - text: Die Katze will der Maus mit ihrem Rat wirklich helfen.
@@ -90,7 +90,7 @@ blocks:
             info: Das ist eine Meinung. Sie sagt nicht, was der Text bedeutet, und hat keine Zeile.
           - text: Die Katze hat der Maus schon lange nachgestellt.
             correct: false
-            info: Davon steht nichts im Text. Die Katze erscheint erst in Zeile 9.
+            info: Davon steht nichts im Text. Die Katze meldet sich erst in Zeile 8.
         explanation: Eine Deutung geht über das hinaus, was dasteht, bleibt aber an einer Stelle festgemacht.
       - type: text
         text: |
@@ -115,7 +115,7 @@ blocks:
           stufen: 4
           ketten: 1
           text: { file: kleine-fabel }
-          credit: Franz Kafka, Kleine Fabel (1920), gemeinfrei
+          credit: Franz Kafka, Kleine Fabel (entstanden 1920, erschienen 1931), gemeinfrei
           numberEvery: 1
           bausteine: { data: deutungen-fabel }
           texte: &treppe
@@ -168,7 +168,7 @@ blocks:
           stufen: 4
           ketten: 2
           text: { file: kleine-fabel }
-          credit: Franz Kafka, Kleine Fabel (1920), gemeinfrei
+          credit: Franz Kafka, Kleine Fabel (entstanden 1920, erschienen 1931), gemeinfrei
           numberEvery: 1
           bausteine: { data: deutungen-fabel }
           texte: *treppe

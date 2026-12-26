@@ -28,7 +28,7 @@ blocks:
           credit: { file: zeit-der-sprung, as: credit }
           numberEvery: 1
           tasks:
-            - task: "Markiere den ganzen Abschnitt, in dem der Sprung gedehnt erzählt wird: alle Sätze nach „Sie sprang.“ bis kurz vor dem Eintauchen."
+            - task: Markiere den ganzen Abschnitt, in dem die Zeit gedehnt wird.
               category: Zeitdehnung
               share: 0.12
               passages:
@@ -110,7 +110,8 @@ blocks:
         task: |
           Dein Mitschüler Ben hat die Geschichte „Der Sprung“ gelesen und schreibt dir: „Die Stelle in der Luft ist
           langweilig. Da passiert fünf Sätze lang nichts. Z. 8–12 kann man streichen.“ Antworte ihm in drei bis fünf
-          Sätzen: Was würde beim Streichen verloren gehen? Zeig es ihm an den Zeilen. Du darfst ihm auch in einem Punkt
+          Sätzen: Was würde beim Streichen verloren gehen? Zeig es ihm an den Zeilen, nenne das Tempo beim Namen und
+          vergleiche damit, wie die Geschichte den Sommer davor erzählt. Du darfst ihm auch in einem Punkt
           recht geben.
         material:
           - type: table
@@ -135,7 +136,7 @@ blocks:
             source: /zeit/ganzer-text/#vermutung
         solution: |
           „Ben, außen passiert wirklich nicht viel, sie fällt ja nur. Aber in Lina passiert viel: Sie denkt an Kai, an Mama
-          und an das Eis (Z. 10), und die Mücke scheint stillzustehen (Z. 11). Die Geschichte dehnt den Augenblick auf fünf
+          und an das Eis (Z. 10), und die Mücke scheint stillzustehen (Z. 11). Das ist Zeitdehnung: Die Geschichte dehnt den Augenblick auf fünf
           Sätze, den ganzen Sommer davor erzählt sie in zwei (Z. 4–5). Streichst du Z. 8–12, folgt auf ‚Sie sprang.‘ sofort
           das Wasser, und du erlebst nicht mit, wie lang dieser Moment für sie ist.“
         hint: Frag dich, was du aus Z. 8–12 über Lina erfährst, das sonst nirgends steht.

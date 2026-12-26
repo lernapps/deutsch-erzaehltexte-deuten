@@ -39,7 +39,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Der gefundene Satz steht Wort für Wort so in der Fabel, nur kürzer. Er gibt wieder, was passiert. Ein Absatz
+          Der gefundene Satz sagt nur, was in den Zeilen 6 und 7 steht, mit etwas anderen Worten. Er gibt wieder, was passiert. Ein Absatz
           deutet erst, wenn nach der Stelle auch gesagt wird, was sie bedeutet. Die Stufen aus der Deutungstreppe geben
           dir die Reihenfolge:
       - type: table
@@ -101,6 +101,9 @@ blocks:
           - text: Die Maus sagt, die Welt werde jeden Tag enger.
             correct: false
             info: Das gibt nur Zeile 1 wieder.
+          - text: Am Ende zeigt sich, dass die Katze die Maus frisst.
+            correct: false
+            info: Das klingt nach einem Ergebnis, gibt aber nur Zeile 9 wieder.
           - text: Die Mauern sind für die Maus zuerst Schutz und dann Gefahr.
             correct: true
             info: Er sagt, was die Mauern bedeuten.
@@ -128,7 +131,7 @@ blocks:
             ]
           - [
               "**Weglassen** zeigst du mit […], den Sinn änderst du nicht",
-              "Die Katze rät: „Du musst […] die Laufrichtung ändern“ (Z. 8).",
+              "Die Maus war glücklich, als sie „rechts und links […] Mauern“ sah (Z. 4).",
             ]
           - [
               "**Eigene Änderung** an Wort oder Wortform in [eckigen Klammern]",
@@ -164,9 +167,9 @@ blocks:
           - text: "Die Maus sagt: „die […] wird“ (Z. 1)."
             correct: false
             info: So bleibt kein Sinn übrig.
-          - text: "Die Maus sagt: „die Welt wird enger“ mit jedem Tag (Z. 1)."
+          - text: "Die Maus sagt: „die Welt wird […] jedem Tag“ (Z. 1)."
             correct: false
-            info: „Mit jedem Tag“ gehört mit ins Zitat.
+            info: Die Lücke ist markiert, aber ohne „enger mit“ ergibt das Zitat keinen Sinn mehr.
         explanation: Lücken zeigt […], der Sinn bleibt.
       - type: single-choice
         id: zitat-grammatik
@@ -189,16 +192,16 @@ blocks:
         id: zitat-aenderung
         text: "In Zeile 2 sagt die Maus: „dass ich Angst hatte“. Du schreibst über die Maus. Welcher Satz ändert „ich“ richtig?"
         options:
-          - text: "Die Welt war so breit, „dass sie Angst hatte“ (Z. 2)."
+          - text: "Die Maus berichtet, die Welt sei so breit gewesen, „dass sie Angst hatte“ (Z. 2)."
             correct: false
             info: Deine Änderung ist nicht markiert.
-          - text: "Die Welt war so breit, „dass (sie) Angst hatte“ (Z. 2)."
+          - text: "Die Maus berichtet, die Welt sei so breit gewesen, „dass (sie) Angst hatte“ (Z. 2)."
             correct: false
             info: Runde Klammern zeigen keine Änderung.
-          - text: "Die Welt war so breit, „dass […] Angst hatte“ (Z. 2)."
+          - text: "Die Maus berichtet, die Welt sei so breit gewesen, „dass […] Angst hatte“ (Z. 2)."
             correct: false
             info: Jetzt fehlt, wer Angst hatte.
-          - text: "Die Welt war so breit, „dass [sie] Angst hatte“ (Z. 2)."
+          - text: "Die Maus berichtet, die Welt sei so breit gewesen, „dass [sie] Angst hatte“ (Z. 2)."
             correct: true
             info: "Du zeigst: Das Wort hast du eingesetzt."
         explanation: Eigene Änderungen stehen in eckigen Klammern.

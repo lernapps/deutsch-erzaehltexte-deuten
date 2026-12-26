@@ -35,8 +35,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Beim ersten Satz läuft die Uhr in der Geschichte weit voraus, beim dritten läuft deine Lese-Uhr länger, beim
-          zweiten gehen beide etwa gleich. Diese drei Fälle heißen so:
+          Bei „Die Jahre vergingen“ läuft die Uhr in der Geschichte weit voraus, beim Ball und den vielen Gedanken läuft
+          deine Lese-Uhr länger, bei „Komm mal her“ gehen beide etwa gleich. Diese drei Fälle heißen so:
       - type: definition
         term: Zeitraffung
         explanation: Die erzählte Zeit ist länger als die Erzählzeit.

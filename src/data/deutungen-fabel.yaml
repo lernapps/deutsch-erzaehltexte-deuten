@@ -114,11 +114,11 @@
 - id: fehl-eng
   passt: false
   fehler: hypothese-eng
-  text: Die ganze Fabel handelt davon, dass man sich über Mauern rechts und links freuen kann.
+  text: Die Fabel zeigt, dass man sich über Mauern rechts und links freuen kann.
 - id: fehl-katze
   passt: false
   fehler: hypothese-eng
-  text: Die ganze Fabel handelt davon, dass eine breite, offene Welt Angst machen kann.
+  text: Die Fabel zeigt, dass eine breite, offene Welt Angst machen kann.
 # Belege für „Hypothese prüfen“ (ohne Kette: beim Bauen kommen sie nicht vor).
 - id: breit-e
   stufe: 2

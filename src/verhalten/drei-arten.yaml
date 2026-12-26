@@ -15,7 +15,7 @@ blocks:
       schon wissen soll.
   - type: section
     id: einstieg
-    title: Dreimal derselbe Morgen
+    title: Dreimal derselbe Reifen
     blocks:
       - type: single-choice
         id: mehr-wissen
@@ -48,10 +48,9 @@ blocks:
     blocks:
       - type: text
         text: |
-          Dreimal derselbe platte Reifen, und doch erfährst du Verschiedenes. In B steht eine Stimme über Ole: Sie kennt
-          schon den Nachmittag. In A bist du in Oles Kopf: Du hörst seinen Ärger, aber nicht mehr, als er selbst weiß. In C
-          stehst du daneben: Du siehst, was er tut, und musst dir selbst denken, wie es ihm geht. Wie viel die Stimme weiß
-          und ob sie sich einmischt, ist eine eigene Sache neben der Erzählform.
+          Dreimal derselbe platte Reifen, und doch erfährst du Verschiedenes. An der Erzählform liegt das nicht, denn alle drei
+          Fassungen nennen „Ole“. Es liegt daran, wie viel die Stimme weiß und ob sie sich einmischt: B ist auktorial, A
+          personal, C neutral.
       - type: definition
         term: Erzählverhalten
         explanation: Wie viel die Erzählstimme weiß und ob sie sich einmischt. Es gibt drei Arten.
