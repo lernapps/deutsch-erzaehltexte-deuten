@@ -8,14 +8,40 @@ scope: |
   Punkt steht nach der Klammer. Weglassungen zeigt […], eigene Änderungen stehen in eckigen Klammern. Das Zitat passt
   grammatisch in den Satz.
 blocks:
+  - type: text
+    text: |
+      Du weißt, welche Teile dein Text hat. Am längsten ist der Hauptteil, und dort passiert leicht etwas, das du aus
+      Gesprächen kennst: Jemand erzählt den ganzen Film nach, und du weißt immer noch nicht, was die Person davon hält.
+  - type: section
+    id: einstieg
+    title: Vier Sätze zur Maus
+    blocks:
+      - type: single-choice
+        id: nur-nacherzaehlt
+        text: Welcher Satz über die „Kleine Fabel“ erzählt nur nach?
+        options:
+          - text: Die Enge, die die Maus spürt, steht für ein Leben ohne Wahl.
+            correct: false
+            info: Von „Wahl“ steht nichts da.
+          - text: Der Rat der Katze kommt zu spät und wirkt deshalb wie Spott.
+            correct: false
+            info: Wie der Rat wirkt, steht nicht da.
+          - text: Die Maus ist im letzten Zimmer, und in der Ecke steht die Falle.
+            correct: true
+            info: Das gibt nur die Zeilen 6 und 7 wieder.
+          - text: Die Falle zeigt, dass der Weg der Maus kein gutes Ende haben kann.
+            correct: false
+            info: Hier steht, was die Falle bedeutet.
+        explanation: Nacherzählen wiederholt, was passiert. Deuten sagt, was es bedeutet.
   - type: section
     id: absatz
     title: Ein Absatz mit drei Stufen
     blocks:
       - type: text
         text: |
-          Du kennst die Stufen aus der Deutungstreppe. Im Hauptteil wird aus jeder Kette ein Absatz: Ich kann in meinem
-          Absatz **deuten** statt nur nachzuerzählen.
+          Der gefundene Satz steht Wort für Wort so in der Fabel, nur kürzer. Er gibt wieder, was passiert. Ein Absatz
+          deutet erst, wenn nach der Stelle auch gesagt wird, was sie bedeutet. Die Stufen aus der Deutungstreppe geben
+          dir die Reihenfolge:
       - type: table
         caption: Ein Absatz zur „Kleinen Fabel“, Satz für Satz
         header: [Stufe, Satz im Absatz]
@@ -29,18 +55,9 @@ blocks:
       - type: definition
         term: Nacherzählung
         explanation: Wiedergabe dessen, was in einem Text passiert. Sie sagt nicht, was es bedeutet.
-      - type: example
-        title: Nacherzählen oder deuten?
-        blocks:
-          - type: text
-            text: |
-              **Nacherzählt:** „Die Maus sieht Mauern, läuft weiter und landet im letzten Zimmer.“ Alles steht so im
-              Text. Der Satz sagt nicht, was es bedeutet.
-
-              **Gedeutet:** „Die Mauern, die der Maus zuerst Halt geben, engen sie am Ende ein.“ Der Satz geht über die
-              Ereignisse hinaus und bleibt am Text.
-
-              **Probe:** Frag bei jedem Satz: Steht das so da, oder sage ich, was es bedeutet?
+      - type: text
+        text: |
+          **Merke: Frag bei jedem Satz: Steht das so da, oder sage ich, was es bedeutet?**
   - type: section
     id: zuordnen
     title: Sätze zuordnen
@@ -71,23 +88,6 @@ blocks:
                 answer:
                   { "d3": beobachtung, "b2": beobachtung, "b4": beobachtung, "e3": beleg, "d4": deutung, "e4": beleg },
               }
-      - type: single-choice
-        id: nur-nacherzaehlt
-        text: Welcher Satz über die „Kleine Fabel“ erzählt nur nach?
-        options:
-          - text: Die Enge, die die Maus spürt, steht für ein Leben ohne Wahl.
-            correct: false
-            info: Von „Wahl“ steht nichts da.
-          - text: Der Rat der Katze kommt zu spät und wirkt deshalb wie Spott.
-            correct: false
-            info: Wie der Rat wirkt, steht nicht da.
-          - text: Die Maus ist im letzten Zimmer, und in der Ecke steht die Falle.
-            correct: true
-            info: Das gibt nur die Zeilen 6 und 7 wieder.
-          - text: Die Falle zeigt, dass der Weg der Maus kein gutes Ende haben kann.
-            correct: false
-            info: Hier steht, was die Falle bedeutet.
-        explanation: Nacherzählen wiederholt, was passiert. Deuten sagt, was es bedeutet.
       - type: multiple-choice
         id: absatz-deutet
         text: Welche Sätze können in einem Absatz die Deutung sein? Wähle alle aus.
@@ -110,7 +110,7 @@ blocks:
     title: Zitate einbauen
     blocks:
       - type: text
-        text: Ein Zitat soll in deinen Satz passen und genau stimmen. Diese Regeln helfen.
+        text: Im Absatz oben steckt ein Zitat mitten im Satz. Damit man dir glaubt, muss es genau stimmen und trotzdem in deinen Satz passen.
       - type: definition
         term: Zitat
         explanation: Eine Stelle im Wortlaut des Textes, in Anführungszeichen und mit Zeilenangabe.

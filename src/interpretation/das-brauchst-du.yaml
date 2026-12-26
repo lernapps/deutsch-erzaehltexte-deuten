@@ -11,15 +11,13 @@ scope: |
 blocks:
   - type: text
     text: |
-      Kannst du das schon? Ich kann einen **Basissatz** mit Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und
-      Thema eines Textes formulieren. Ich kann Textstellen wörtlich **zitieren** und mit Anführungszeichen und
-      Zeilenangabe richtig in meinen Text einbauen.
-  - type: table
-    caption: "Zwei Muster zur Geschichte „Der Schal“, die du auf der nächsten Seite liest"
-    header: [Was?, Beispiel]
-    rows:
-      - ["Basissatz", "In der Kurzgeschichte „Der Schal“ (2026) von Ina Holm geht es um das Vermissen."]
-      - ["Zitat mit Zeile", "Der Erzähler sagt, Jonas habe „den Schal nie mehr abgelegt“ (Z. 9)."]
+      Du hast eine Meinung zu einer Geschichte und Stellen dafür. Wer das lesen soll, war vielleicht nicht dabei, als
+      du nachgedacht hast. Deshalb muss dein Text zuerst sagen, **worum** es geht, und jede Stelle so zeigen, dass man
+      sie wiederfindet. Beides kennst du schon.
+
+      Der **Basissatz** nennt Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema: „In der Kurzgeschichte
+      ‚Der Schal‘ (2026) von Ina Holm geht es um das Vermissen.“ Ein **Zitat** steht wortgetreu in Anführungszeichen
+      mit der Zeile: Der Erzähler sagt, Jonas habe „den Schal nie mehr abgelegt“ (Z. 9).
   - type: single-choice
     id: basissatz-vollstaendig
     text: "„Das Gartentor“ ist eine Kurzgeschichte von Mara Lind aus dem Jahr 2019 über einen Streit unter Nachbarn. Welcher Basissatz nennt alle fünf Angaben?"
