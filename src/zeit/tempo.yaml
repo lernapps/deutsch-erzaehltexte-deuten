@@ -46,17 +46,6 @@ blocks:
       - type: definition
         term: Zeitdehnung
         explanation: Die Erzählzeit ist länger als die erzählte Zeit.
-      - type: text
-        text: |
-          Verwechsle das nicht mit viel oder wenig Zeit. „Über viele Jahre hinweg wuchs der Baum.“ erzählt von viel Zeit,
-          ist aber **Raffung**, denn das Erzählen ist viel kürzer als das Geschehen.
-
-          **Merke: Spiel die Stelle nach und lies dabei mit. Bist du früher fertig als das Spiel, ist es Raffung; liest du
-          noch, wenn alles passiert ist, ist es Dehnung.**
-  - type: section
-    id: kamera
-    title: Das Tempo einstellen
-    blocks:
       - type: vue-component
         id: tempo-bestimmen
         component: ErzaehlerKamera
@@ -76,6 +65,17 @@ blocks:
         examples:
           accepted: [{ seed: 1, answer: { "tempo": "raffung" } }]
           rejected: [{ seed: 1, answer: { "tempo": "nicht-raffung" } }]
+      - type: text
+        text: |
+          Verwechsle das nicht mit viel oder wenig Zeit. „Über viele Jahre hinweg wuchs der Baum.“ erzählt von viel Zeit,
+          ist aber **Raffung**, denn das Erzählen ist viel kürzer als das Geschehen.
+
+          **Merke: Spiel die Stelle nach und lies dabei mit. Bist du früher fertig als das Spiel, ist es Raffung; liest du
+          noch, wenn alles passiert ist, ist es Dehnung.**
+  - type: section
+    id: kamera
+    title: Das Tempo einstellen
+    blocks:
       - type: vue-component
         id: tempo-waehlen
         component: ErzaehlerKamera

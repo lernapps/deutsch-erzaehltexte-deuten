@@ -75,13 +75,6 @@ blocks:
       - type: definition
         term: Deutungshypothese
         explanation: "Stufe 4: Ein Satz darüber, worum es im ganzen Text geht. „Die Geschichte zeigt, wie schwer es ist, einen Menschen ziehen zu lassen.“ Er ist vorläufig."
-      - type: text
-        text: |
-          Fehlt eine Stufe, wackelt alles darüber. „Die Mutter deckt den Tisch“ erzählt nur nach und ist noch keine
-          Deutung. „Der Sohn ist im Ausland reich geworden“ hat gar keine Stufe unter sich, denn keine Zeile sagt das.
-          Und „Es geht um einen Teller“ erklärt nur eine Stelle, nicht den ganzen Text.
-
-          **Merke: Jede Deutung zeigt auf eine Zeile, und die Hypothese muss zum ganzen Text passen.**
       - type: single-choice
         id: deutung-oder-nacherzaehlung
         text: "In Kafkas „Kleiner Fabel“ läuft eine Maus zwischen Mauern auf eine Falle zu, am Ende frisst eine Katze sie. Welcher Satz ist eine Deutung, die am Text hält?"
@@ -99,6 +92,13 @@ blocks:
             correct: false
             info: Davon steht nichts im Text. Die Katze erscheint erst in Zeile 9.
         explanation: Eine Deutung geht über das hinaus, was dasteht, bleibt aber an einer Stelle festgemacht.
+      - type: text
+        text: |
+          Fehlt eine Stufe, wackelt alles darüber. „Die Mutter deckt den Tisch“ erzählt nur nach und ist noch keine
+          Deutung. „Der Sohn ist im Ausland reich geworden“ hat gar keine Stufe unter sich, denn keine Zeile sagt das.
+          Und „Es geht um einen Teller“ erklärt nur eine Stelle, nicht den ganzen Text.
+
+          **Merke: Jede Deutung zeigt auf eine Zeile, und die Hypothese muss zum ganzen Text passen.**
   - type: section
     id: treppe
     title: Die Treppe bauen
