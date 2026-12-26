@@ -7,6 +7,11 @@ scope: |
   lange das Geschehen in der Geschichte dauert). Beide hängen nicht fest zusammen: Viel erzählte Zeit kann in wenig
   Erzählzeit stehen und umgekehrt.
 blocks:
+  - type: text
+    text: |
+      Bisher ging es darum, wer erzählt und wie viel diese Stimme weiß. Jetzt geht es um etwas, das du selbst ständig
+      tust: Vom Urlaub erzählst du drei Wochen in einem Satz und die eine Rutschpartie fünf Minuten lang. Eine
+      Geschichte macht das auch. Wenn du merkst, wo sie sich Zeit nimmt, merkst du, was ihr wichtig ist.
   - type: section
     id: einstieg
     title: Zwei Sätze
@@ -31,27 +36,22 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du sagen: **Ich kann Erzählzeit und erzählte Zeit unterscheiden.**
-
-          Stell dir zwei Uhren vor. Die eine läuft **in der Geschichte**: Sie misst, wie lange das Geschehen dauert. Die
-          andere läuft **bei dir**: Sie misst, wie lange du zum Lesen brauchst oder wie viele Zeilen der Text dafür hat.
+          Der kurze Satz A erzählt von zehn Jahren, der lange Satz B von einem Augenblick. Das geht, weil zwei Uhren
+          laufen. Die eine läuft **in der Geschichte**: Sie misst, wie lange das Geschehen dauert. Die andere läuft **bei
+          dir**: Sie misst, wie lange du zum Lesen brauchst. Statt Sekunden beim Lesen kannst du auch Zeilen oder Seiten
+          zählen.
       - type: definition
         term: Erzählte Zeit
-        explanation: Die Zeit, die das Geschehen in der Geschichte dauert, zum Beispiel drei Sekunden oder zehn Jahre.
+        explanation: Die Zeit, die das Geschehen in der Geschichte dauert.
       - type: definition
         term: Erzählzeit
-        explanation: Die Zeit, die man zum Erzählen oder Lesen braucht. Du kannst sie auch in Zeilen oder Seiten messen.
-      - type: table
-        caption: Wie viel Erzählzeit und wie viel erzählte Zeit haben diese Stellen?
-        header: [Stelle, erzählte Zeit, Erzählzeit]
-        rows:
-          - ["„Er war zwölf Jahre auf See.“", "zwölf Jahre", "1 Zeile"]
-          - ["Ein Sturz vom Stuhl mit allen Gedanken", "1 Sekunde", "10 Zeilen"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: Viel erzählte Zeit heißt nicht viel Erzählzeit. Du musst beide Uhren einzeln ablesen. Je mehr erzählte Zeit auf eine Zeile kommt, desto stärker wird gerafft.
+        explanation: Die Zeit, die das Erzählen oder Lesen braucht, gemessen auch in Zeilen oder Seiten.
+      - type: text
+        text: |
+          Die beiden Uhren hängen nicht fest zusammen. „Er war zwölf Jahre auf See.“ braucht eine Zeile. Ein Sturz vom
+          Stuhl, mit allen Gedanken dabei, kann zehn Zeilen füllen.
+
+          **Merke: Lies beide Uhren einzeln ab. Je mehr erzählte Zeit auf eine Zeile kommt, desto stärker wird gerafft.**
   - type: section
     id: uebung
     title: Übung
@@ -66,9 +66,9 @@ blocks:
           - text: Wenn eine Geschichte über hundert Jahre geht, ist auch die Erzählzeit sehr lang.
             correct: false
             info: Hundert Jahre passen auch in einen Satz. Die Länge des Textes ist eine eigene Sache.
-          - text: Die Erzählzeit kann man an Zeilen oder Seiten messen.
-            correct: true
-            info: Mehr Zeilen bedeuten mehr Zeit zum Lesen.
+          - text: Wer schneller liest als andere, macht damit die erzählte Zeit kürzer.
+            correct: false
+            info: Dein Lesetempo ändert nur, wie lange du liest. Was in der Geschichte geschieht, dauert gleich lang.
           - text: Auch ein einziger kurzer Satz kann von vielen Jahren erzählen.
             correct: true
             info: "„Zwanzig Jahre vergingen.“ ist schnell gelesen und umfasst viel erzählte Zeit."

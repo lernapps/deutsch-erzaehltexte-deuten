@@ -7,22 +7,36 @@ scope: |
   bei genau beschriebenen kurzen Handlungen), Zeitdehnung (Erzählzeit länger als erzählte Zeit, etwa mit Gedanken in
   einem Augenblick). Wörtliche Rede ist nicht automatisch Zeitdeckung.
 blocks:
+  - type: text
+    text: |
+      Du kannst die beiden Uhren getrennt ablesen. Jetzt vergleichst du sie. Das brauchst du, sobald du sagen willst,
+      warum eine Szene wie in Zeitlupe wirkt oder warum ein ganzer Sommer so schnell vorbei ist.
+  - type: section
+    id: einstieg
+    title: Zum Nachspielen
+    blocks:
+      - type: single-choice
+        id: nachspielen
+        text: Du liest eine Stelle laut und jemand spielt dabei nach, was geschieht. Bei welcher seid ihr etwa gleichzeitig fertig?
+        options:
+          - text: "„Die Jahre vergingen, und aus dem kleinen Kind wurde eine Frau.“"
+            correct: false
+            info: Das Vorlesen dauert Sekunden, das Nachspielen würde Jahre dauern.
+          - text: "„Komm mal her und setz dich zu mir“, sagte sie ganz leise."
+            correct: true
+            info: Der Satz, den sie sagt, dauert beim Sprechen etwa so lange wie beim Lesen.
+          - text: "Sie sah den Ball kommen, dachte an gestern, an morgen, an Mama."
+            correct: false
+            info: Der Ball ist im Nu da. Für all die Gedanken brauchst du beim Lesen länger.
+        explanation: Die erzählte Zeit und die Erzählzeit können gleich lang sein, müssen es aber nicht.
   - type: section
     id: prinzip
     title: Drei Tempos
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du sagen: **Ich kann Zeitraffung, Zeitdeckung und Zeitdehnung erkennen.**
-
-          Vergleiche immer die beiden Uhren: die erzählte Zeit in der Geschichte und die Erzählzeit beim Lesen.
-      - type: table
-        caption: Woran erkennst du die drei Tempos?
-        header: [Tempo, Beispiel]
-        rows:
-          - ["**Zeitraffung**", "„Die Jahre vergingen.“"]
-          - ["**Zeitdeckung**", "„Komm her“, sagte sie."]
-          - ["**Zeitdehnung**", "Ein Blinzeln in fünf Sätzen"]
+          Beim ersten Satz läuft die Uhr in der Geschichte weit voraus, beim dritten läuft deine Lese-Uhr länger, beim
+          zweiten gehen beide etwa gleich. Diese drei Fälle heißen so:
       - type: definition
         term: Zeitraffung
         explanation: Die erzählte Zeit ist länger als die Erzählzeit.
@@ -32,11 +46,13 @@ blocks:
       - type: definition
         term: Zeitdehnung
         explanation: Die Erzählzeit ist länger als die erzählte Zeit.
-      - type: note
-        title: Die Probe
-        blocks:
-          - type: text
-            text: Spiel die Stelle nach und lies dabei laut mit. Bist du viel früher fertig als das Geschehen, ist es Raffung. Bist du gleichzeitig fertig, Deckung. Liest du noch, wenn alles schon passiert ist, Dehnung.
+      - type: text
+        text: |
+          Verwechsle das nicht mit viel oder wenig Zeit. „Über viele Jahre hinweg wuchs der Baum.“ erzählt von viel Zeit,
+          ist aber **Raffung**, denn das Erzählen ist viel kürzer als das Geschehen.
+
+          **Merke: Spiel die Stelle nach und lies dabei mit. Bist du früher fertig als das Spiel, ist es Raffung; liest du
+          noch, wenn alles passiert ist, ist es Dehnung.**
   - type: section
     id: kamera
     title: Das Tempo einstellen
@@ -60,15 +76,6 @@ blocks:
         examples:
           accepted: [{ seed: 1, answer: { "tempo": "raffung" } }]
           rejected: [{ seed: 1, answer: { "tempo": "nicht-raffung" } }]
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Über viele Jahre hinweg wuchs der Baum.“ Jemand sagt: „Viel Zeit, also Dehnung.“
-
-              Falsch herum: Dehnung heißt, das **Erzählen** dauert länger als das Geschehen. Hier vergehen Jahre in einem Satz,
-              das ist **Raffung**.
       - type: vue-component
         id: tempo-waehlen
         component: ErzaehlerKamera
