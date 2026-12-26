@@ -58,14 +58,11 @@ Interaktiv: Den Schal hatte seine Schwester Nele gestrickt, bevor sie zum Studiu
 ### Aus der Treppe wird ein Text
 
 Der Satz „Mit dem Schal hält Jonas an seiner Schwester fest“ ist eine Deutung. Damit ein Gegenüber sie glaubt,
-braucht es drei Dinge in dieser Reihenfolge. Zuerst die **Einleitung**: Sie sagt, worum es geht, und nennt deine
-Hypothese. Dann den **Hauptteil**: Aus jeder Kette deiner Treppe wird ein Absatz mit Beobachtung, Zitat und
+braucht es drei Dinge in dieser Reihenfolge. Zuerst die **Einleitung**: Sie beginnt mit dem Basissatz (Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr, Thema) und nennt deine Hypothese. Dann den **Hauptteil**: Aus jeder Kette deiner Treppe wird ein Absatz mit Beobachtung, Zitat und
 Deutung. Am Ende den **Schluss**: Hält die Hypothese, und was hältst du vom Text? Geschrieben wird im
 **Präsens**, denn die Geschichte steht ja noch so da, während du sie liest: „Die Maus sucht Halt“.
 
 - **Interpretation**: Ein eigener Text, der sagt, was ein literarischer Text bedeutet, und es mit Belegen zeigt.
-
-- **Basissatz**: Der erste Satz der Einleitung. Er nennt Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema, ohne Wertung.
 
 Beim Erscheinungsjahr zählt, wann der Text herauskam: Die „Kleine Fabel“ ist 1920 entstanden und 1931
 erschienen. Im Basissatz steht deshalb 1931.
@@ -89,9 +86,6 @@ Welt immer enger wird. Die Fabel zeigt, wie jemand aus Angst vor der Weite selbs
 **Schluss:** Die Hypothese hält, denn die Mauern führen die Maus in die Falle. Ich finde das Ende hart,
 weil es keinen Ausweg lässt.
 
-**Typischer Fehler:** „Die Maus läuft und läuft, dann kommt die Katze und frisst sie.“ Das ist nur
-**nacherzählt**. Eine Interpretation sagt, was das bedeutet.
-
 ### Übung
 
 - Aufgabe `einleitung-waehlen` (unten)
@@ -100,8 +94,7 @@ weil es keinen Ausweg lässt.
 
 ### Der Schreibfahrplan
 
-Eine Interpretation entsteht nicht in einem Zug. Der **Schreibfahrplan** hat vier Stationen: Du klärst Ziel und
-Adressat, planst (hier mit der Deutungstreppe), schreibst und überarbeitest. Tippe eine Karte an, dann eine Station.
+Eine Interpretation entsteht nicht in einem Zug. Dafür gibt es den Schreibfahrplan. Dein Plan ist die Deutungstreppe. Tippe eine Karte an, dann eine Station.
 
 - **Schreibfahrplan**: Vier Stationen beim Schreiben: Ziel und Adressat klären, planen, schreiben, überarbeiten.
 

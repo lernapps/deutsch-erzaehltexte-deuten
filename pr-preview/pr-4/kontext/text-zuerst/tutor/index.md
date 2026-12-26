@@ -45,7 +45,7 @@ Prüfen, ob eine Deutung am Text hängt, und eine Hypothese mit Beleg und Kontex
 
 Du weißt, welcher Kontext zu einer Stelle passt. Eine Falle bleibt: Die Geschichte über den Autor ist so spannend,
 dass man sie in den Text hineinliest. Wer etwa über einen neuen Mitschüler nur ein Gerücht kennt, sieht in allem,
-was er tut, das Gerücht. Hier lernst du, das beim Lesen zu merken.
+was er tut, das Gerücht. Damit dir das beim Lesen auffällt, prüfst du jede Begründung an einer Zeile.
 
 ### Die Geschichte
 
@@ -70,7 +70,7 @@ Deutung, hängt sie am Text. Bleibt keine, kennst du sie nur von außen.
 
 - Aufgabe `wache` (unten)
 
-### Rückmeldung für Sami
+### Rückmeldung für Finja
 
 - Aufgabe `ratten-hypothese` (unten)
 
@@ -142,8 +142,7 @@ Deutung, hängt sie am Text. Bleibt keine, kennst du sie nur von außen.
   - Nr. 45: Woher weiß man das, aus dem Text, nur von außen oder aus keinem von beiden? Das zeigt der Text · Das weiß man nur von außen · Belegt ist es nirgends - Die Geschichte entstand im Januar 1947. - Die Geschichte spielt in Hamburg. - Der Autor kam schwer krank aus dem Krieg zurück. - Nach 1945 lagen viele Städte in Trümmern. - Jürgen hält seit Sonnabend Wache. - Jürgen ist neun Jahre alt. → Lösung: - Die Geschichte entstand im Januar 1947. → Das weiß man nur von außen - Die Geschichte spielt in Hamburg. → Belegt ist es nirgends - Der Autor kam schwer krank aus dem Krieg zurück. → Das weiß man nur von außen - Nach 1945 lagen viele Städte in Trümmern. → Das weiß man nur von außen - Jürgen hält seit Sonnabend Wache. → Das zeigt der Text - Jürgen ist neun Jahre alt. → Das zeigt der Text
   - Nr. 46: Woher weiß man das, aus dem Text, nur von außen oder aus keinem von beiden? Das zeigt der Text · Das weiß man nur von außen · Belegt ist es nirgends - Jürgen ist neun Jahre alt. - Jürgen hält seit Sonnabend Wache. - Die Geschichte spielt in Hamburg. - Die Geschichte erzählt, wie Borchert seinen Bruder verlor. - Jürgens kleiner Bruder liegt unter den Mauern. - Der Autor kam schwer krank aus dem Krieg zurück. → Lösung: - Jürgen ist neun Jahre alt. → Das zeigt der Text - Jürgen hält seit Sonnabend Wache. → Das zeigt der Text - Die Geschichte spielt in Hamburg. → Belegt ist es nirgends - Die Geschichte erzählt, wie Borchert seinen Bruder verlor. → Belegt ist es nirgends - Jürgens kleiner Bruder liegt unter den Mauern. → Das zeigt der Text - Der Autor kam schwer krank aus dem Krieg zurück. → Das weiß man nur von außen
   - Nr. 47: Woher weiß man das, aus dem Text, nur von außen oder aus keinem von beiden? Das zeigt der Text · Das weiß man nur von außen · Belegt ist es nirgends - Der Autor kam schwer krank aus dem Krieg zurück. - Jürgen hält seit Sonnabend Wache. - Nach 1945 lagen viele Städte in Trümmern. - Die Geschichte erzählt, wie Borchert seinen Bruder verlor. - Der Mann mit dem Korb war früher Soldat. - Jürgens kleiner Bruder liegt unter den Mauern. → Lösung: - Der Autor kam schwer krank aus dem Krieg zurück. → Das weiß man nur von außen - Jürgen hält seit Sonnabend Wache. → Das zeigt der Text - Nach 1945 lagen viele Städte in Trümmern. → Das weiß man nur von außen - Die Geschichte erzählt, wie Borchert seinen Bruder verlor. → Belegt ist es nirgends - Der Mann mit dem Korb war früher Soldat. → Belegt ist es nirgends - Jürgens kleiner Bruder liegt unter den Mauern. → Das zeigt der Text
-  - Nr. 48: Woher weiß man das, aus dem Text, nur von außen oder aus keinem von beiden? Das zeigt der Text · Das weiß man nur von außen · Belegt ist es nirgends - Die Geschichte entstand im Januar 1947. - Die Geschichte spielt in Hamburg. - Jürgen hält seit Sonnabend Wache. - Der Mann mit dem Korb war früher Soldat. - Die Geschichte erzählt, wie Borchert seinen Bruder verlor. - Nach 1945 lagen viele Städte in Trümmern. → Lösung: - Die Geschichte entstand im Januar 1947. → Das weiß man nur von außen - Die Geschichte spielt in Hamburg. → Belegt ist es nirgends - Jürgen hält seit Sonnabend Wache. → Das zeigt der Text - Der Mann mit dem Korb war früher Soldat. → Belegt ist es nirgends - Die Geschichte erzählt, wie Borchert seinen Bruder verlor. → Belegt ist es nirgends - Nach 1945 lagen viele Städte in Trümmern. → Das weiß man nur von außen
-- Hier stehen die Nummern 1 bis 48 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 47 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe wache
 
@@ -160,22 +159,22 @@ Deutung, hängt sie am Text. Bleibt keine, kennst du sie nur von außen.
 
 ### Aufgabe ratten-hypothese
 
-- Aufgabe: Sami übt ein Referat über „Nachts schlafen die Ratten doch“ und schickt dir diesen Satz: „Borchert war schwer krank und saß im Gefängnis. Deshalb zeigt die Geschichte, dass es keine Hoffnung mehr gibt.“ Gib Sami in vier bis sechs Sätzen Rückmeldung: Was trägt die Begründung nicht, welche Stellen sollte Sami beachten, was könnte ein Kontext erklären, und wie würdest du die Deutung formulieren?
+- Aufgabe: Finja übt ein Referat über „Nachts schlafen die Ratten doch“ und schickt dir diesen Satz: „Borchert war schwer krank und saß im Gefängnis. Deshalb zeigt die Geschichte, dass es keine Hoffnung mehr gibt.“ Gib Finja in vier bis sechs Sätzen Rückmeldung: Was trägt die Begründung nicht, welche Stellen sollte Finja beachten, was könnte ein Kontext erklären, und wie würdest du die Deutung formulieren?
 - Material:
   - Stellen aus der Geschichte: Die Zahlen sind die Zeilen:
   - - Zeile | Wortlaut
   - - 3 | Die Schuttwüste döste.
-  - - 89–93 | … wenn es dunkel wird, hole ich dich ab. Vielleicht kann ich eins mitbringen.
+  - - 90–92 | … wenn es dunkel wird, hole ich dich ab. Vielleicht kann ich eins mitbringen.
   - - 95–97 | Ich weiß nicht, sagte er leise …, wenn sie wirklich nachts schlafen.
   - - 104–105 | Ich gehe dann mit dir nach Hause, weißt du?
   - - 108 | Ich warte bestimmt.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Dass Borchert krank war, belegt nichts über Jürgen oder den Mann. Dafür braucht Sami Zeilen. Quelle: [/kontext/text-zuerst/#prinzip](../../../kontext/text-zuerst/#prinzip)
-  - P2 (Inhalt) Sami muss erklären, was mit dem Angebot ist: Der Mann will Jürgen abholen und mit ihm heimgehen (Z. 89–93, 104–105), Jürgen wartet „bestimmt“ (Z. 108). Quelle: [/kontext/text-zuerst/#uebung](../../../kontext/text-zuerst/#uebung)
+  - P1 (Inhalt) Dass Borchert krank war, belegt nichts über Jürgen oder den Mann. Dafür braucht Finja Zeilen. Quelle: [/kontext/text-zuerst/#prinzip](../../../kontext/text-zuerst/#prinzip)
+  - P2 (Inhalt) Finja muss erklären, was mit dem Angebot ist: Der Mann will Jürgen abholen und mit ihm heimgehen (Z. 90–92, 104–105), Jürgen wartet „bestimmt“ (Z. 108). Quelle: [/kontext/text-zuerst/#uebung](../../../kontext/text-zuerst/#uebung)
   - P3 (Inhalt) Der Kontext kann eine Stelle erklären, zum Beispiel: Nach 1945 lagen viele Städte in Trümmern (zur „Schuttwüste“, Z. 3). Er ersetzt die Zeile nicht. Quelle: [/kontext/stuetzen/#prinzip](../../../kontext/stuetzen/#prinzip)
   - P4 (Inhalt) Mein Vorschlag für die Deutung nennt eine Zeile. Wie viel Hoffnung ich sehe, ist offen, solange der Text es trägt. Quelle: [/deutung/treppe/#prinzip](../../../deutung/treppe/#prinzip)
-- Musterantwort: Zwei Antworten, beide vertretbar. **A:** „Dass Borchert krank war, sagt nichts über Jürgen. Im Text bietet der Mann an, Jürgen abzuholen und mit ihm heimzugehen (Z. 89–93 und 104–105), und Jürgen sagt ‚Ich warte bestimmt‘ (Z. 108). Die ‚Schuttwüste‘ (Z. 3) passt zu den Trümmern nach 1945, sie erklärt aber nicht das Ende. Ich würde sagen: Ein Fremder gibt einem Kind wieder etwas, worauf es warten kann, denn Jürgen sagt ‚Ich warte bestimmt‘ (Z. 108).“ **B:** „Borcherts Leben reicht als Grund nicht. Wenn du wenig Hoffnung siehst, zeig Zeilen: Jürgen zweifelt, ‚wenn sie wirklich nachts schlafen‘ (Z. 96–97). Trotzdem musst du erklären, warum er danach warten will (Z. 108). Dass damals viele Städte in Trümmern lagen, macht die ‚Schuttwüste‘ (Z. 3) verständlich. Ich würde sagen: Trost gibt es hier nur vorsichtig, weil Jürgen noch zweifelt (Z. 96–97).“
-- Tipp der App: Lies ab der Zeile 89, was nach dem Satz über die Ratten noch geschieht.
+- Musterantwort: Zwei Antworten, beide vertretbar. **A:** „Dass Borchert krank war, sagt nichts über Jürgen. Im Text bietet der Mann an, Jürgen abzuholen und mit ihm heimzugehen (Z. 90–92 und 104–105), und Jürgen sagt ‚Ich warte bestimmt‘ (Z. 108). Die ‚Schuttwüste‘ (Z. 3) passt zu den Trümmern nach 1945, sie erklärt aber nicht das Ende. Ich würde sagen: Ein Fremder gibt einem Kind wieder etwas, worauf es warten kann, denn Jürgen sagt ‚Ich warte bestimmt‘ (Z. 108).“ **B:** „Borcherts Leben reicht als Grund nicht. Wenn du wenig Hoffnung siehst, zeig Zeilen: Jürgen zweifelt, ‚wenn sie wirklich nachts schlafen‘ (Z. 96–97). Trotzdem musst du erklären, dass der Mann ihn abholen und mit ihm heimgehen will (Z. 90–92, 104–105) und Jürgen warten will (Z. 108). Dass damals viele Städte in Trümmern lagen, macht die ‚Schuttwüste‘ (Z. 3) verständlich. Ich würde sagen: Trost gibt es hier nur vorsichtig, weil Jürgen noch zweifelt (Z. 96–97).“
+- Tipp der App: Lies ab der Zeile 90, was nach dem Satz über die Ratten noch geschieht.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ratten-hypothese](../?via=tutor#ratten-hypothese)

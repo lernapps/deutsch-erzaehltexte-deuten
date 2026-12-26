@@ -44,8 +44,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 In einer kurzen Geschichte die Zeit untersuchen und eine Vermutung zur Wirkung begründen.
 
 Du kennst die drei Tempos und die Sprünge. Einzeln sagen sie noch wenig. Spannend wird es, wenn eine ganze
-Geschichte sie nutzt: Ein Sprung vom Turm dauert zwei Sekunden, den Sommer davor braucht man Wochen. Die
-Geschichte verteilt den Platz genau umgekehrt. Am Ende kannst du jemandem erklären, warum.
+Geschichte sie nutzt: Ein Sprung vom Turm dauert zwei Sekunden, das Üben davor einen ganzen Sommer. Die
+Geschichte verteilt den Platz genau umgekehrt. Sagt dir jemand, eine Stelle sei langweilig, weil „nichts passiert“,
+kannst du danach zeigen, wozu sie da ist.
 
 ### Der Text
 
@@ -156,7 +157,7 @@ mitzuerleben. Gerafft wird oft, was man nur wissen muss. Ob das hier so ist, zei
 
 ### Aufgabe tempo-wirkung
 
-- Aufgabe: Dein Mitschüler Ben hat die Geschichte „Der Sprung“ gelesen und schreibt dir: „Die Stelle in der Luft ist langweilig. Da passiert fünf Sätze lang nichts. Z. 8–12 kann man streichen.“ Antworte ihm in drei bis fünf Sätzen: Was würde beim Streichen verloren gehen? Zeig es ihm an den Zeilen, nenne das Tempo beim Namen und vergleiche damit, wie die Geschichte den Sommer davor erzählt. Du darfst ihm auch in einem Punkt recht geben.
+- Aufgabe: Dein Mitschüler Mats hat die Geschichte „Der Sprung“ gelesen und schreibt dir: „Die Stelle in der Luft ist langweilig. Da passiert fünf Sätze lang nichts. Z. 8–12 kann man streichen.“ Antworte ihm in drei bis fünf Sätzen: Was würde beim Streichen verloren gehen? Zeig es ihm an den Zeilen, nenne das Tempo beim Namen und vergleiche damit, wie die Geschichte den Sommer davor erzählt. Du darfst ihm auch in einem Punkt recht geben.
 - Material:
   - Die Zeilen, um die es geht:
   - - Zeile | Wortlaut
@@ -173,7 +174,7 @@ mitzuerleben. Gerafft wird oft, was man nur wissen muss. Ob das hier so ist, zei
   - P2 (Inhalt) Es ist Zeitdehnung: Der Fall dauert einen Augenblick, die Geschichte braucht dafür fünf Sätze. Quelle: [/zeit/tempo/#prinzip](../../../zeit/tempo/#prinzip)
   - P3 (Inhalt) Zum Vergleich Z. 4–5: Einen ganzen Sommer rafft die Geschichte in zwei Sätze. Viel Platz bekommt der Sprung selbst. Quelle: [/zeit/ganzer-text/#vermutung](../../../zeit/ganzer-text/#vermutung)
   - P4 (Inhalt) Ohne Z. 8–12 käme nach „Sie sprang.“ gleich das Wasser (Z. 13). Dann erlebt man nicht mit, wie lang der Augenblick für sie ist. Quelle: [/zeit/ganzer-text/#vermutung](../../../zeit/ganzer-text/#vermutung)
-- Musterantwort: „Ben, außen passiert wirklich nicht viel, sie fällt ja nur. Aber in Lina passiert viel: Sie denkt an Kai, an Mama und an das Eis (Z. 10), und die Mücke scheint stillzustehen (Z. 11). Das ist Zeitdehnung: Die Geschichte dehnt den Augenblick auf fünf Sätze, den ganzen Sommer davor erzählt sie in zwei (Z. 4–5). Streichst du Z. 8–12, folgt auf ‚Sie sprang.‘ sofort das Wasser, und du erlebst nicht mit, wie lang dieser Moment für sie ist.“
+- Musterantwort: „Mats, außen passiert wirklich nicht viel, sie fällt ja nur. Aber in Lina passiert viel: Sie denkt an Kai, an Mama und an das Eis (Z. 10), und die Mücke scheint stillzustehen (Z. 11). Das ist Zeitdehnung: Die Geschichte dehnt den Augenblick auf fünf Sätze, den ganzen Sommer davor erzählt sie in zwei (Z. 4–5). Streichst du Z. 8–12, folgt auf ‚Sie sprang.‘ sofort das Wasser, und du erlebst nicht mit, wie lang dieser Moment für sie ist.“
 - Tipp der App: Frag dich, was du aus Z. 8–12 über Lina erfährst, das sonst nirgends steht.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#tempo-wirkung](../?via=tutor#tempo-wirkung)

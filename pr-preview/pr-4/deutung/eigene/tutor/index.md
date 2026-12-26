@@ -46,15 +46,17 @@ Belege markieren und eine eigene Deutungshypothese mit zwei Ketten formulieren.
 Du hast fremde Hypothesen geprüft. Jetzt wirst du selbst gefragt: Jemand behauptet etwas über einen Text, und du
 sagst, was du davon hältst. Dafür reicht „Sehe ich anders“ nicht. Du brauchst eigene Zeilen.
 
-### Jetzt formulierst du selbst
+### Welcher Satz trägt?
+
+- Aufgabe `ganzer-text` (unten)
+
+### Woran deine Hypothese gemessen wird
 
 Es gibt nicht den einen richtigen Sinn. Deshalb zählt nicht, ob deine Deutung wie eine andere klingt, sondern ob
 der Text sie trägt. Dein Satz muss für die ganze Fabel gelten, nicht nur für eine Zeile. Zu jedem Zitat sagst du
 mit „weil“, warum es deine Deutung stützt. Und du schaust, ob eine Stelle dagegen spricht.
 
 ### Belege finden
-
-- Aufgabe `ganzer-text` (unten)
 
 Jetzt suchst du zu vier Deutungen die Stelle, die sie belegt. Markiere die Wörter. Mit „Neue Aufgabe“ kommt die nächste.
 
@@ -107,7 +109,7 @@ Jetzt suchst du zu vier Deutungen die Stelle, die sie belegt. Markiere die Wört
 
 ### Aufgabe eigene-hypothese
 
-- Aufgabe: Im Klassenchat schreibt Jonas: „Kafka ist doch einfach: An allem ist die Katze schuld. Ohne sie wäre die Maus gerettet.“ Antworte ihm in vier bis sechs Sätzen. Sag, was an seinem Satz stimmt, was der Text anders zeigt, und worum es in der Fabel **deiner** Meinung nach geht. Nenne die Zeilen.
+- Aufgabe: Im Klassenchat schreibt Noah: „Kafka ist doch einfach: An allem ist die Katze schuld. Ohne sie wäre die Maus gerettet.“ Antworte ihm in vier bis sechs Sätzen. Sag, was an seinem Satz stimmt, was der Text anders zeigt, und worum es in der Fabel **deiner** Meinung nach geht. Nenne die Zeilen.
 - Material:
   - Franz Kafka, Kleine Fabel (entstanden 1920, erschienen 1931): Jede Zahl ist eine Zeile:
   - - Zeile | Wortlaut
@@ -124,9 +126,9 @@ Jetzt suchst du zu vier Deutungen die Stelle, die sie belegt. Markiere die Wört
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Was stimmt: Die Katze frisst die Maus (Z. 9). Quelle: [/deutung/treppe/#prinzip](../../../deutung/treppe/#prinzip)
   - P2 (Inhalt) Was der Text anders zeigt: Enge und Falle gibt es schon, bevor die Katze spricht (Z. 5–7). Dass die Maus ohne Katze gerettet wäre, steht nirgends. Quelle: [/deutung/hypothese/#prinzip](../../../deutung/hypothese/#prinzip)
-  - P3 (Inhalt) Die Maus ist selbst in die Enge gelaufen: „ich lief weiter“ (Z. 3), die Falle, „in die ich laufe“ (Z. 7). Quelle: [/deutung/treppe/#prinzip](../../../deutung/treppe/#prinzip)
+  - P3 (Inhalt) Ich zeige an einer Zeile, was die Maus selbst tut (Z. 3 „ich lief weiter“, Z. 7 „in die ich laufe“) oder was ihr geschieht (Z. 5, die Mauern „eilen“). Quelle: [/deutung/treppe/#prinzip](../../../deutung/treppe/#prinzip)
   - P4 (Inhalt) Meine Hypothese gilt für die ganze Fabel, ich nenne eine Zeile dafür und sage mit „weil“, warum sie passt. Welche Hypothese, ist offen. Quelle: [/deutung/eigene/#prinzip](../../../deutung/eigene/#prinzip)
-- Musterantwort: Zwei Antworten, beide am Text vertretbar. Deine darf ganz anders lauten. **A:** „Du hast recht, dass die Katze sie am Ende frisst (Z. 9). Aber vorher steckt die Maus schon fest: Die Mauern eilen zusammen, und die Falle steht bereit (Z. 5–7). Dorthin ist sie selbst gelaufen, ‚ich lief weiter‘ (Z. 3). Für mich zeigt die Fabel, dass jemand aus Angst vor der Weite in die Enge gerät, weil die Maus in Z. 2 Angst hat und in Z. 3 über Mauern froh ist.“ **B:** „Die Katze frisst sie, das stimmt (Z. 9). Gerettet wäre die Maus ohne sie aber nicht unbedingt, denn die Falle wartet schon (Z. 7), und gelaufen ist sie selbst dorthin (Z. 3). Ich glaube, die Fabel zeigt eine Welt ohne Ausweg, weil die Mauern sich von selbst zusammenschieben (Z. 5) und auch der Rat (Z. 8) nichts mehr nützt.“
+- Musterantwort: Zwei Antworten, beide am Text vertretbar. Deine darf ganz anders lauten. **A:** „Du hast recht, dass die Katze sie am Ende frisst (Z. 9). Aber vorher steckt die Maus schon fest: Die Mauern eilen zusammen, und die Falle steht bereit (Z. 5–7). Dorthin ist sie selbst gelaufen, ‚ich lief weiter‘ (Z. 3). Für mich zeigt die Fabel, dass jemand aus Angst vor der Weite in die Enge gerät, weil die Maus in Z. 2 Angst hat und in Z. 3 über Mauern froh ist.“ **B:** „Die Katze frisst sie, das stimmt (Z. 9). Gerettet wäre die Maus ohne sie aber nicht unbedingt, denn die Falle wartet schon (Z. 7). Ich glaube, die Fabel zeigt eine Welt ohne Ausweg, weil die Mauern sich von selbst zusammenschieben (Z. 5) und auch der Rat (Z. 8) nichts mehr nützt.“
 - Tipp der App: Lies, was in den Zeilen 1 bis 7 schon passiert ist, bevor die Katze zum ersten Mal spricht.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-hypothese](../?via=tutor#eigene-hypothese)

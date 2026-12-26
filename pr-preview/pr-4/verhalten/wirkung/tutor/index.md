@@ -162,7 +162,7 @@ man deine Beobachtung nachprüfen kann, zeigst du gleich den **Beleg**: das Sign
 
 ### Aufgabe wirkung-beschreiben
 
-- Aufgabe: Deine Freundin Mira schreibt eine Geschichte für die Schülerzeitung und schickt dir zwei Anfänge. Ihre Nachricht: „Die Leser sollen bis zum Schluss mit Jule mitzittern. Welchen Anfang soll ich nehmen? Beide sind in der Er-Form, also ist es doch egal, oder?“ Antworte ihr in vier bis fünf Sätzen: Welchen Anfang, warum, und was macht der andere mit dem Zittern?
+- Aufgabe: Deine Freundin Leyla schreibt eine Geschichte für die Schülerzeitung und schickt dir zwei Anfänge. Ihre Nachricht: „Die Leser sollen bis zum Schluss mit Jule mitzittern. Welchen Anfang soll ich nehmen? Beide sind in der Er-Form, also ist es doch egal, oder?“ Antworte ihr in vier bis fünf Sätzen: Welchen Anfang, warum, und was macht der andere mit dem Zittern?
 - Material:
   - Anfang A: Jede Zahl ist eine Zeile:
   - - Zeile | Wortlaut

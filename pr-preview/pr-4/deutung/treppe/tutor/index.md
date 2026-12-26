@@ -45,12 +45,11 @@ Aus Beobachtung, Beleg und Deutung eine Hypothese über einen ganzen Erzähltext
 
 Du kannst jetzt sagen, **wie** ein Text erzählt. Die spannendere Frage ist, was er **meint**. Nach einem Film sagt
 jemand: „Da geht es doch nur darum, dass man nie genug hat.“ Damit dein Gegenüber das nicht einfach abtut, brauchst
-du Stellen, auf die du zeigen kannst. Das lernst du hier Schritt für Schritt.
+du Stellen, auf die du zeigen kannst. Sonst bleibt es bei „finde ich halt“.
 
 ### Der Text
 
-Franz Kafka schrieb diese sehr kurze Geschichte 1920. Man nennt sie auch eine [Parabel](https://de.wikipedia.org/wiki/Kleine_Fabel). Lies sie zweimal. Eine Maus, eine Katze, neun Zeilen:
-Und doch streiten Menschen bis heute darüber, was sie bedeutet. Wenn du willst, markiere Stellen, die dir
+Franz Kafka schrieb diese sehr kurze Geschichte 1920. Man nennt sie auch eine [Parabel](https://de.wikipedia.org/wiki/Kleine_Fabel), eine kurze Geschichte, die für etwas anderes steht. Lies sie zweimal. Eine Maus, eine Katze, neun Zeilen. Und doch streiten Menschen bis heute darüber, was sie bedeutet. Wenn du willst, markiere Stellen, die dir
 auffallen. Das ist nur für dich und wird nicht geprüft.
 
 Interaktiv: „Ach“, sagte die Maus, „die Welt wird enger mit jedem Tag. Zuerst war sie so breit, dass ich Angst hatte, ich lief weiter und war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah, aber diese langen Mauern eilen so schnell aufeinander zu, dass ich schon im letzten Zimmer bin, und dort im Winkel steht die Falle, in die ich laufe.“ – „Du musst nur die Laufrichtung ändern“, sagte die Katze und fraß sie.
@@ -59,8 +58,7 @@ Interaktiv: „Ach“, sagte die Maus, „die Welt wird enger mit jedem Tag. Zue
 
 ### Von der Stelle zum Sinn
 
-Du hast eben Sätze danach beurteilt, ob eine Stelle sie trägt. So entsteht eine Deutung: Du gehst von unten nach
-oben, wie auf einer Treppe. Jede Stufe steht auf der darunter. Zum Beispiel in einer erfundenen Geschichte, in
+Du hast eben Sätze danach beurteilt, ob eine Stelle sie trägt. Ein Satz wie „Die Mauern waren der Maus zuerst willkommen“ ist schon eine Deutung, und die Zeilen 3 und 4 sind sein Beleg. So entsteht eine Deutung: Du gehst von unten nach oben, wie auf einer Treppe. Jede Stufe steht auf der darunter. Zum Beispiel in einer erfundenen Geschichte, in
 der der Sohn einer Mutter ausgezogen ist:
 
 - **Beobachtung**: Stufe 1: Was im Text steht oder wie erzählt wird, noch ohne Schluss daraus. „Die Mutter deckt jeden Abend auch für ihren Sohn.“

@@ -63,7 +63,7 @@ welchen Umständen ein Text entstand (Entstehungszeit), was damals **viele** Tex
 was man über die **Autorin oder den Autor** weiß (Leben). Vorsicht beim letzten: Ein Autor kann im Krieg gewesen
 sein, ohne dass eine seiner Figuren es war.
 
-**Merke: Der Erzähler gehört zum Text, die Autorin oder der Autor lebt in unserer Welt.**
+**Merke: Frag bei jeder Angabe, ob sie von der Zeit, von vielen Texten oder von einer Person spricht.**
 
 - **Kontext**: Wissen von außen zum Text, etwa zur Entstehungszeit, zur Epoche oder zum Leben. Er kann eine Deutung stützen, ersetzt aber keinen Beleg.
 
@@ -77,14 +77,14 @@ französischer Gefangenschaft und kam schwer krank nach Hamburg zurück. Er star
 ([LeMO, Biografie Wolfgang Borchert](https://www.hdg.de/lemo/biografie/wolfgang-borchert),
 [Wikipedia, Wolfgang Borchert](https://de.wikipedia.org/wiki/Wolfgang_Borchert))
 
-Hamburg war seit 1943 durch Luftangriffe stark zerstört
-([Wikipedia, Operation Gomorrha](https://de.wikipedia.org/wiki/Operation_Gomorrha)).
-
 **Entstehungszeit:** Die Geschichte entstand im Januar 1947 und erschien im selben Jahr in dem Buch „An diesem
 Dienstag“ ([Wikipedia, Nachts schlafen die Ratten doch](https://de.wikipedia.org/wiki/Nachts_schlafen_die_Ratten_doch)).
 Viele Menschen lebten damals in Trümmern. Der Hunger war groß, Wohnungen und Dinge des täglichen Bedarfs
 fehlten, und der Krieg hatte Familien auseinandergerissen
 ([LeMO, Alltag nach 1945](https://www.hdg.de/lemo/kapitel/nachkriegsjahre/alltag)).
+
+Hamburg war seit 1943 durch Luftangriffe stark zerstört
+([Wikipedia, Operation Gomorrha](https://de.wikipedia.org/wiki/Operation_Gomorrha)).
 
 **Epoche:** Die Geschichte gilt als bekanntes Beispiel der Trümmerliteratur, wie auch Texte von Böll
 ([Wikipedia, Trümmerliteratur](https://de.wikipedia.org/wiki/Tr%C3%BCmmerliteratur)).

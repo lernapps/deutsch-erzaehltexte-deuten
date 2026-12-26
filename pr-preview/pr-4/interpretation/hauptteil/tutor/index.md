@@ -48,6 +48,8 @@ Gesprächen kennst: Jemand erzählt den ganzen Film nach, und du weißt immer no
 
 ### Vier Sätze zur Maus
 
+Interaktiv: „Ach“, sagte die Maus, „die Welt wird enger mit jedem Tag. Zuerst war sie so breit, dass ich Angst hatte, ich lief weiter und war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah, aber diese langen Mauern eilen so schnell aufeinander zu, dass ich schon im letzten Zimmer bin, und dort im Winkel steht die Falle, in die ich laufe.“ – „Du musst nur die Laufrichtung ändern“, sagte die Katze und fraß sie.
+
 - Aufgabe `nur-nacherzaehlt` (unten)
 
 ### Ein Absatz mit drei Stufen
@@ -59,7 +61,7 @@ dir die Reihenfolge:
 Ein Absatz zur „Kleinen Fabel“, Satz für Satz:
 - Stufe | Satz im Absatz
 - **Beobachtung** | Die Maus ist froh, als sie Mauern sieht.
-- **Beleg** | Sie berichtet: „[Ich] war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah“ (Z. 3–4).
+- **Beleg** | Sie sagt, sie sei „glücklich“ gewesen, als sie „rechts und links in der Ferne Mauern sah“ (Z. 3–4).
 - **Deutung** | Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht.
 
 - **Nacherzählung**: Wiedergabe dessen, was in einem Text passiert. Sie sagt nicht, was es bedeutet.
@@ -76,7 +78,7 @@ Ordne jeden Satz seiner Stufe zu. Ein Beleg zeigt nur die Stelle. Eine Deutung s
 
 ### Zitate einbauen
 
-Im Absatz oben steckt ein Zitat mitten im Satz. Damit man dir glaubt, muss es genau stimmen und trotzdem in deinen Satz passen.
+Im Absatz oben steht ein Zitat. Damit man dir glaubt, muss es genau stimmen und trotzdem in deinen Satz passen.
 
 - **Zitat**: Eine Stelle im Wortlaut des Textes, in Anführungszeichen und mit Zeilenangabe.
 
@@ -84,7 +86,7 @@ So baust du ein Zitat ein:
 - Regel | Beispiel
 - **Wortgetreu** in „…“, die Zeile in Klammern, der Punkt danach | Die Maus klagt, „die Welt wird enger mit jedem Tag“ (Z. 1).
 - **Grammatisch passend:** Dein Satz und das Zitat ergeben zusammen einen richtigen Satz | Die Maus merkt, dass „die Welt […] enger mit jedem Tag“ wird (Z. 1).
-- **Weglassen** zeigst du mit […], den Sinn änderst du nicht | Die Maus war glücklich, als sie „rechts und links […] Mauern“ sah (Z. 4).
+- **Weglassen** zeigst du mit […], den Sinn änderst du nicht | Die Maus freut sich über „rechts und links […] Mauern“ (Z. 4).
 - **Eigene Änderung** an Wort oder Wortform in [eckigen Klammern] | Die Maus sagt, dass sie „schon im letzten Zimmer [ist]“ (Z. 6).
 
 - Aufgabe `zitat-wortlaut` (unten)
@@ -156,8 +158,7 @@ So baust du ein Zitat ein:
   - Nr. 37: Diese Sätze stammen aus Hauptteilen zur „Kleinen Fabel“. Auf welche Stufe der Treppe gehört jeder Satz? Beobachtung: Was steht da? · Beleg: Wo steht es? · Deutung: Was bedeutet es? - „Du musst nur die Laufrichtung ändern“ (Z. 8) - Die Maus sucht Halt und läuft gerade dadurch in die Enge. - Die Katze sagt der Maus, sie solle anders laufen. - Zuerst hat die Maus Angst vor der Weite, später sieht sie Mauern. - Der Rat der Katze wirkt wie Spott, weil er zu spät kommt. - In Zeile 7 heißt es: „dort im Winkel steht die Falle, in die ich laufe“. → Lösung: - „Du musst nur die Laufrichtung ändern“ (Z. 8) → Beleg: Wo steht es? - Die Maus sucht Halt und läuft gerade dadurch in die Enge. → Deutung: Was bedeutet es? - Die Katze sagt der Maus, sie solle anders laufen. → Beobachtung: Was steht da? - Zuerst hat die Maus Angst vor der Weite, später sieht sie Mauern. → Beobachtung: Was steht da? - Der Rat der Katze wirkt wie Spott, weil er zu spät kommt. → Deutung: Was bedeutet es? - In Zeile 7 heißt es: „dort im Winkel steht die Falle, in die ich laufe“. → Beleg: Wo steht es?
   - Nr. 38: Diese Sätze stammen aus Hauptteilen zur „Kleinen Fabel“. Auf welche Stufe der Treppe gehört jeder Satz? Beobachtung: Was steht da? · Beleg: Wo steht es? · Deutung: Was bedeutet es? - Dass die Maus „glücklich“ ist (Z. 3), zeigt, wie sehr die Weite sie bedrückt hat. - „Du musst nur die Laufrichtung ändern“ (Z. 8) - „die Welt wird enger mit jedem Tag“ (Z. 1) - Die Mauern, über die sich die Maus freut, werden ihr zum Gefängnis. - In Zeile 7 heißt es: „dort im Winkel steht die Falle, in die ich laufe“. - Am Ende frisst die Katze die Maus. → Lösung: - Dass die Maus „glücklich“ ist (Z. 3), zeigt, wie sehr die Weite sie bedrückt hat. → Deutung: Was bedeutet es? - „Du musst nur die Laufrichtung ändern“ (Z. 8) → Beleg: Wo steht es? - „die Welt wird enger mit jedem Tag“ (Z. 1) → Beleg: Wo steht es? - Die Mauern, über die sich die Maus freut, werden ihr zum Gefängnis. → Deutung: Was bedeutet es? - In Zeile 7 heißt es: „dort im Winkel steht die Falle, in die ich laufe“. → Beleg: Wo steht es? - Am Ende frisst die Katze die Maus. → Beobachtung: Was steht da?
   - Nr. 39: Diese Sätze stammen aus Hauptteilen zur „Kleinen Fabel“. Auf welche Stufe der Treppe gehört jeder Satz? Beobachtung: Was steht da? · Beleg: Wo steht es? · Deutung: Was bedeutet es? - Zuerst hat die Maus Angst vor der Weite, später sieht sie Mauern. - Die Katze sagt der Maus, sie solle anders laufen. - Die Mauern, über die sich die Maus freut, werden ihr zum Gefängnis. - Die Maus sucht Halt und läuft gerade dadurch in die Enge. - Am Ende frisst die Katze die Maus. - „Du musst nur die Laufrichtung ändern“ (Z. 8) → Lösung: - Zuerst hat die Maus Angst vor der Weite, später sieht sie Mauern. → Beobachtung: Was steht da? - Die Katze sagt der Maus, sie solle anders laufen. → Beobachtung: Was steht da? - Die Mauern, über die sich die Maus freut, werden ihr zum Gefängnis. → Deutung: Was bedeutet es? - Die Maus sucht Halt und läuft gerade dadurch in die Enge. → Deutung: Was bedeutet es? - Am Ende frisst die Katze die Maus. → Beobachtung: Was steht da? - „Du musst nur die Laufrichtung ändern“ (Z. 8) → Beleg: Wo steht es?
-  - Nr. 40: Diese Sätze stammen aus Hauptteilen zur „Kleinen Fabel“. Auf welche Stufe der Treppe gehört jeder Satz? Beobachtung: Was steht da? · Beleg: Wo steht es? · Deutung: Was bedeutet es? - Am Ende frisst die Katze die Maus. - Zuerst hat die Maus Angst vor der Weite, später sieht sie Mauern. - „war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah“ (Z. 3–4) - In Zeile 7 heißt es: „dort im Winkel steht die Falle, in die ich laufe“. - Die Maus sucht Halt und läuft gerade dadurch in die Enge. - Die Mauern, über die sich die Maus freut, werden ihr zum Gefängnis. → Lösung: - Am Ende frisst die Katze die Maus. → Beobachtung: Was steht da? - Zuerst hat die Maus Angst vor der Weite, später sieht sie Mauern. → Beobachtung: Was steht da? - „war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah“ (Z. 3–4) → Beleg: Wo steht es? - In Zeile 7 heißt es: „dort im Winkel steht die Falle, in die ich laufe“. → Beleg: Wo steht es? - Die Maus sucht Halt und läuft gerade dadurch in die Enge. → Deutung: Was bedeutet es? - Die Mauern, über die sich die Maus freut, werden ihr zum Gefängnis. → Deutung: Was bedeutet es?
-- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe absatz-deutet
 

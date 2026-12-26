@@ -66,17 +66,17 @@ personal, C neutral.
 
 - **neutral**: Erzählt wird nur von außen: was man sehen und hören kann, oft mit viel wörtlicher Rede.
 
-- Aufgabe `signale` (unten)
-
 Die Erzählform hilft dir dabei nicht. „Er sah zur Uhr. Hoffentlich war bald Schluss!“ hat „er“ und ist personal.
 „Er sah zur Uhr und ahnte nicht, dass sie falsch ging.“ hat auch „er“ und ist auktorial. Selbst ein Ich-Erzähler
 kann auktorial sein, wenn er zurückblickt und heute mehr weiß als damals.
 
 **Merke: Frag zuerst, ob die Stimme mehr weiß als die Figur, und dann, ob du in ihren Kopf schauen kannst.**
 
-- Aufgabe `er-form-falle` (unten)
+- Aufgabe `signale` (unten)
 
 - **erlebte Rede**: Ein Gedanke steht in der Form des Erzählens (er oder sie, meist im Präteritum) einfach da, ohne „dachte“: „Hoffentlich war der Lehrer nicht sauer!“ Sie ist ein Zeichen für personales Erzählen. Nachlesen: [Erzählperspektive (Wikipedia)](https://de.wikipedia.org/wiki/Erzählperspektive).
+
+- Aufgabe `er-form-falle` (unten)
 
 ### Übung
 

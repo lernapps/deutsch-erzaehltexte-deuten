@@ -44,7 +44,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 Die Deutungstreppe als Plan nutzen, eine eigene Interpretation schreiben und überarbeiten.
 
 Jetzt kommt alles zusammen. Eure Klasse legt eine Lesemappe an, und dein Text über „Unser Zelt“ soll hinein. Wer
-die Geschichte gelesen hat, aber anders sieht als du, soll verstehen, wie du darauf kommst.
+die Geschichte gelesen hat, aber sie anders sieht als du, soll verstehen, wie du darauf kommst.
 
 ### Vom Plan zum Text
 
@@ -52,8 +52,6 @@ Ein Text auf einmal zu schreiben ist schwer. Plane zuerst: Jede Kette deiner Tre
 Hypothese kommt in die Einleitung.
 
 Interaktiv: Vier Stationen: Ziel und Adressat, Plan (die Deutungstreppe), Schreiben, Überarbeiten. Beim Überarbeiten hilft die Checkliste unter der Aufgabe.
-
-- Aufgabe `absatz-ueberarbeiten` (unten)
 
 ### Der Text
 
@@ -79,22 +77,11 @@ Satzanfänge, wenn du nicht weiterweißt:
 - **Absatz** | Zu Beginn … Im Text heißt es „…“ (Z. …). Das zeigt, dass …
 - **Schluss** | Die Hypothese hält (nicht), weil … Ich finde den Text …, weil …
 
-Tipp für den Start. Schreib zuerst nur einen Absatz und prüf ihn. Dann folgen Einleitung, weitere Absätze und Schluss. Schau auch, wie erzählt wird.
+Tipp für den Start: Schreib zuerst nur einen Absatz und prüf ihn. Dann folgen Einleitung, weitere Absätze und Schluss. Schau auch, wie erzählt wird.
+
+- Aufgabe `absatz-ueberarbeiten` (unten)
 
 - Aufgabe `eigene-interpretation` (unten)
-
-### Aufgabe absatz-ueberarbeiten
-
-- Aufgabe: Vor dem Abgeben prüfst du diesen Absatz: „Die Maus sah Mauern und war froh. Sie sagte, sie sei ‚glücklich‘ (Z. 3) gewesen.“ Was ändert die Überarbeitung?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Verben kommen ins Präsens, und es fehlt noch die Deutung. – „sah“ und „war“ stehen in der Vergangenheit, und kein Satz sagt, was das bedeutet.
-  - ✗ Nur das Zitat fällt weg, weil man Belege nur im Schluss nennt. – Belege gehören in den Hauptteil, zu jeder Deutung.
-  - ✗ Es ist nichts zu ändern, weil der Absatz mit dem Text übereinstimmt. – Er erzählt nur nach und steht in der Vergangenheit.
-  - ✗ Ein Basissatz muss an den Anfang dieses Absatzes. – Der Basissatz steht einmal in der Einleitung, nicht in jedem Absatz.
-- Lösung: Die Verben kommen ins Präsens, und es fehlt noch die Deutung.
-- Erklärung: Die Checkliste fragt nach Präsens und nach Beobachtung, Zitat und Deutung in jedem Absatz.
-- Link: [../?via=tutor#absatz-ueberarbeiten](../?via=tutor#absatz-ueberarbeiten)
 
 ### Aufgabe treppe-zelt
 
@@ -128,6 +115,19 @@ Tipp für den Start. Schreib zuerst nur einen Absatz und prüf ihn. Dann folgen 
   - Nr. 20: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“. - 1 Seit dem Umzug hatte Lena nichts mehr von Mira gehört. - 2 Am Abend saß sie auf ihrem Bett und tippte: „Wie ist die neue Schule?“ - 3 Sie las den Satz dreimal und löschte ihn wieder. - 4 Auf dem Regal stand noch das Foto von beiden im Zelt, ein wenig verstaubt. - 5 Lena wischte mit dem Ärmel darüber und stellte es etwas weiter nach vorn. - 6 Dann tippte sie: „Weißt du noch, unser Zelt?“ - 7 Unten rief ihre Mutter zum Essen. „Gleich!“, sagte Lena. - 8 Sie sah lange auf das kleine Wort „Senden“. - 9 Draußen wurde es dunkel, und das Licht vom Handy lag hell auf ihrem Gesicht. - 10 „Lena! Es wird kalt!“ - 11 Sie legte das Handy mit dem Bildschirm nach oben auf das Kissen - 12 und ging die Treppe hinunter, ohne die Nachricht zu löschen. - Was in Lena vorgeht, muss man aus ihrem Handeln selbst erschließen. - Der Erzähler sagt nicht, was Lena denkt oder fühlt, er zeigt vor allem, was sie tut. - „Sie sah lange auf das kleine Wort ‚Senden‘“ (Z. 8) - Lena wischt das Foto von sich und Mira ab und stellt es nach vorn. - Was Lena an Mira liegt, verraten nur ihre Handlungen. - Lena will ihr altes Foto endlich wieder sauber haben. - „stellte es etwas weiter nach vorn“ (Z. 5) - Die Freundschaft ist Lena noch wichtig. - „Unten rief ihre Mutter zum Essen“ (Z. 7) → Lösung: - Was in Lena vorgeht, muss man aus ihrem Handeln selbst erschließen. → Deutung - Der Erzähler sagt nicht, was Lena denkt oder fühlt, er zeigt vor allem, was sie tut. → Beobachtung - „Sie sah lange auf das kleine Wort ‚Senden‘“ (Z. 8) → Beleg - Lena wischt das Foto von sich und Mira ab und stellt es nach vorn. → Beobachtung - Was Lena an Mira liegt, verraten nur ihre Handlungen. → Hypothese - Lena will ihr altes Foto endlich wieder sauber haben. → passt nicht - „stellte es etwas weiter nach vorn“ (Z. 5) → Beleg - Die Freundschaft ist Lena noch wichtig. → Deutung - „Unten rief ihre Mutter zum Essen“ (Z. 7) → passt nicht - Die Freundschaft ist Lena noch wichtig. – Beleg: „stellte es etwas weiter nach vorn“ (Z. 5) - Was in Lena vorgeht, muss man aus ihrem Handeln selbst erschließen. – Beleg: „Sie sah lange auf das kleine Wort ‚Senden‘“ (Z. 8) / „stellte es etwas weiter nach vorn“ (Z. 5)
 - Hier stehen die Nummern 1 bis 20 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
+### Aufgabe absatz-ueberarbeiten
+
+- Aufgabe: Vor dem Abgeben prüfst du diesen Absatz: „Die Maus sah Mauern und war froh. Sie sagte, sie sei ‚glücklich‘ (Z. 3) gewesen.“ Was ändert die Überarbeitung?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Verben kommen ins Präsens, und es fehlt noch die Deutung. – „sah“ und „war“ stehen in der Vergangenheit, und kein Satz sagt, was das bedeutet.
+  - ✗ Nur das Zitat fällt weg, weil man Belege nur im Schluss nennt. – Belege gehören in den Hauptteil, zu jeder Deutung.
+  - ✗ Es ist nichts zu ändern, weil der Absatz mit dem Text übereinstimmt. – Er erzählt nur nach und steht in der Vergangenheit.
+  - ✗ Ein Basissatz muss an den Anfang dieses Absatzes. – Der Basissatz steht einmal in der Einleitung, nicht in jedem Absatz.
+- Lösung: Die Verben kommen ins Präsens, und es fehlt noch die Deutung.
+- Erklärung: Die Checkliste fragt nach Präsens und nach Beobachtung, Zitat und Deutung in jedem Absatz.
+- Link: [../?via=tutor#absatz-ueberarbeiten](../?via=tutor#absatz-ueberarbeiten)
+
 ### Aufgabe eigene-interpretation
 
 - Aufgabe: Ela hat „Unser Zelt“ auch gelesen und sagt: „Lena schickt die Nachricht nie. Die Freundschaft ist einfach vorbei.“ Schreib für die Lesemappe deine Interpretation mit Einleitung, Hauptteil (mindestens zwei Absätze) und Schluss. Geh im Schluss auf Elas Satz ein. Du darfst ihr auch teilweise zustimmen.
@@ -139,7 +139,7 @@ Tipp für den Start. Schreib zuerst nur einen Absatz und prüf ihn. Dann folgen 
   - P2 (Inhalt) Zwei Absätze mit Zitat, Zeile und Deutung: einer zum Tippen, Löschen oder Foto (Z. 2–6), einer sagt auch, wie erzählt wird. Quelle: [/interpretation/hauptteil/#absatz](../../../interpretation/hauptteil/#absatz)
   - P3 (Inhalt) Zu Ela: Am Ende legt Lena das Handy mit dem Bildschirm nach oben hin und löscht nicht (Z. 11–12). Ob sie sendet, sagt der Text nicht. Quelle: [/interpretation/hauptteil/#absatz](../../../interpretation/hauptteil/#absatz)
   - P4 (Inhalt) Mein Schluss sagt, ob meine Hypothese hält, und wie ich den Text finde. Der ganze Text steht im Präsens. Quelle: [/interpretation/aufbau/#bauplan](../../../interpretation/aufbau/#bauplan)
-- Musterantwort: Das ist **ein** Beispiel. Andere Deutungen sind auch richtig, wenn Zeilen sie tragen. **Einleitung:** In der Erzählung „Unser Zelt“ (2026) von Timo Falk geht es um Lena, die ihrer weggezogenen Freundin Mira schreiben möchte. Die Erzählung zeigt, wie viel Mut der erste Schritt nach einer Trennung kosten kann. **Hauptteil, Absatz 1:** Zu Beginn tippt Lena eine Frage an Mira. Sie liest den Satz „dreimal“ und löscht ihn wieder (Z. 3). Das zeigt, dass ihr der erste Schritt schwerfällt. **Hauptteil, Absatz 2:** Lena wischt das Foto ab und stellt es „etwas weiter nach vorn“ (Z. 5). Damit holt sie die alte Nähe hervor, und deshalb wagt sie einen zweiten Versuch. **Schluss:** Die Hypothese hält, denn Lena geht „ohne die Nachricht zu löschen“ (Z. 12). Ela meint, Lena schickt sie nie. Das steht so nicht da: Das Handy liegt „mit dem Bildschirm nach oben“ (Z. 11), sie kann jederzeit zurückkommen. Ich finde das offene Ende gelungen, weil ich selbst überlegen muss, was Lena tut. Vertretbar ist auch: Die Freundschaft ist schon fern, und Lena hält an etwas fest. Dafür kannst du Zeile 1 und das verstaubte Foto in Zeile 4 belegen.
+- Musterantwort: Das ist **ein** Beispiel. Andere Deutungen sind auch richtig, wenn Zeilen sie tragen. **Einleitung:** In der Erzählung „Unser Zelt“ (2026) von Timo Falk geht es um Lena, die ihrer weggezogenen Freundin Mira schreiben möchte. Die Erzählung zeigt, wie viel Mut der erste Schritt nach einer Trennung kosten kann. **Hauptteil, Absatz 1:** Zu Beginn tippt Lena eine Frage an Mira. Sie liest den Satz „dreimal“ und löscht ihn wieder (Z. 3). Das zeigt, dass ihr der erste Schritt schwerfällt. **Hauptteil, Absatz 2:** Lena wischt das Foto ab und stellt es „etwas weiter nach vorn“ (Z. 5). Damit holt sie die alte Nähe hervor, und deshalb wagt sie einen zweiten Versuch. Der Erzähler sagt nie, was Lena fühlt. Er zeigt nur, was sie tut: „Sie sah lange auf das kleine Wort ‚Senden‘“ (Z. 8). Ihr Zögern muss ich selbst erschließen. **Schluss:** Die Hypothese hält, denn Lena geht „ohne die Nachricht zu löschen“ (Z. 12). Ela meint, Lena schickt sie nie. Das steht so nicht da: Das Handy liegt „mit dem Bildschirm nach oben“ (Z. 11), sie kann jederzeit zurückkommen. Ich finde das offene Ende gelungen, weil ich selbst überlegen muss, was Lena tut. Vertretbar ist auch: Die Freundschaft ist schon fern, und Lena hält an etwas fest. Dafür kannst du Zeile 1 und das verstaubte Foto in Zeile 4 belegen.
 - Tipp der App: Lies die letzten beiden Zeilen. Was tut Lena mit der Nachricht, und was tut sie nicht?
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-interpretation](../?via=tutor#eigene-interpretation)
