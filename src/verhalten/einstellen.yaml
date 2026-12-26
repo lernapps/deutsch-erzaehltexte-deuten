@@ -6,37 +6,35 @@ scope: |
   Die Erzähler-Kamera hat den Regler Erzählverhalten mit den Stufen auktorial, personal und neutral und den Regler
   Erzählform mit Ich und Er/Sie. Das Signal im Text entscheidet.
 blocks:
+  - type: text
+    text: |
+      Du kennst jetzt drei Arten zu erzählen. In einer echten Geschichte steht aber nirgends dabei, welche es ist. Wenn
+      dir eine Nachricht oder eine Story seltsam nah oder seltsam kühl vorkommt, willst du zeigen können, woran das
+      liegt. Dafür suchst du hier in Szenen nach dem Satz, der es verrät.
   - type: section
     id: kamera
-    title: Die Kamera bekommt einen Regler
+    title: Ein Lachen hinter der Tür
     blocks:
-      - type: text
-        text: |
-          Stell dir die Erzählstimme als Kamera vor. Sie gehört zum Text. Wer die Geschichte geschrieben hat, steht draußen.
-      - type: table
-        caption: Wo die Kamera beim Erzählverhalten steht
-        header: [Erzählverhalten, Bild zum Merken]
-        rows:
-          - [auktorial, "Die Kamera schwebt über allem. Sie sieht auch, was kommt, und hat eine Sprecherstimme."]
-          - [
-              personal,
-              "Die Kamera sitzt auf der Schulter einer Figur. Sie weiß nur, was diese wahrnimmt, denkt und fühlt.",
-            ]
-          - [neutral, "Die Kamera steht auf einem Stativ. Sie nimmt Bild und Ton auf und schweigt."]
       - type: single-choice
         id: schulter-oder-stativ
-        text: "Wohin gehört die Kamera? „Pia stand vor der Tür des Musikraums. Ob die anderen schon alle drinnen waren? Von innen klang ein Lachen, und Pia war sicher, dass es ihr galt.“"
+        text: "„Pia stand vor der Tür des Musikraums. Ob die anderen schon alle drinnen waren? Von innen klang ein Lachen, und Pia war sicher, dass es ihr galt.“ Lacht da wirklich jemand über Pia?"
         options:
-          - text: Sie schwebt über allem, denn sie weiß genau, was hinter der geschlossenen Tür geschieht.
+          - text: Ja, denn die Erzählstimme weiß, was hinter der geschlossenen Tür geschieht.
             correct: false
             info: Von drinnen kommt nur ein Lachen an, und das hört auch Pia. Was dort geschieht, erfährst du nicht.
-          - text: Sie sitzt auf Pias Schulter, denn du erfährst nur, was Pia hört und vermutet.
+          - text: Das weißt du nicht, denn du erfährst nur, was Pia hört und was sie vermutet.
             correct: true
             info: Die Frage und die Vermutung sind Pias Gedanken. Mehr als sie weißt du nicht.
-          - text: Sie steht auf einem Stativ, denn sie zeigt nur, wie Pia vor der Tür steht und wartet.
+          - text: Nein, denn die Stimme zeigt nur, wie Pia vor der Tür steht und wartet.
             correct: false
-            info: Eine Kamera auf dem Stativ könnte Pias Frage und ihre Vermutung nicht aufnehmen.
+            info: Eine Stimme, die nur von außen zeigt, könnte Pias Frage und ihre Vermutung nicht wissen.
         explanation: Entscheidend ist, wessen Wissen und wessen Gedanken der Text zeigt.
+      - type: text
+        text: |
+          Du kannst dir die Erzählstimme wie eine Kamera vorstellen. Bei Pia sitzt sie auf ihrer Schulter: Sie hört das
+          Lachen und kennt Pias Sorge, aber durch die Tür kommt sie nicht. Eine auktoriale Kamera schwebt darüber und
+          könnte schon sagen, warum drinnen gelacht wird. Eine neutrale steht auf einem Stativ vor der Tür und nimmt nur
+          Bild und Ton auf. Die Kamera gehört zum Text. Wer die Geschichte geschrieben hat, steht draußen.
   - type: section
     id: einstellen
     title: Erst ein Regler, dann zwei
