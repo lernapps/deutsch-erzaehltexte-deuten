@@ -49,18 +49,18 @@ dieses Gefühl macht.
 
 ### Verschieb die Kamera
 
-Lina hat gebacken, und der Kuchen ist in der Mitte eingesunken. Stell von **personal** auf **auktorial** und
-lies noch einmal: Hast du noch dasselbe Gefühl für Lina? Stell dann auf **neutral**. Unterstrichen sind die
+Hanna hat gebacken, und der Kuchen ist in der Mitte eingesunken. Stell von **personal** auf **auktorial** und
+lies noch einmal: Hast du noch dasselbe Gefühl für Hanna? Stell dann auf **neutral**. Unterstrichen sind die
 Wörter, die gegenüber der Fassung davor neu sind.
 
 Interaktiv: Die Szene „Der Kuchen“ in drei Fassungen. Personal: „Hoffentlich merkte keiner, dass die Mitte eingesunken war!“ Auktorial: „Backen, das sei schon verraten, gehörte nicht zu ihren Stärken.“ Neutral: „In der Mitte war er eingesunken.“
 
 ### Was sich mit der Kamera ändert
 
-Lina hofft, dass keiner den Kuchen bemerkt. Solange du personal in ihrem Kopf bist, hoffst du mit, und weil du
+Hanna hofft, dass keiner den Kuchen bemerkt. Solange du personal in ihrem Kopf bist, hoffst du mit, und weil du
 nicht mehr weißt als sie, kannst du dich auch mit ihr irren. Sagt dir eine auktoriale Stimme, dass Backen nicht
 ihre Stärke war, lehnst du dich zurück: Du hast den Überblick und hältst etwas Abstand. Und neutral erklärt dir
-niemand etwas. Du siehst nur den eingesunkenen Kuchen und musst selbst schließen, wie es Lina geht. Das sind
+niemand etwas. Du siehst nur den eingesunkenen Kuchen und musst selbst schließen, wie es Hanna geht. Das sind
 häufige Wirkungen, keine festen: Ob sie eintreten, zeigt die einzelne Stelle.
 
 **Merke: Frag bei der Wirkung, was du weißt und was die Figur weiß.**

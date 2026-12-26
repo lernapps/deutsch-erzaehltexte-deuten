@@ -49,7 +49,7 @@ du Stellen, auf die du zeigen kannst. Sonst bleibt es bei „finde ich halt“.
 
 ### Der Text
 
-Franz Kafka schrieb diese sehr kurze Geschichte 1920. Man nennt sie auch eine [Parabel](https://de.wikipedia.org/wiki/Kleine_Fabel), eine kurze Geschichte, die für etwas anderes steht. Lies sie zweimal. Eine Maus, eine Katze, neun Zeilen. Und doch streiten Menschen bis heute darüber, was sie bedeutet. Wenn du willst, markiere Stellen, die dir
+Franz Kafka schrieb diese sehr kurze Geschichte 1920. Eine kurze, lehrhafte Erzählung, die an einem Beispiel etwas Allgemeines zeigt, heißt [Parabel](https://www.dwds.de/wb/Parabel). So kann man auch diese lesen. Lies sie zweimal. Eine Maus, eine Katze, neun Zeilen. Und doch streiten Menschen bis heute darüber, was sie bedeutet. Wenn du willst, markiere Stellen, die dir
 auffallen. Das ist nur für dich und wird nicht geprüft.
 
 Interaktiv: „Ach“, sagte die Maus, „die Welt wird enger mit jedem Tag. Zuerst war sie so breit, dass ich Angst hatte, ich lief weiter und war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah, aber diese langen Mauern eilen so schnell aufeinander zu, dass ich schon im letzten Zimmer bin, und dort im Winkel steht die Falle, in die ich laufe.“ – „Du musst nur die Laufrichtung ändern“, sagte die Katze und fraß sie.

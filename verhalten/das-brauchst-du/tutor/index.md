@@ -58,12 +58,12 @@ sagt die Form allein noch nicht. Genau darum geht es auf den nächsten Seiten.
 
 ### Aufgabe rede-ich
 
-- Aufgabe: „Ich komme gleich“, rief Ben und suchte weiter nach seinem Schlüssel. In welcher Erzählform steht der Satz?
+- Aufgabe: „Ich komme gleich“, rief Leon und suchte weiter nach seinem Schlüssel. In welcher Erzählform steht der Satz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ich-Form, denn das erste Wort in den Anführungszeichen heißt ganz deutlich „Ich“. – Dieses „Ich“ steht in wörtlicher Rede. Es gehört zu dem, was Ben ruft.
-  - ✓ Er-/Sie-Form, denn außerhalb der Anführungszeichen wird von Ben erzählt. – Außerhalb der wörtlichen Rede heißt die Figur „Ben“.
-  - ✗ Ich-Form, denn Ben spricht in diesem Satz über sich selbst und darüber, was er tut. – Figuren sprechen oft über sich selbst. Für die Erzählform zählt nur, was außerhalb der Rede steht.
-- Lösung: Er-/Sie-Form, denn außerhalb der Anführungszeichen wird von Ben erzählt.
+  - ✗ Ich-Form, denn das erste Wort in den Anführungszeichen heißt ganz deutlich „Ich“. – Dieses „Ich“ steht in wörtlicher Rede. Es gehört zu dem, was Leon ruft.
+  - ✓ Er-/Sie-Form, denn außerhalb der Anführungszeichen wird von Leon erzählt. – Außerhalb der wörtlichen Rede heißt die Figur „Leon“.
+  - ✗ Ich-Form, denn Leon spricht in diesem Satz über sich selbst und darüber, was er tut. – Figuren sprechen oft über sich selbst. Für die Erzählform zählt nur, was außerhalb der Rede steht.
+- Lösung: Er-/Sie-Form, denn außerhalb der Anführungszeichen wird von Leon erzählt.
 - Erklärung: Für die Erzählform zählen nur die Sätze außerhalb der wörtlichen Rede.
 - Link: [../?via=tutor#rede-ich](../?via=tutor#rede-ich)

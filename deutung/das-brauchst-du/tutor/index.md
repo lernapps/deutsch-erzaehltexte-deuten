@@ -49,20 +49,20 @@ Wiederholung, wie du eine Figur mit Belegen beschreibst.
 ist es genauso, und in diesem Kapitel lernst du, darauf eine gute Antwort zu geben. Den Anfang kennst du vom
 Beschreiben einer Figur.
 
-Du **beobachtest**, was die Figur tut: Ole gießt die Blumen der Nachbarin, obwohl niemand ihn darum bittet. Du
-zeigst den **Beleg**, also die Stelle mit Zitat und Zeile: „Ole holte die Kanne, ohne dass jemand etwas sagte“
-(Z. 4). Und du **deutest**, welche Eigenschaft dahintersteckt: Ole ist hilfsbereit.
+Du **beobachtest**, was die Figur tut: Karl gießt die Blumen der Nachbarin, obwohl niemand ihn darum bittet. Du
+zeigst den **Beleg**, also die Stelle mit Zitat und Zeile: „Karl holte die Kanne, ohne dass jemand etwas sagte“
+(Z. 4). Und du **deutest**, welche Eigenschaft dahintersteckt: Karl ist hilfsbereit.
 
 - Aufgabe `figur-beleg` (unten)
 
 ### Aufgabe figur-beleg
 
-- Aufgabe: Im Text über Ole steht: „Ole schob die Brille hoch und zählte die Münzen noch einmal“ (Z. 8). Welche Eigenschaft belegt diese Stelle?
+- Aufgabe: Im Text über Karl steht: „Karl schob die Brille hoch und zählte die Münzen noch einmal“ (Z. 8). Welche Eigenschaft belegt diese Stelle?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ole ist gründlich. – Er zählt ein zweites Mal. Das stützt „gründlich“.
-  - ✗ Ole ist geizig. – Dass er zählt, sagt nicht, dass er nichts abgeben will.
-  - ✗ Ole ist misstrauisch. – Nirgends steht, dass er jemandem nicht glaubt. Er prüft nur seine eigene Zählung.
-- Lösung: Ole ist gründlich.
+  - ✓ Karl ist gründlich. – Er zählt ein zweites Mal. Das stützt „gründlich“.
+  - ✗ Karl ist geizig. – Dass er zählt, sagt nicht, dass er nichts abgeben will.
+  - ✗ Karl ist misstrauisch. – Nirgends steht, dass er jemandem nicht glaubt. Er prüft nur seine eigene Zählung.
+- Lösung: Karl ist gründlich.
 - Erklärung: Die Eigenschaft muss zu dem passen, was die Stelle zeigt, hier das Nachzählen.
 - Link: [../?via=tutor#figur-beleg](../?via=tutor#figur-beleg)
