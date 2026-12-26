@@ -7,40 +7,17 @@ scope: |
   (eine gemeinsame literarische Richtung), Leben (Angaben zur Autorin oder zum Autor). Ort und Zeit einer Geschichte
   stehen nur fest, wenn der Text sie nennt.
 blocks:
-  - type: section
-    id: prinzip
-    title: Eine Säule neben der Treppe
-    blocks:
-      - type: text
-        text: |
-          Ich kann einen Erzähltext mit seiner **Entstehungszeit** und mit dem **Leben** seiner Autorin oder seines Autors
-          in Beziehung setzen.
-
-          Neben die Belege aus dem Text kommt Wissen von außen, der **Kontext**. Er hilft dir zu verstehen, warum eine
-          Stelle so wirkt.
-      - type: table
-        caption: Welche Arten von Kontext gibt es?
-        header: [Art, Frage]
-        rows:
-          - ["**Entstehungszeit**", "Wann und unter welchen Umständen entstand der Text?"]
-          - ["**Epoche**", "Welche Art zu schreiben hatten damals mehrere gemeinsam?"]
-          - ["**Leben**", "Was weiß man über die Autorin oder den Autor?"]
-      - type: definition
-        term: Kontext
-        explanation: Wissen von außen zum Text, etwa zur Entstehungszeit, zur Epoche oder zum Leben. Er kann eine Deutung stützen, ersetzt aber keinen Beleg.
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Der Autor war im Krieg, also war auch der Erzähler im Krieg.“ Der **Erzähler** gehört zum Text, die
-              **Autorin** oder der **Autor** lebt in unserer Welt.
+  - type: text
+    text: |
+      Bisher zählte nur, was im Text steht. Manche Stellen versteht man aber erst, wenn man weiß, woher ein Text kommt.
+      So ist es auch, wenn ein alter Mensch sagt: „Wir hatten damals nichts.“ Was das heißt, verstehst du erst, wenn du
+      weißt, von welcher Zeit die Rede ist.
   - type: section
     id: text
     title: Die Geschichte
     blocks:
       - type: text
-        text: Lies zuerst die Geschichte, ohne Wissen über den Autor. Borchert setzt bei wörtlicher Rede keine Anführungszeichen.
+        text: Ein Junge hält tagelang an einer Ruine Wache. Lies zuerst die Geschichte, ohne Wissen über den Autor. Borchert setzt bei wörtlicher Rede keine Anführungszeichen.
       - type: vue-component
         id: ratten-lesen
         component: TextReader
@@ -53,6 +30,36 @@ blocks:
             - { id: beleg, name: Beleg }
             - { id: beobachtung, name: Beobachtung }
         nojs: { file: nachts-schlafen-die-ratten-doch, as: markdown }
+      - type: single-choice
+        id: offene-frage
+        text: Welche Frage kann die Geschichte allein nicht beantworten?
+        options:
+          - text: Warum Jürgen an der Ruine Wache hält.
+            correct: false
+            info: Das sagt Jürgen dem Mann. Sein Bruder liegt unter den Mauern (Z. 71–72), und er fürchtet die Ratten.
+          - text: Welcher Krieg so viele Häuser zerstört hat.
+            correct: true
+            info: Der Text spricht von einer Bombe (Z. 73–74), nennt aber weder Krieg noch Jahr. Das weiß man nur von außen.
+          - text: Was der fremde Mann in seinem Korb trägt.
+            correct: false
+            info: Das steht im Text, am Ende heißt es „Kaninchenfutter war da drin“.
+        explanation: Manches versteht man erst richtig mit Wissen, das nicht im Text steht.
+  - type: section
+    id: prinzip
+    title: Wissen, das neben dem Text steht
+    blocks:
+      - type: text
+        text: |
+          Die Geschichte erzählt von einer Bombe und einer Ruine, aber nicht, in welchem Jahr. Wer sie 1947 las, musste
+          das nicht fragen. Du heute schon. Solches Wissen von außen heißt **Kontext**. Es kann zeigen, **wann** und unter
+          welchen Umständen ein Text entstand (Entstehungszeit), was damals **viele** Texte gemeinsam hatten (Epoche), oder
+          was man über die **Autorin oder den Autor** weiß (Leben). Vorsicht beim letzten: Ein Autor kann im Krieg gewesen
+          sein, ohne dass eine seiner Figuren es war.
+
+          **Merke: Frag bei jeder Angabe, ob sie von der Zeit, von vielen Texten oder von einer Person spricht.**
+      - type: definition
+        term: Kontext
+        explanation: Wissen von außen zum Text, etwa zur Entstehungszeit, zur Epoche oder zum Leben. Er kann eine Deutung stützen, ersetzt aber keinen Beleg.
   - type: section
     id: wissen
     title: Was man von außen weiß
@@ -67,14 +74,14 @@ blocks:
           ([LeMO, Biografie Wolfgang Borchert](https://www.hdg.de/lemo/biografie/wolfgang-borchert),
           [Wikipedia, Wolfgang Borchert](https://de.wikipedia.org/wiki/Wolfgang_Borchert))
 
-          Hamburg war seit 1943 durch Luftangriffe stark zerstört
-          ([Wikipedia, Operation Gomorrha](https://de.wikipedia.org/wiki/Operation_Gomorrha)).
-
           **Entstehungszeit:** Die Geschichte entstand im Januar 1947 und erschien im selben Jahr in dem Buch „An diesem
           Dienstag“ ([Wikipedia, Nachts schlafen die Ratten doch](https://de.wikipedia.org/wiki/Nachts_schlafen_die_Ratten_doch)).
           Viele Menschen lebten damals in Trümmern. Der Hunger war groß, Wohnungen und Dinge des täglichen Bedarfs
           fehlten, und der Krieg hatte Familien auseinandergerissen
           ([LeMO, Alltag nach 1945](https://www.hdg.de/lemo/kapitel/nachkriegsjahre/alltag)).
+
+          Hamburg war seit 1943 durch Luftangriffe stark zerstört
+          ([Wikipedia, Operation Gomorrha](https://de.wikipedia.org/wiki/Operation_Gomorrha)).
 
           **Epoche:** Die Geschichte gilt als bekanntes Beispiel der Trümmerliteratur, wie auch Texte von Böll
           ([Wikipedia, Trümmerliteratur](https://de.wikipedia.org/wiki/Tr%C3%BCmmerliteratur)).

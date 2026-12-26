@@ -7,13 +7,20 @@ scope: |
   Vorauswissen erzeugen, personal lässt miterleben, neutral lässt die Leser selbst schließen. Eine Beobachtung zum
   Erzählverhalten nennt das Signal und die Zeile und unterscheidet Form und Verhalten.
 blocks:
+  - type: text
+    text: |
+      Du kannst das Erzählverhalten am Text erkennen. Aber wozu ist das gut? Wenn du selbst eine Geschichte schreibst,
+      entscheidest du damit, ob deine Leser mitzittern, lächeln oder rätseln. Und wenn du eine liest, merkst du, wie sie
+      dieses Gefühl macht.
   - type: section
     id: verschieben
     title: Verschieb die Kamera
     blocks:
       - type: text
         text: |
-          Die Szene „Der Kuchen“ startet personal. Stell auf **auktorial** und lies noch einmal. Was weißt du jetzt, was Lina nicht wissen kann? Stell dann auf **neutral**: Was fehlt dir nun? Unterstrichen sind die Wörter, die gegenüber der Fassung davor neu sind.
+          Lina hat gebacken, und der Kuchen ist in der Mitte eingesunken. Stell von **personal** auf **auktorial** und
+          lies noch einmal: Hast du noch dasselbe Gefühl für Lina? Stell dann auf **neutral**. Unterstrichen sind die
+          Wörter, die gegenüber der Fassung davor neu sind.
       - type: vue-component
         component: ErzaehlerKameraAnzeige
         props:
@@ -26,21 +33,17 @@ blocks:
           Die Szene „Der Kuchen“ in drei Fassungen. Personal: „Hoffentlich merkte keiner, dass die Mitte eingesunken war!“ Auktorial: „Backen, das sei schon verraten, gehörte nicht zu ihren Stärken.“ Neutral: „In der Mitte war er eingesunken.“
   - type: section
     id: wirkung
-    title: Die Wirkung
+    title: Was sich mit der Kamera ändert
     blocks:
-      - type: table
-        caption: Was ein Erzählverhalten oft bewirkt
-        header: [Erzählverhalten, Wirkung]
-        rows:
-          - [
-              auktorial,
-              "Du hast den Überblick und hältst etwas Abstand. Vorauswissen und Kommentare lenken, wie du alles verstehst.",
-            ]
-          - [personal, "Du erlebst mit der Figur mit. Weil du nicht mehr weißt als sie, kannst du dich mit ihr irren."]
-          - [
-              neutral,
-              "Niemand erklärt dir etwas. Du musst aus Verhalten und Rede selbst schließen, was in den Figuren vorgeht.",
-            ]
+      - type: text
+        text: |
+          Lina hofft, dass keiner den Kuchen bemerkt. Solange du personal in ihrem Kopf bist, hoffst du mit, und weil du
+          nicht mehr weißt als sie, kannst du dich auch mit ihr irren. Sagt dir eine auktoriale Stimme, dass Backen nicht
+          ihre Stärke war, lehnst du dich zurück: Du hast den Überblick und hältst etwas Abstand. Und neutral erklärt dir
+          niemand etwas. Du siehst nur den eingesunkenen Kuchen und musst selbst schließen, wie es Lina geht. Das sind
+          häufige Wirkungen, keine festen: Ob sie eintreten, zeigt die einzelne Stelle.
+
+          **Merke: Frag bei der Wirkung, was du weißt und was die Figur weiß.**
       - type: single-choice
         id: welche-wirkung
         text: "Du sollst früh wissen, dass ein Ausflug schiefgehen wird, während die Figur noch fröhlich packt. Welche Wahl passt?"
@@ -94,15 +97,10 @@ blocks:
     blocks:
       - type: text
         text: |
-          Wenn du später einen Text deutest, beginnst du mit **Beobachtungen**: Was steht da, und wie wird erzählt? Eine gute Beobachtung zum Erzählverhalten nennt das Verhalten, das **Signal** und die **Zeile**. Sie urteilt noch nicht und erzählt nicht nur nach.
-      - type: example
-        title: Ein Beispiel
-        blocks:
-          - type: text
-            text: |
-              Text, Zeile 1: „Milo zählte das Geld noch einmal.“ Zeile 2: „Ob es wirklich reichte?“
-
-              Beobachtung: „Der Erzähler verhält sich personal, denn in Zeile 2 steht Milos Frage: ‚Ob es wirklich reichte?‘“
+          Wenn du später einen Text deutest, beginnst du mit **Beobachtungen**: Was steht da, und wie wird erzählt? Damit
+          man deine Beobachtung nachprüfen kann, zeigst du gleich den **Beleg**: das Signal mit Zeile. Steht in Zeile 2
+          „Ob es wirklich reichte?“, schreibst du: „Der Erzähler verhält sich personal, denn in Zeile 2 steht Milos Frage:
+          ‚Ob es wirklich reichte?‘“ Geurteilt oder nur nacherzählt wird dabei nicht.
       - type: single-choice
         id: gute-beobachtung
         text: "Text, Zeile 1: „Alma band die Schuhe zu.“ Zeile 2: „Heute musste sie es einfach schaffen.“ Welcher Satz ist eine gute Beobachtung zum Erzählverhalten?"
@@ -127,40 +125,37 @@ blocks:
       - type: open-task
         id: wirkung-beschreiben
         task: |
-          Vergleiche die beiden Fassungen. Beschreibe in zwei bis drei Sätzen, was sich an der **Wirkung** ändert, wenn die Kamera von personal zu auktorial wechselt. Schreib danach **eine Beobachtung** zum Erzählverhalten in Fassung B, mit Zeile.
+          Deine Freundin Leyla schreibt eine Geschichte für die Schülerzeitung und schickt dir zwei Anfänge. Ihre Nachricht:
+          „Die Leser sollen bis zum Schluss mit Jule mitzittern. Welchen Anfang soll ich nehmen? Beide sind in der Er-Form,
+          also ist es doch egal, oder?“ Antworte ihr in vier bis fünf Sätzen: Welchen Anfang, warum, und was macht der
+          andere mit dem Zittern?
         material:
           - type: table
-            caption: "Fassung A: Jede Zahl ist eine Zeile"
+            caption: "Anfang A: Jede Zahl ist eine Zeile"
             header: [Zeile, Wortlaut]
             rows:
               - ["1", "Jule klopfte an die Tür des Nachbarn."]
               - ["2", "Hoffentlich war er nicht wütend wegen der Scheibe!"]
               - ["3", "Schritte kamen näher, und Jules Mund wurde trocken."]
           - type: table
-            caption: "Fassung B: Jede Zahl ist eine Zeile"
+            caption: "Anfang B: Jede Zahl ist eine Zeile"
             header: [Zeile, Wortlaut]
             rows:
               - ["1", "Jule klopfte an die Tür des Nachbarn."]
               - ["2", "Dass er über die Scheibe nur lachen würde, ahnte sie nicht."]
               - ["3", "So ist es oft: Vor der Tür ist die Angst am größten."]
         points:
-          - {
-              text: "Du sagst, was die Leser in Fassung B wissen, was Jule nicht weiß.",
-              source: /verhalten/wirkung/#wirkung,
-            }
-          - {
-              text: "Du beschreibst, wie sich das Miterleben und die Spannung ändern.",
-              source: /verhalten/wirkung/#wirkung,
-            }
-          - {
-              text: "Deine Beobachtung nennt das Verhalten, ein Signal und die Zeile.",
-              source: /verhalten/wirkung/#beobachtung,
-            }
-          - { text: "Du schreibst ganze Sätze und begründest mit „weil“ oder „denn“.", kind: form }
+          - text: "Ich rate zu A: In Zeile 2 steht Jules Sorge, und die Leser wissen nicht mehr als sie (personal)."
+            source: /verhalten/wirkung/#wirkung
+          - text: "B verrät in Zeile 2, dass der Nachbar lachen wird. Wer das weiß, zittert kaum noch mit."
+            source: /verhalten/wirkung/#wirkung
+          - text: "In Zeile 3 von B kommentiert die Stimme („So ist es oft“): Das schafft Abstand, sie ist auktorial."
+            source: /verhalten/drei-arten/#regel
+          - text: "Es ist nicht egal: Beide Anfänge haben die Er-Form, aber ein verschiedenes Erzählverhalten."
+            source: /verhalten/drei-arten/#regel
         solution: |
-          Zum Beispiel: „In Fassung A bange ich mit Jule, weil ich nur ihre Sorge kenne. In Fassung B weiß ich schon, dass der Nachbar lachen wird. Deshalb bin ich weniger angespannt und schaue mit etwas Abstand auf ihre Angst.“
-
-          Beobachtung: „Der Erzähler verhält sich in Fassung B auktorial, denn in Zeile 2 weiß er, was Jule noch nicht ahnt.“
-
-          Auch ein Kommentar aus Zeile 3 ist ein gutes Signal. Andere Formulierungen der Wirkung passen ebenfalls, wenn du sie begründest.
-        hint: Frag dich zuerst, ob du beim Lesen von Fassung B noch Angst um Jule hast.
+          „Nimm Anfang A. In Zeile 2 steht Jules Sorge, und deine Leser wissen nicht mehr als sie, also bangen sie mit. In B
+          verrätst du schon in Zeile 2, dass der Nachbar lachen wird, dann ist die Spannung weg. Außerdem kommentiert die
+          Stimme in Zeile 3 und hält die Leser auf Abstand. Egal ist es also nicht: Beide stehen in der Er-Form, aber A ist
+          personal und B auktorial.“
+        hint: Frag dich bei jedem Anfang, ob du beim Lesen noch Angst um Jule hast.

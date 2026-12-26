@@ -8,14 +8,48 @@ scope: |
   Punkt steht nach der Klammer. Weglassungen zeigt […], eigene Änderungen stehen in eckigen Klammern. Das Zitat passt
   grammatisch in den Satz.
 blocks:
+  - type: text
+    text: |
+      Du weißt, welche Teile dein Text hat. Am längsten ist der Hauptteil, und dort passiert leicht etwas, das du aus
+      Gesprächen kennst: Jemand erzählt den ganzen Film nach, und du weißt immer noch nicht, was die Person davon hält.
+  - type: section
+    id: einstieg
+    title: Vier Sätze zur Maus
+    blocks:
+      - type: vue-component
+        id: fabel-nachlesen
+        component: TextNachlesen
+        props:
+          titel: Die „Kleine Fabel“ zum Nachlesen aufklappen
+          text: { file: kleine-fabel }
+          credit: { file: kleine-fabel, as: credit }
+        nojs: { file: kleine-fabel, as: markdown }
+      - type: single-choice
+        id: nur-nacherzaehlt
+        text: Welcher Satz über die „Kleine Fabel“ erzählt nur nach?
+        options:
+          - text: Die Enge, die die Maus spürt, steht für ein Leben ohne Wahl.
+            correct: false
+            info: Von „Wahl“ steht nichts da.
+          - text: Der Rat der Katze kommt zu spät und wirkt deshalb wie Spott.
+            correct: false
+            info: Wie der Rat wirkt, steht nicht da.
+          - text: Die Maus ist im letzten Zimmer, und in der Ecke steht die Falle.
+            correct: true
+            info: Das gibt nur die Zeilen 6 und 7 wieder.
+          - text: Die Falle zeigt, dass der Weg der Maus kein gutes Ende haben kann.
+            correct: false
+            info: Hier steht, was die Falle bedeutet.
+        explanation: Nacherzählen wiederholt, was passiert. Deuten sagt, was es bedeutet.
   - type: section
     id: absatz
     title: Ein Absatz mit drei Stufen
     blocks:
       - type: text
         text: |
-          Du kennst die Stufen aus der Deutungstreppe. Im Hauptteil wird aus jeder Kette ein Absatz: Ich kann in meinem
-          Absatz **deuten** statt nur nachzuerzählen.
+          Der gefundene Satz sagt nur, was in den Zeilen 6 und 7 steht, mit etwas anderen Worten. Er gibt wieder, was passiert. Ein Absatz
+          deutet erst, wenn nach der Stelle auch gesagt wird, was sie bedeutet. Die Stufen aus der Deutungstreppe geben
+          dir die Reihenfolge:
       - type: table
         caption: Ein Absatz zur „Kleinen Fabel“, Satz für Satz
         header: [Stufe, Satz im Absatz]
@@ -23,24 +57,15 @@ blocks:
           - ["**Beobachtung**", "Die Maus ist froh, als sie Mauern sieht."]
           - [
               "**Beleg**",
-              "Sie berichtet: „[Ich] war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah“ (Z. 3–4).",
+              "Sie sagt, sie sei „glücklich“ gewesen, als sie „rechts und links in der Ferne Mauern sah“ (Z. 3–4).",
             ]
           - ["**Deutung**", "Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht."]
       - type: definition
         term: Nacherzählung
         explanation: Wiedergabe dessen, was in einem Text passiert. Sie sagt nicht, was es bedeutet.
-      - type: example
-        title: Nacherzählen oder deuten?
-        blocks:
-          - type: text
-            text: |
-              **Nacherzählt:** „Die Maus sieht Mauern, läuft weiter und landet im letzten Zimmer.“ Alles steht so im
-              Text. Der Satz sagt nicht, was es bedeutet.
-
-              **Gedeutet:** „Die Mauern, die der Maus zuerst Halt geben, engen sie am Ende ein.“ Der Satz geht über die
-              Ereignisse hinaus und bleibt am Text.
-
-              **Probe:** Frag bei jedem Satz: Steht das so da, oder sage ich, was es bedeutet?
+      - type: text
+        text: |
+          **Merke: Frag bei jedem Satz: Steht das so da, oder sage ich, was es bedeutet?**
   - type: section
     id: zuordnen
     title: Sätze zuordnen
@@ -71,23 +96,6 @@ blocks:
                 answer:
                   { "d3": beobachtung, "b2": beobachtung, "b4": beobachtung, "e3": beleg, "d4": deutung, "e4": beleg },
               }
-      - type: single-choice
-        id: nur-nacherzaehlt
-        text: Welcher Satz über die „Kleine Fabel“ erzählt nur nach?
-        options:
-          - text: Die Enge, die die Maus spürt, steht für ein Leben ohne Wahl.
-            correct: false
-            info: Von „Wahl“ steht nichts da.
-          - text: Der Rat der Katze kommt zu spät und wirkt deshalb wie Spott.
-            correct: false
-            info: Wie der Rat wirkt, steht nicht da.
-          - text: Die Maus ist im letzten Zimmer, und in der Ecke steht die Falle.
-            correct: true
-            info: Das gibt nur die Zeilen 6 und 7 wieder.
-          - text: Die Falle zeigt, dass der Weg der Maus kein gutes Ende haben kann.
-            correct: false
-            info: Hier steht, was die Falle bedeutet.
-        explanation: Nacherzählen wiederholt, was passiert. Deuten sagt, was es bedeutet.
       - type: multiple-choice
         id: absatz-deutet
         text: Welche Sätze können in einem Absatz die Deutung sein? Wähle alle aus.
@@ -101,6 +109,9 @@ blocks:
           - text: Die Maus sagt, die Welt werde jeden Tag enger.
             correct: false
             info: Das gibt nur Zeile 1 wieder.
+          - text: Am Ende zeigt sich, dass die Katze die Maus frisst.
+            correct: false
+            info: Das klingt nach einem Ergebnis, gibt aber nur Zeile 9 wieder.
           - text: Die Mauern sind für die Maus zuerst Schutz und dann Gefahr.
             correct: true
             info: Er sagt, was die Mauern bedeuten.
@@ -110,7 +121,7 @@ blocks:
     title: Zitate einbauen
     blocks:
       - type: text
-        text: Ein Zitat soll in deinen Satz passen und genau stimmen. Diese Regeln helfen.
+        text: Im Absatz oben steht ein Zitat. Damit man dir glaubt, muss es genau stimmen und trotzdem in deinen Satz passen.
       - type: definition
         term: Zitat
         explanation: Eine Stelle im Wortlaut des Textes, in Anführungszeichen und mit Zeilenangabe.
@@ -128,7 +139,7 @@ blocks:
             ]
           - [
               "**Weglassen** zeigst du mit […], den Sinn änderst du nicht",
-              "Die Katze rät: „Du musst […] die Laufrichtung ändern“ (Z. 8).",
+              "Die Maus freut sich über „rechts und links […] Mauern“ (Z. 4).",
             ]
           - [
               "**Eigene Änderung** an Wort oder Wortform in [eckigen Klammern]",
@@ -164,9 +175,9 @@ blocks:
           - text: "Die Maus sagt: „die […] wird“ (Z. 1)."
             correct: false
             info: So bleibt kein Sinn übrig.
-          - text: "Die Maus sagt: „die Welt wird enger“ mit jedem Tag (Z. 1)."
+          - text: "Die Maus sagt: „die Welt wird […] jedem Tag“ (Z. 1)."
             correct: false
-            info: „Mit jedem Tag“ gehört mit ins Zitat.
+            info: Die Lücke ist markiert, aber ohne „enger mit“ ergibt das Zitat keinen Sinn mehr.
         explanation: Lücken zeigt […], der Sinn bleibt.
       - type: single-choice
         id: zitat-grammatik
@@ -189,16 +200,16 @@ blocks:
         id: zitat-aenderung
         text: "In Zeile 2 sagt die Maus: „dass ich Angst hatte“. Du schreibst über die Maus. Welcher Satz ändert „ich“ richtig?"
         options:
-          - text: "Die Welt war so breit, „dass sie Angst hatte“ (Z. 2)."
+          - text: "Die Maus berichtet, die Welt sei so breit gewesen, „dass sie Angst hatte“ (Z. 2)."
             correct: false
             info: Deine Änderung ist nicht markiert.
-          - text: "Die Welt war so breit, „dass (sie) Angst hatte“ (Z. 2)."
+          - text: "Die Maus berichtet, die Welt sei so breit gewesen, „dass (sie) Angst hatte“ (Z. 2)."
             correct: false
             info: Runde Klammern zeigen keine Änderung.
-          - text: "Die Welt war so breit, „dass […] Angst hatte“ (Z. 2)."
+          - text: "Die Maus berichtet, die Welt sei so breit gewesen, „dass […] Angst hatte“ (Z. 2)."
             correct: false
             info: Jetzt fehlt, wer Angst hatte.
-          - text: "Die Welt war so breit, „dass [sie] Angst hatte“ (Z. 2)."
+          - text: "Die Maus berichtet, die Welt sei so breit gewesen, „dass [sie] Angst hatte“ (Z. 2)."
             correct: true
             info: "Du zeigst: Das Wort hast du eingesetzt."
         explanation: Eigene Änderungen stehen in eckigen Klammern.

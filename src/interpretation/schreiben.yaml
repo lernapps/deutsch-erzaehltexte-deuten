@@ -11,20 +11,24 @@ scope: |
   Deutungen sind vertretbar, wenn sie belegt sind. Auch die Erzählweise ist eine Beobachtung: Der Erzähler sagt
   nicht, was Lena denkt oder fühlt.
 blocks:
+  - type: text
+    text: |
+      Jetzt kommt alles zusammen. Eure Klasse legt eine Lesemappe an, und dein Text über „Unser Zelt“ soll hinein. Wer
+      die Geschichte gelesen hat, aber sie anders sieht als du, soll verstehen, wie du darauf kommst.
   - type: section
     id: weg
     title: Vom Plan zum Text
     blocks:
       - type: text
         text: |
-          Ich kann zu einem kurzen Erzähltext eine **Interpretation** mit Einleitung, Hauptteil und Schluss schreiben.
-          Plane zuerst: Jede Kette deiner Treppe wird ein Absatz. Deine Hypothese kommt in die Einleitung.
+          Ein Text auf einmal zu schreiben ist schwer. Plane zuerst: Jede Kette deiner Treppe wird ein Absatz, und deine
+          Hypothese kommt in die Einleitung.
       - type: vue-component
         id: fahrplan-anzeige
         component: SchreibfahrplanAnzeige
         props:
           auftrag:
-            anlass: Du deutest die Erzählung „Unser Zelt“ für deine Klasse.
+            anlass: Deine Deutung von „Unser Zelt“ kommt in die Lesemappe eurer Klasse.
             adressat: Mitschülerinnen und Mitschüler, die den Text gelesen haben
             schreibform: Interpretation
           texte:
@@ -48,23 +52,6 @@ blocks:
         nojs: |
           Vier Stationen: Ziel und Adressat, Plan (die Deutungstreppe), Schreiben, Überarbeiten. Beim Überarbeiten hilft
           die Checkliste unter der Aufgabe.
-      - type: single-choice
-        id: absatz-ueberarbeiten
-        text: "Vor dem Abgeben prüfst du diesen Absatz: „Die Maus sah Mauern und war froh. Sie sagte, sie sei ‚glücklich‘ (Z. 3) gewesen.“ Was ändert die Überarbeitung?"
-        options:
-          - text: Die Verben kommen ins Präsens, und es fehlt noch die Deutung.
-            correct: true
-            info: "„sah“ und „war“ stehen in der Vergangenheit, und kein Satz sagt, was das bedeutet."
-          - text: Nur das Zitat fällt weg, weil man Belege nur im Schluss nennt.
-            correct: false
-            info: Belege gehören in den Hauptteil, zu jeder Deutung.
-          - text: Es ist nichts zu ändern, weil der Absatz mit dem Text übereinstimmt.
-            correct: false
-            info: Er erzählt nur nach und steht in der Vergangenheit.
-          - text: Ein Basissatz muss an den Anfang dieses Absatzes.
-            correct: false
-            info: Der Basissatz steht einmal in der Einleitung, nicht in jedem Absatz.
-        explanation: "Die Checkliste fragt nach Präsens und nach Beobachtung, Zitat und Deutung in jedem Absatz."
   - type: section
     id: text
     title: Der Text
@@ -189,43 +176,62 @@ blocks:
           - ["**Absatz**", "Zu Beginn … Im Text heißt es „…“ (Z. …). Das zeigt, dass …"]
           - ["**Schluss**", "Die Hypothese hält (nicht), weil … Ich finde den Text …, weil …"]
       - type: text
-        text: Tipp für den Start. Schreib zuerst nur einen Absatz und prüf ihn. Dann folgen Einleitung, weitere Absätze und Schluss. Schau auch, wie erzählt wird.
+        text: "Tipp für den Start: Schreib zuerst nur einen Absatz und prüf ihn. Dann folgen Einleitung, weitere Absätze und Schluss. Schau auch, wie erzählt wird."
+      - type: single-choice
+        id: absatz-ueberarbeiten
+        text: "Vor dem Abgeben prüfst du diesen Absatz: „Die Maus sah Mauern und war froh. Sie sagte, sie sei ‚glücklich‘ (Z. 3) gewesen.“ Was ändert die Überarbeitung?"
+        options:
+          - text: Die Verben kommen ins Präsens, und es fehlt noch die Deutung.
+            correct: true
+            info: "„sah“ und „war“ stehen in der Vergangenheit, und kein Satz sagt, was das bedeutet."
+          - text: Nur das Zitat fällt weg, weil man Belege nur im Schluss nennt.
+            correct: false
+            info: Belege gehören in den Hauptteil, zu jeder Deutung.
+          - text: Es ist nichts zu ändern, weil der Absatz mit dem Text übereinstimmt.
+            correct: false
+            info: Er erzählt nur nach und steht in der Vergangenheit.
+          - text: Ein Basissatz muss an den Anfang dieses Absatzes.
+            correct: false
+            info: Der Basissatz steht einmal in der Einleitung, nicht in jedem Absatz.
+        explanation: "Die Checkliste fragt nach Präsens und nach Beobachtung, Zitat und Deutung in jedem Absatz."
       - type: open-task
         id: eigene-interpretation
         task: |
-          Schreib eine Interpretation zu „Unser Zelt“ mit Einleitung, Hauptteil (mindestens zwei Absätze, gern auch einer zur Erzählweise) und Schluss. Prüfe sie
-          danach mit der Checkliste.
+          Ela hat „Unser Zelt“ auch gelesen und sagt: „Lena schickt die Nachricht nie. Die Freundschaft ist einfach
+          vorbei.“ Schreib für die Lesemappe deine Interpretation mit Einleitung, Hauptteil (mindestens zwei Absätze) und
+          Schluss. Geh im Schluss auf Elas Satz ein. Du darfst ihr auch teilweise zustimmen.
+        material:
+          - type: text
+            text: |
+              [Zur Geschichte „Unser Zelt“ weiter oben](/interpretation/schreiben/#text)
         points:
-          - text: Mein Basissatz nennt Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema.
+          - text: "Einleitung mit „Unser Zelt“, Timo Falk, Erzählung, 2026, dem Thema (Kontakt zu Mira nach dem Umzug) und meiner Hypothese."
             source: /interpretation/aufbau/#bauplan
-          - text: In der Einleitung steht meine Deutungshypothese.
-            source: /interpretation/aufbau/#bauplan
-          - text: Jeder Absatz im Hauptteil hat Beobachtung, wortgetreues Zitat mit Zeile und Deutung.
+          - text: "Zwei Absätze mit Zitat, Zeile und Deutung: einer zum Tippen, Löschen oder Foto (Z. 2–6), einer sagt auch, wie erzählt wird."
             source: /interpretation/hauptteil/#absatz
-          - text: Mein Text steht im Präsens.
-            source: /interpretation/aufbau/#bauplan
-          - text: Mein Schluss prüft die Hypothese und bewertet den Text.
+          - text: "Zu Ela: Am Ende legt Lena das Handy mit dem Bildschirm nach oben hin und löscht nicht (Z. 11–12). Ob sie sendet, sagt der Text nicht."
+            source: /interpretation/hauptteil/#absatz
+          - text: "Mein Schluss sagt, ob meine Hypothese hält, und wie ich den Text finde. Der ganze Text steht im Präsens."
             source: /interpretation/aufbau/#bauplan
         solution: |
-          Das ist **ein** Beispiel. Andere Deutungen sind auch richtig, wenn sie belegt sind.
+          Das ist **ein** Beispiel. Andere Deutungen sind auch richtig, wenn Zeilen sie tragen.
 
           **Einleitung:** In der Erzählung „Unser Zelt“ (2026) von Timo Falk geht es um Lena, die ihrer weggezogenen
           Freundin Mira schreiben möchte. Die Erzählung zeigt, wie viel Mut der erste Schritt nach einer Trennung kosten
           kann.
 
           **Hauptteil, Absatz 1:** Zu Beginn tippt Lena eine Frage an Mira. Sie liest den Satz „dreimal“ und löscht ihn
-          wieder (Z. 3). Das zeigt, dass ihr der erste Schritt schwerfällt, vielleicht weil sie nicht weiß, wie Mira
-          antwortet.
+          wieder (Z. 3). Das zeigt, dass ihr der erste Schritt schwerfällt.
 
           **Hauptteil, Absatz 2:** Lena wischt das Foto ab und stellt es „etwas weiter nach vorn“ (Z. 5). Damit holt sie
-          die alte Nähe hervor. Deshalb wagt sie einen zweiten Versuch.
+          die alte Nähe hervor, und deshalb wagt sie einen zweiten Versuch. Der Erzähler sagt nie, was Lena fühlt.
+          Er zeigt nur, was sie tut: „Sie sah lange auf das kleine Wort ‚Senden‘“ (Z. 8). Ihr Zögern muss ich selbst
+          erschließen.
 
-          **Hauptteil, Absatz 3:** Der Erzähler erzählt überwiegend neutral. Er sagt nicht, was Lena denkt, sondern zeigt, was sie tut: „Sie sah lange
-          auf das kleine Wort ‚Senden‘“ (Z. 8). Was in ihr vorgeht, muss man selbst erschließen. So wird das Zögern
-          spürbar.
+          **Schluss:** Die Hypothese hält, denn Lena geht „ohne die Nachricht zu löschen“ (Z. 12). Ela meint, Lena
+          schickt sie nie. Das steht so nicht da: Das Handy liegt „mit dem Bildschirm nach oben“ (Z. 11), sie kann jederzeit
+          zurückkommen. Ich finde das offene Ende gelungen, weil ich selbst überlegen muss, was Lena tut.
 
-          **Schluss:** Die Hypothese hält, denn Lena geht „ohne die Nachricht zu löschen“ (Z. 12), schickt sie aber
-          auch nicht sofort ab. Ich finde das offene Ende gelungen, weil ich selbst überlegen muss, was Lena tut.
-
-          Vertretbar ist auch: Die Freundschaft ist schon fern, und Lena hält an etwas fest, das vorbei ist. Dafür
-          kannst du Zeile 1 und das verstaubte Foto in Zeile 4 belegen.
+          Vertretbar ist auch: Die Freundschaft ist schon fern, und Lena hält an etwas fest. Dafür kannst du Zeile 1 und
+          das verstaubte Foto in Zeile 4 belegen.
+        hint: Lies die letzten beiden Zeilen. Was tut Lena mit der Nachricht, und was tut sie nicht?

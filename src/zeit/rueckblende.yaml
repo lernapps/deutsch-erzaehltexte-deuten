@@ -7,30 +7,42 @@ scope: |
   Plusquamperfekt) und Vorausdeutung (etwas Späteres wird angekündigt, oft mit „würde“ oder „sollte“). Eine Figur, die
   über Vergangenheit oder Zukunft redet, ist noch kein Zeitsprung des Erzählens.
 blocks:
+  - type: text
+    text: |
+      Bisher ging es darum, wie schnell eine Geschichte erzählt. Sie kann aber auch die Reihenfolge ändern, so wie du,
+      wenn du „Ach ja, vorher hatte ich …“ dazwischenschiebst. Wenn du solche Sprünge erkennst, verlierst du den Faden
+      nicht und kannst fragen, warum gerade hier etwas nachgeholt wird.
+  - type: section
+    id: einstieg
+    title: Was war zuerst?
+    blocks:
+      - type: ordering
+        id: schluessel-reihe
+        text: "So steht es im Text: „Mira schloss die Tür auf. Am Morgen hatte sie den Schlüssel im Topf versteckt. Sie trat in den Flur.“ Bringe die Ereignisse in die Reihenfolge, in der sie geschehen sind."
+        items:
+          - Mira versteckt den Schlüssel.
+          - Mira schließt die Tür auf.
+          - Mira tritt in den Flur.
+        explanation: Der Satz in der Mitte erzählt etwas, das vorher geschah.
   - type: section
     id: prinzip
     title: Außer der Reihe
     blocks:
       - type: text
-        text: "Nach dieser Seite kannst du sagen: **Ich kann erkennen, wo ein Text zurück- oder vorausspringt.**"
-      - type: table
-        caption: In welcher Reihenfolge geschieht es, und in welcher wird erzählt?
-        header: [Erzählt als, Satz, Geschehen als]
-        rows:
-          - ["1.", "Mira schloss die Tür auf.", "2."]
-          - ["2.", "Am Morgen hatte sie den Schlüssel im Topf versteckt.", "1."]
-          - ["3.", "Sie trat in den Flur.", "3."]
+        text: |
+          Der zweite Satz steht an zweiter Stelle, geschehen ist er aber zuerst. Die Stimme springt kurz zurück und holt
+          etwas nach. „hatte … versteckt“ (Plusquamperfekt) zeigt dir den Sprung. Auch ein Wort wie „damals“ kann das.
+          Genauso kann die Stimme nach vorn schauen: „Noch ahnte sie nicht …“ oder „Er sollte es bereuen“.
       - type: definition
         term: Rückblende
-        explanation: Der Text springt zurück und holt Früheres nach, oft im Plusquamperfekt („Sie hatte … versteckt“).
+        explanation: Die Erzählstimme springt zurück und holt Früheres nach.
       - type: definition
         term: Vorausdeutung
-        explanation: Der Text weist auf Späteres hin, zum Beispiel „Noch ahnte sie nicht …“ oder „Er sollte es bereuen“.
-      - type: note
-        title: Figuren dürfen reden
-        blocks:
-          - type: text
-            text: "„Morgen fahre ich weg“, sagte Ali. Das ist **kein** Zeitsprung: Die Erzählstimme bleibt im Jetzt, nur die Figur spricht über später."
+        explanation: Die Erzählstimme weist auf Späteres hin.
+      - type: text
+        text: |
+          Entscheidend ist, wer springt. Sagt eine Figur „Morgen fahre ich weg“, bleibt die Erzählstimme im Jetzt. Das
+          ist **kein** Zeitsprung.
       - type: single-choice
         id: rueckblende-finden
         text: "Drei Sätze: (1) „Mira schloss die Tür auf.“ (2) … (3) „Sie trat in den dunklen Flur.“ Welcher Satz macht an der Stelle von (2) eine Rückblende daraus?"

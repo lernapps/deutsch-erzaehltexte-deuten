@@ -6,23 +6,11 @@ scope: |
   Eine Deutung braucht eine Textstelle. Das Leben der Autorin oder des Autors allein belegt nichts. Der Erzähler ist
   nicht der Autor. Gegensätzliche Deutungen sind vertretbar, wenn Text und Begründung sie tragen.
 blocks:
-  - type: section
-    id: prinzip
-    title: Text oder nur Leben?
-    blocks:
-      - type: text
-        text: |
-          Ich kann prüfen, ob eine Deutung am Text hängt oder nur am Leben des Autors.
-
-          Die Probe ist einfach: Denke dir den Namen der Autorin oder des Autors weg. Findest du dann noch eine Zeile für
-          deine Deutung? Wenn ja, hängt sie am Text. Wenn nein, weißt du es nur von außen.
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Borchert war krank, also ist auch der Mann mit dem Korb krank.“ Das Leben des Autors sagt nichts über eine
-              Figur, die der Autor erfunden hat.
+  - type: text
+    text: |
+      Du weißt, welcher Kontext zu einer Stelle passt. Eine Falle bleibt: Die Geschichte über den Autor ist so spannend,
+      dass man sie in den Text hineinliest. Wer etwa über einen neuen Mitschüler nur ein Gerücht kennt, sieht in allem,
+      was er tut, das Gerücht. Damit dir das beim Lesen auffällt, prüfst du jede Begründung an einer Zeile.
   - type: section
     id: text
     title: Die Geschichte
@@ -35,6 +23,36 @@ blocks:
           text: { file: nachts-schlafen-die-ratten-doch }
           credit: { file: nachts-schlafen-die-ratten-doch, as: credit }
         nojs: { file: nachts-schlafen-die-ratten-doch, as: markdown }
+  - type: section
+    id: einstieg
+    title: Drei Begründungen
+    blocks:
+      - type: single-choice
+        id: welche-begruendung
+        text: "In „Nachts schlafen die Ratten doch“ spricht ein Mann mit einem Korb den wachenden Jürgen an. Drei Leute begründen die Deutung „Der Mann will Jürgen Hoffnung geben“. Welche Begründung würdest du gelten lassen?"
+        options:
+          - text: Borchert war 1945 selbst schwer krank und wusste, wie sehr ein Mensch Hoffnung braucht.
+            correct: false
+            info: Das ist eine Angabe über den Autor. Sie sagt nichts über den Mann in der Geschichte.
+          - text: Der Mann setzt den Korb ab und wischt das Messer an seinem Hosenboden hin und her (Z. 22–23).
+            correct: false
+            info: Die Zeile steht im Text, hat aber mit Hoffnung für Jürgen nichts zu tun.
+          - text: Der Mann verspricht, Jürgen abzuholen und vielleicht ein Kaninchen mitzubringen (Z. 90–92).
+            correct: true
+            info: Das steht im Text, und das Versprechen zeigt, dass er Jürgen etwas in Aussicht stellt.
+        explanation: Die Begründung nennt eine Stelle und sagt, was sie mit der Deutung zu tun hat.
+  - type: section
+    id: prinzip
+    title: Text oder nur Leben?
+    blocks:
+      - type: text
+        text: |
+          Die Begründung mit Borcherts Krankheit sagt etwas über Borchert und nichts über den Mann in der Geschichte. Sie klingt überzeugend,
+          weil sie von einem echten Menschen erzählt. Ein Mann, den Borchert erfunden hat, kann aber ganz gesund sein. Du
+          merkst den Unterschied, wenn du dir den Namen des Autors wegdenkst: Bleibt dann noch eine Zeile für deine
+          Deutung, hängt sie am Text. Bleibt keine, kennst du sie nur von außen.
+
+          **Merke: Eine Deutung braucht eine Zeile, auch wenn die Geschichte über den Autor noch so passt.**
   - type: section
     id: uebung
     title: Übung
@@ -54,20 +72,6 @@ blocks:
         examples:
           accepted: [{ seed: 1, answer: { n3: nichts, a3: aussen, x2: text, a1: aussen, n2: nichts, x3: text } }]
           rejected: [{ seed: 1, answer: { n3: aussen, a3: aussen, x2: text, a1: aussen, n2: nichts, x3: text } }]
-      - type: single-choice
-        id: welche-begruendung
-        text: "In Borcherts „Nachts schlafen die Ratten doch“ wacht der neunjährige Jürgen an einer Ruine, und ein Mann mit einem Korb spricht ihn an. Deutung: „Der Mann will Jürgen Hoffnung geben.“ Welche Begründung hängt am Text?"
-        options:
-          - text: Borchert war 1945 selbst schwer krank und wusste, wie sehr ein Mensch Hoffnung braucht.
-            correct: false
-            info: Das ist eine Angabe über den Autor. Sie sagt nichts über den Mann in der Geschichte.
-          - text: Der Mann setzt den Korb ab und wischt das Messer an seinem Hosenboden hin und her (Z. 22–23).
-            correct: false
-            info: Die Zeile steht im Text, hat aber mit Hoffnung für Jürgen nichts zu tun.
-          - text: Der Mann verspricht, Jürgen abzuholen und vielleicht ein Kaninchen mitzubringen (Z. 90–92).
-            correct: true
-            info: Das steht im Text, und das Versprechen zeigt, dass er Jürgen etwas in Aussicht stellt.
-        explanation: Die Begründung nennt eine Stelle und sagt, was sie mit der Deutung zu tun hat.
       - type: multiple-choice
         id: wache
         text: "Der Mann sagt „Nachts schlafen die Ratten doch“ (Z. 84). Welche Deutungen lassen sich am Text belegen? Wähle alle aus."
@@ -87,35 +91,44 @@ blocks:
         explanation: Mehrere Deutungen können am selben Satz hängen. Jede braucht Zeilen, die zu ihr passen.
   - type: section
     id: eigene
-    title: Deine Begründung
+    title: Rückmeldung für Finja
     blocks:
       - type: open-task
         id: ratten-hypothese
         task: |
-          Formuliere **deine** Hypothese zur Geschichte „Nachts schlafen die Ratten doch“ in einem Satz. Stütze sie mit
-          einem Textbeleg mit Zeile und mit einer Kontextangabe. Sag in einem Satz, was der Kontext zu deiner Deutung
-          beiträgt.
+          Finja übt ein Referat über „Nachts schlafen die Ratten doch“ und schickt dir diesen Satz: „Borchert war schwer
+          krank und saß im Gefängnis. Deshalb zeigt die Geschichte, dass es keine Hoffnung mehr gibt.“ Gib Finja in vier bis
+          sechs Sätzen Rückmeldung: Was trägt die Begründung nicht, welche Stellen sollte Finja beachten, was könnte ein
+          Kontext erklären, und wie würdest du die Deutung formulieren?
+        material:
+          - type: table
+            caption: "Stellen aus der Geschichte: Die Zahlen sind die Zeilen"
+            header: [Zeile, Wortlaut]
+            rows:
+              - ["3", "Die Schuttwüste döste."]
+              - ["90–92", "… wenn es dunkel wird, hole ich dich ab. Vielleicht kann ich eins mitbringen."]
+              - ["95–97", "Ich weiß nicht, sagte er leise …, wenn sie wirklich nachts schlafen."]
+              - ["104–105", "Ich gehe dann mit dir nach Hause, weißt du?"]
+              - ["108", "Ich warte bestimmt."]
         points:
-          - { text: Deine Hypothese gilt für die ganze Geschichte., source: /deutung/treppe/#prinzip }
-          - text: "Dein Textbeleg ist ein wörtliches Zitat mit Zeile, und du sagst, warum er deine Hypothese stützt."
+          - text: "Dass Borchert krank war, belegt nichts über Jürgen oder den Mann. Dafür braucht Finja Zeilen."
             source: /kontext/text-zuerst/#prinzip
-          - {
-              text: "Du sagst, was die Kontextangabe an deiner Textstelle erklärt. Sie ersetzt den Beleg nicht.",
-              source: /kontext/stuetzen/#prinzip,
-            }
-          - {
-              text: "Du verwechselst den Erzähler oder die Figuren nicht mit dem Autor.",
-              source: /kontext/aussen/#prinzip,
-            }
+          - text: "Finja muss erklären, was mit dem Angebot ist: Der Mann will Jürgen abholen und mit ihm heimgehen (Z. 90–92, 104–105), Jürgen wartet „bestimmt“ (Z. 108)."
+            source: /kontext/text-zuerst/#uebung
+          - text: "Der Kontext kann eine Stelle erklären, zum Beispiel: Nach 1945 lagen viele Städte in Trümmern (zur „Schuttwüste“, Z. 3). Er ersetzt die Zeile nicht."
+            source: /kontext/stuetzen/#prinzip
+          - text: "Mein Vorschlag für die Deutung nennt eine Zeile. Wie viel Hoffnung ich sehe, ist offen, solange der Text es trägt."
+            source: /deutung/treppe/#prinzip
         solution: |
-          Zwei Beispiele. Beide sind vertretbar, und deine Deutung darf ganz anders sein.
+          Zwei Antworten, beide vertretbar.
 
-          **A:** „Die Geschichte zeigt, wie ein Fremder einem Kind wieder etwas Hoffnung gibt.“ Beleg: „Nachts schlafen
-          die Ratten doch“ (Z. 84), weil er Jürgen erlaubt, die Wache zu unterbrechen. Kontext: Nach dem Krieg lebten viele
-          in Trümmern (Entstehungszeit). Das macht verständlich, warum ein Versprechen so viel bedeutet.
+          **A:** „Dass Borchert krank war, sagt nichts über Jürgen. Im Text bietet der Mann an, Jürgen abzuholen und mit ihm
+          heimzugehen (Z. 90–92 und 104–105), und Jürgen sagt ‚Ich warte bestimmt‘ (Z. 108). Die ‚Schuttwüste‘ (Z. 3) passt
+          zu den Trümmern nach 1945, sie erklärt aber nicht das Ende. Ich würde sagen: Ein Fremder gibt einem Kind wieder
+          etwas, worauf es warten kann, denn Jürgen sagt ‚Ich warte bestimmt‘ (Z. 108).“
 
-          **B:** „Die Geschichte zeigt, dass Trost in einer zerstörten Welt nur mit einer Ausrede möglich ist.“ Beleg:
-          „wenn sie wirklich nachts schlafen“ (Z. 96–97), weil Jürgen noch zweifelt. Kontext: Die Geschichte gehört zur
-          Trümmerliteratur (Epoche), die oft ohne Schmuck von zerstörten Städten erzählt. Das passt dazu, dass nichts
-          gut ausgemalt wird.
-        hint: Suche zuerst eine Stelle, die dich bewegt. Frage dann, was man über die Zeit oder die Epoche dazu wissen kann.
+          **B:** „Borcherts Leben reicht als Grund nicht. Wenn du wenig Hoffnung siehst, zeig Zeilen: Jürgen zweifelt, ‚wenn
+          sie wirklich nachts schlafen‘ (Z. 96–97). Trotzdem musst du erklären, dass der Mann ihn abholen und mit ihm heimgehen will (Z. 90–92, 104–105) und Jürgen warten will (Z. 108). Dass
+          damals viele Städte in Trümmern lagen, macht die ‚Schuttwüste‘ (Z. 3) verständlich. Ich würde sagen: Trost gibt es
+          hier nur vorsichtig, weil Jürgen noch zweifelt (Z. 96–97).“
+        hint: Lies ab der Zeile 90, was nach dem Satz über die Ratten noch geschieht.

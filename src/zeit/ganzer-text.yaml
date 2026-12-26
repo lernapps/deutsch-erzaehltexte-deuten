@@ -7,17 +7,20 @@ scope: |
   Wirkung gibt es keine einzige richtige Antwort; jede Vermutung braucht eine Textstelle. Dehnung kann eine Stelle
   wichtig oder spannend machen.
 blocks:
+  - type: text
+    text: |
+      Du kennst die drei Tempos und die Sprünge. Einzeln sagen sie noch wenig. Spannend wird es, wenn eine ganze
+      Geschichte sie nutzt: Ein Sprung vom Turm dauert zwei Sekunden, das Üben davor einen ganzen Sommer. Die
+      Geschichte verteilt den Platz genau umgekehrt. Sagt dir jemand, eine Stelle sei langweilig, weil „nichts passiert“,
+      kannst du danach zeigen, wozu sie da ist.
   - type: section
     id: text
     title: Der Text
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du sagen: **Ich kann in einer Geschichte zeigen, wie sie mit der Zeit umgeht, und
-          vermuten, wozu.**
-
-          Lies die Geschichte einmal ganz. Markiere dann die Stellen, nach denen der Auftrag fragt. Mit „Neue Aufgabe“
-          kommt der nächste Auftrag zum selben Text.
+          Lies die Geschichte einmal ganz. Such dabei: Wo braucht sie viele Sätze, wo nur einen? Markiere dann die
+          Stellen, nach denen der Auftrag fragt. Mit „Neue Aufgabe“ kommt der nächste Auftrag zum selben Text.
       - type: vue-component
         id: sprung-markieren
         component: MarkingExercise
@@ -26,7 +29,7 @@ blocks:
           credit: { file: zeit-der-sprung, as: credit }
           numberEvery: 1
           tasks:
-            - task: "Markiere den ganzen Abschnitt, in dem der Sprung gedehnt erzählt wird: alle Sätze nach „Sie sprang.“ bis kurz vor dem Eintauchen."
+            - task: Markiere den ganzen Abschnitt, in dem die Zeit gedehnt wird.
               category: Zeitdehnung
               share: 0.12
               passages:
@@ -98,24 +101,43 @@ blocks:
     id: vermutung
     title: Wozu das Tempo?
     blocks:
+      - type: text
+        text: |
+          Den Sommer mit all dem Üben erledigt die Geschichte in zwei Sätzen, den Augenblick in der Luft zieht sie in die
+          Länge. Gedehnt wird oft, was für die Figur gerade zählt: Du bekommst Zeit, ihre Wahrnehmungen und Gedanken
+          mitzuerleben. Gerafft wird oft, was man nur wissen muss. Ob das hier so ist, zeigt nur der Text.
       - type: open-task
         id: tempo-wirkung
         task: |
-          Such die Stelle, an der die Geschichte am langsamsten erzählt. **Vermute**, warum sie das gerade dort tut. Nenne
-          mindestens ein Zitat mit Zeile und sage in zwei bis vier Sätzen, was dieses Tempo bei dir bewirkt.
+          Dein Mitschüler Mats hat die Geschichte „Der Sprung“ gelesen und schreibt dir: „Die Stelle in der Luft ist
+          langweilig. Da passiert fünf Sätze lang nichts. Z. 8–12 kann man streichen.“ Antworte ihm in drei bis fünf
+          Sätzen: Was würde beim Streichen verloren gehen? Zeig es ihm an den Zeilen, nenne das Tempo beim Namen und
+          vergleiche damit, wie die Geschichte den Sommer davor erzählt. Du darfst ihm auch in einem Punkt
+          recht geben.
+        material:
+          - type: table
+            caption: "Die Zeilen, um die es geht"
+            header: [Zeile, Wortlaut]
+            rows:
+              - ["7", "Sie sprang."]
+              - ["8", "Ihre Zehen lösten sich von der Kante, eine nach der anderen."]
+              - ["9", "Sie sah das Wasser, blau und glatt wie ein Teller."]
+              - ["10", "Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte."]
+              - ["11", "Eine Mücke schien neben ihr in der Luft stillzustehen."]
+              - ["12", "Und noch immer war sie nicht auf der Höhe des Fünfers."]
+              - ["13", "Dann schlug das Wasser über ihr zusammen."]
         points:
-          - {
-              text: "Du nennst das Tempo beim Namen (Zeitdehnung) und vergleichst beide Zeiten.",
-              source: /zeit/tempo/#prinzip,
-            }
-          - { text: "Du belegst deine Vermutung mit einem Zitat und der Zeile.", source: /zeit/ganzer-text/#text }
-          - {
-              text: "Deine Vermutung sagt, wozu die Stelle so erzählt wird, und erzählt nicht nur nach.",
-              source: /zeit/ganzer-text/#vermutung,
-            }
-          - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
+          - text: "Außen passiert wenig, aber in Lina viel: In Z. 10 denkt sie an Kai, Mama und das Eis, in Z. 11 scheint die Mücke stillzustehen."
+            source: /zeit/ganzer-text/#vermutung
+          - text: "Es ist Zeitdehnung: Der Fall dauert einen Augenblick, die Geschichte braucht dafür fünf Sätze."
+            source: /zeit/tempo/#prinzip
+          - text: "Zum Vergleich Z. 4–5: Einen ganzen Sommer rafft die Geschichte in zwei Sätze. Viel Platz bekommt der Sprung selbst."
+            source: /zeit/ganzer-text/#vermutung
+          - text: "Ohne Z. 8–12 käme nach „Sie sprang.“ gleich das Wasser (Z. 13). Dann erlebt man nicht mit, wie lang der Augenblick für sie ist."
+            source: /zeit/ganzer-text/#vermutung
         solution: |
-          Eine mögliche Vermutung: In den Zeilen 8 bis 12 dehnt der Text den Sprung, weil er der Höhepunkt ist. Linas
-          Gedanken („an Kai, an Mama, an das Eis“, Z. 10) brauchen viel Erzählzeit, obwohl kaum Zeit vergeht. So fühlt man
-          mit, wie lang dieser Augenblick für sie ist. Andere Vermutungen sind auch möglich, wenn eine Stelle sie stützt.
-        hint: Frag dich, was Lina in den gedehnten Zeilen wahrnimmt und denkt.
+          „Mats, außen passiert wirklich nicht viel, sie fällt ja nur. Aber in Lina passiert viel: Sie denkt an Kai, an Mama
+          und an das Eis (Z. 10), und die Mücke scheint stillzustehen (Z. 11). Das ist Zeitdehnung: Die Geschichte dehnt den Augenblick auf fünf
+          Sätze, den ganzen Sommer davor erzählt sie in zwei (Z. 4–5). Streichst du Z. 8–12, folgt auf ‚Sie sprang.‘ sofort
+          das Wasser, und du erlebst nicht mit, wie lang dieser Moment für sie ist.“
+        hint: Frag dich, was du aus Z. 8–12 über Lina erfährst, das sonst nirgends steht.

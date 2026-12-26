@@ -8,16 +8,13 @@ scope: |
 blocks:
   - type: text
     text: |
-      Kannst du das schon? Ich kann eine literarische Figur mit Belegen aus dem Text charakterisieren.
+      „Die ist voll egoistisch.“ Sagst du so etwas über jemanden, kommt sofort: „Woran siehst du das?“ Bei Geschichten
+      ist es genauso, und in diesem Kapitel lernst du, darauf eine gute Antwort zu geben. Den Anfang kennst du vom
+      Beschreiben einer Figur.
 
-      Dabei sind es drei Schritte: Du **beobachtest**, was die Figur tut oder sagt. Du zeigst den **Beleg**, also die Stelle mit Zitat und Zeile. Du **deutest**, welche Eigenschaft dahintersteckt. Auf diesen drei Schritten baut die Deutungstreppe auf der nächsten Seite auf.
-  - type: table
-    caption: Ein Beispiel aus einer erfundenen Geschichte über Ole
-    header: [Schritt, Beispiel]
-    rows:
-      - [Beobachtung, "Ole gießt die Blumen der Nachbarin, obwohl niemand ihn darum bittet."]
-      - [Beleg, "„Ole holte die Kanne, ohne dass jemand etwas sagte“ (Z. 4)"]
-      - [Deutung, Ole ist hilfsbereit.]
+      Du **beobachtest**, was die Figur tut: Ole gießt die Blumen der Nachbarin, obwohl niemand ihn darum bittet. Du
+      zeigst den **Beleg**, also die Stelle mit Zitat und Zeile: „Ole holte die Kanne, ohne dass jemand etwas sagte“
+      (Z. 4). Und du **deutest**, welche Eigenschaft dahintersteckt: Ole ist hilfsbereit.
   - type: single-choice
     id: figur-beleg
     text: "Im Text über Ole steht: „Ole schob die Brille hoch und zählte die Münzen noch einmal“ (Z. 8). Welche Eigenschaft belegt diese Stelle?"
@@ -28,7 +25,7 @@ blocks:
       - text: Ole ist geizig.
         correct: false
         info: Dass er zählt, sagt nicht, dass er nichts abgeben will.
-      - text: Ole ist kurzsichtig.
+      - text: Ole ist misstrauisch.
         correct: false
-        info: Kurzsichtig ist keine Charaktereigenschaft, und das Nachzählen belegt es nicht.
+        info: Nirgends steht, dass er jemandem nicht glaubt. Er prüft nur seine eigene Zählung.
     explanation: Die Eigenschaft muss zu dem passen, was die Stelle zeigt, hier das Nachzählen.

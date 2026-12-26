@@ -25,6 +25,20 @@ Wiederholt (nicht geübt): erzaehlform, figur-charakterisieren, basissatz, zitie
 
 Fünf Kapitel in `src/app.yaml`: verhalten (das-brauchst-du, drei-arten, einstellen, wirkung), zeit (zeit-und-text, tempo, rueckblende, ganzer-text), deutung (das-brauchst-du, treppe, hypothese, eigene), kontext (aussen, stuetzen, text-zuerst), interpretation (das-brauchst-du, aufbau, hauptteil, schreiben). Wiederholungsseiten (`das-brauchst-du`), wo eine Voraussetzung von außen kommt. Seiten von leicht zu schwer; jedes Kapitel endet mit `open-task` mit Checkliste und Beispiellösung. Jede Seite außer einer Wiederholung braucht eine Frage oder `generated` als Pflichtübung. Jedes `chapter.yaml` hat `scope`.
 
+## Page structure
+
+Vorbild: Kapitel „Wandel“ in `lernapps/deutsch-sprache-und-wirkung`. Jede Seite in dieser Folge:
+
+1. Text ohne Überschrift: knüpft an die vorige Seite an und sagt an einer Lage aus dem Leben, wozu man das braucht (nie „Ich kann …“ oder „Nach dieser Seite …“).
+2. Fund: eine Frage oder ein Rätsel, an dem das Kind selbst etwas bemerkt, vor jeder Definition.
+3. Eine Erklärung als Fließtext, die diesen Fund erklärt. Höchstens ein Merksatz (`**Merke: …**` im Text). `definition` nur für ein neues Fachwort. Keine Tabelle oder Box, die dasselbe noch einmal sagt.
+4. Üben als Begründen und Anwenden. Eine Übung steht früh, lange Textketten vermeiden.
+5. Am Kapitelende eine `open-task`: Lage mit Adressat und gedrucktem Material, die eine voreilige Behauptung prüfen lässt; drei bis vier Checkpunkte mit dem Inhalt (Zeilen), nicht der Form; welche vertretbare Deutung gewählt wird, bleibt offen; Musterlösung erfüllt genau diese Punkte.
+
+Die fünf offenen Aufgaben: Leylas zwei Anfänge (`verhalten`), Mats’ „streichen“ (`zeit`), Noahs „die Katze ist schuld“ (`deutung`), Finjas Referatssatz (`kontext`), Elas „Die Freundschaft ist vorbei“ (`interpretation`).
+
+Wiederholungsseiten beginnen ebenfalls mit Lage und Wozu.
+
 ## Terminology
 
 „du“. KMK-Fachausdrücke: Erzählform (Ich, Er/Sie), Erzählverhalten (auktorial, personal, neutral), Erzählzeit, erzählte Zeit, Zeitraffung, Zeitdeckung, Zeitdehnung, Rückblende, Vorausdeutung. Treppe: Beobachtung, Beleg, Deutung, Hypothese. Zitate in „…“, Zeile als „(Z. 3)“. Deutungen: es gibt nie nur eine richtige; am Text belegte gegensätzliche Deutungen sind vertretbar.
@@ -58,6 +72,8 @@ Treppe, Kamera, Zeitstrahl und Fahrplan zeichnen die Komponenten selbst; keine B
 ## Rules learned from mistakes
 
 - Die richtige Option steht nicht immer an derselben Stelle; gleich viele Optionen; Ablenker aus demselben Text.
+- In `multiple-choice` wechselt die Zahl der richtigen Antworten.
+- Bei Zeilenangaben in offenen Aufgaben den Text zeilenweise nachzählen.
 - Absurde Sätze nur in generierten Übungen, selten.
 - Rückmeldung nach „Prüfen“ nennt nie die Lösung.
 - Markieraufträge nennen das Merkmal, nie den Inhalt der Stelle.

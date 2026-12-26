@@ -58,7 +58,7 @@
     - id: rb1
       fach: rueck
       text: "Vor drei Jahren hatte er das Meer zum ersten Mal gesehen."
-      hinweis: "Achte auf „hatte … gesehen“ und „vor drei Jahren“."
+      hinweis: "Welche Verbform steht hier, und was sagt die Zeitangabe über das Wann?"
     - id: rb2
       fach: rueck
       text: "Als Kind war sie einmal in diesen Brunnen gefallen."
@@ -74,7 +74,7 @@
     - id: vd2
       fach: voraus
       text: "Später sollte er diesen Tag den schlimmsten seines Lebens nennen."
-      hinweis: "Achte auf „später sollte“."
+      hinweis: "Weiß das jemand schon in dem Moment, von dem erzählt wird?"
     - id: vd3
       fach: voraus
       text: "Sie sollte den Hund nie wiedersehen."
@@ -82,7 +82,7 @@
     - id: ke1
       fach: keins
       text: "Dann nahm er den Mantel vom Haken und ging hinaus."
-      hinweis: "„Dann“ heißt: Es geht der Reihe nach weiter."
+      hinweis: "Folgt das auf das Vorige, oder liegt es davor oder danach?"
     - id: ke2
       fach: keins
       text: "Kurz darauf klingelte es an der Tür."

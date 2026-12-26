@@ -8,39 +8,17 @@ scope: |
   Deutung. Der Schluss prüft die Hypothese und bewertet. Der Text steht im Präsens. Nacherzählen ist nicht deuten.
   Der Schreibfahrplan hat die Stationen Ziel und Adressat, Plan, Schreiben, Überarbeiten.
 blocks:
-  - type: section
-    id: bauplan
-    title: Der Bauplan
-    blocks:
-      - type: text
-        text: |
-          Du kannst eine Deutungshypothese aufbauen. Jetzt schreibst du sie auf: Ich kann die Teile einer
-          **Interpretation** ordnen und mein Schreiben planen. Eine Interpretation ist ein eigener Text, in dem du
-          sagst, was ein Erzähltext bedeutet, und es am Text zeigst. Die Deutungstreppe ist dafür dein Plan.
-      - type: table
-        caption: Welcher Teil hat welche Aufgabe?
-        header: [Teil, Was steht darin?]
-        rows:
-          - ["**Einleitung**", "Basissatz und deine Deutungshypothese"]
-          - ["**Hauptteil**", "Je Kette ein Absatz: Beobachtung, Zitat mit Zeile, Deutung"]
-          - ["**Schluss**", "Hält die Hypothese? Dazu deine Bewertung des Textes"]
-      - type: definition
-        term: Interpretation
-        explanation: "Ein eigener Text, der sagt, was ein literarischer Text bedeutet, und es mit Belegen zeigt. Er steht im Präsens."
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: "Schreibe im **Präsens**: „Die Maus sucht Halt“, nicht „Die Maus suchte Halt“. Der Text ist immer noch so, wie du ihn liest."
-          - type: text
-            text: "Im Basissatz steht das **Erscheinungsjahr**. Die „Kleine Fabel“ ist um 1920 entstanden und 1931 erschienen, also steht dort 1931."
+  - type: text
+    text: |
+      Du kannst eine Hypothese mit Ketten aufbauen. Im Kopf ist sie klar, für jemanden, der den Text nicht so gut kennt,
+      noch nicht. Du brauchst eine Reihenfolge, so wie beim Erklären eines Spiels: erst worum es geht, dann die Schritte,
+      am Ende das Fazit.
   - type: section
     id: schal
-    title: Bauteile ordnen
+    title: Die Geschichte
     blocks:
       - type: text
         text: "Lies zuerst die Geschichte „Der Schal“. Sie ist für diese App geschrieben, Autorin und Figuren sind erfunden."
-      # reading-text
       - type: vue-component
         id: schal-lesen
         component: TextReader
@@ -53,6 +31,39 @@ blocks:
             - { id: beleg, name: Beleg }
           numberEvery: 1
         nojs: { file: der-schal }
+      - type: single-choice
+        id: sagt-mehr
+        text: Drei Sätze über „Der Schal“. Welcher sagt mehr, als dasteht, und lässt sich trotzdem am Text zeigen?
+        options:
+          - text: Jonas trägt den Schal noch, als alle kurze Hosen anhaben.
+            correct: false
+            info: Das steht in Zeile 2 so da.
+          - text: Mit dem Schal hält Jonas an seiner Schwester Nele fest.
+            correct: true
+            info: Kein Satz sagt das. Du schließt es aus den Zeilen, etwa aus Zeile 7.
+          - text: Jonas ist wütend auf Nele, weil sie ihn allein gelassen hat.
+            correct: false
+            info: Das sagt mehr, als dasteht, aber keine Zeile zeigt Wut.
+        explanation: Eine Deutung sagt mehr als der Wortlaut und hängt trotzdem an einer Zeile.
+  - type: section
+    id: bauplan
+    title: Aus der Treppe wird ein Text
+    blocks:
+      - type: text
+        text: |
+          Der Satz „Mit dem Schal hält Jonas an seiner Schwester fest“ ist eine Deutung. Damit ein Gegenüber sie glaubt,
+          braucht es drei Dinge in dieser Reihenfolge. Zuerst die **Einleitung**: Sie beginnt mit dem Basissatz (Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr, Thema) und nennt deine Hypothese. Dann den **Hauptteil**: Aus jeder Kette deiner Treppe wird ein Absatz mit Beobachtung, Zitat und
+          Deutung. Am Ende den **Schluss**: Hält die Hypothese, und was hältst du vom Text? Geschrieben wird im
+          **Präsens**, denn die Geschichte steht ja noch so da, während du sie liest: „Die Maus sucht Halt“.
+      - type: definition
+        term: Interpretation
+        explanation: "Ein eigener Text, der sagt, was ein literarischer Text bedeutet, und es mit Belegen zeigt."
+      - type: text
+        text: |
+          Beim Erscheinungsjahr zählt, wann der Text herauskam: Die „Kleine Fabel“ ist 1920 entstanden und 1931
+          erschienen. Im Basissatz steht deshalb 1931.
+
+          **Merke: Jeder Teil hat eine Aufgabe: ankündigen, zeigen, prüfen.**
       - type: ordering
         id: teile-ordnen
         text: Diese Sätze aus einer Interpretation zu „Der Schal“ sind durcheinander. Ordne sie nach dem Bauplan.
@@ -77,22 +88,15 @@ blocks:
               **Einleitung:** In der Fabel „Kleine Fabel“ von Franz Kafka (1931) geht es um eine Maus, deren
               Welt immer enger wird. Die Fabel zeigt, wie jemand aus Angst vor der Weite selbst in die Enge gerät.
 
-              **Hauptteil:** Zu Beginn ist die Maus froh über die Mauern. Sie sagt, sie sei „glücklich“ gewesen (Z. 3), als sie
-              endlich Mauern sah. Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht.
+              **Hauptteil:** Zuerst fürchtet die Maus die Weite. Als sie Mauern sieht, ist sie, wie sie sagt,
+              „glücklich“ (Z. 3). Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht.
 
               **Schluss:** Die Hypothese hält, denn die Mauern führen die Maus in die Falle. Ich finde das Ende hart,
               weil es keinen Ausweg lässt.
-      - type: text
-        text: |
-          **Typischer Fehler:** „Die Maus läuft und läuft, dann kommt die Katze und frisst sie.“ Das ist nur
-          **nacherzählt**. Eine Interpretation sagt, was das bedeutet.
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: definition
-        term: Basissatz
-        explanation: "Der erste Satz der Einleitung. Er nennt Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema, ohne Wertung."
       - type: single-choice
         id: einleitung-waehlen
         text: "Ein Entwurf zu „Der Schal“: „In der Kurzgeschichte ‚Der Schal‘ (2026) von Ina Holm geht es um einen Jungen, der seine Schwester vermisst. Die Geschichte zeigt, dass Jonas den Schal noch im Juni trägt.“ Was muss besser werden?"
@@ -133,8 +137,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Eine Interpretation entsteht nicht in einem Zug. Der **Schreibfahrplan** hat vier Stationen: Du klärst Ziel und
-          Adressat, planst (hier mit der Deutungstreppe), schreibst und überarbeitest. Tippe eine Karte an, dann eine Station.
+          Eine Interpretation entsteht nicht in einem Zug. Dafür gibt es den Schreibfahrplan. Dein Plan ist die Deutungstreppe. Tippe eine Karte an, dann eine Station.
       - type: definition
         term: Schreibfahrplan
         explanation: "Vier Stationen beim Schreiben: Ziel und Adressat klären, planen, schreiben, überarbeiten."
