@@ -7,61 +7,20 @@ scope: |
   Deutung (was die Stelle bedeutet), Hypothese (worum es im ganzen Text geht). Eine Deutung ist keine Meinung und
   keine Nacherzählung. Es gibt meist mehrere vertretbare Deutungen; jede braucht einen Beleg.
 blocks:
-  - type: section
-    id: prinzip
-    title: Vier Stufen
-    blocks:
-      - type: text
-        text: |
-          Du kannst schon eine Aussage über eine Figur mit einem Zitat belegen. Jetzt baust du darauf: Ich kann zu einem
-          Erzähltext eine **Deutungshypothese** aufbauen, also einen Satz darüber, worum es im ganzen Text geht. Ob sie
-          auch hält, prüfst du auf der nächsten Seite.
-
-          Die Schritte dahin sind wie eine Treppe: Jede Stufe steht auf der darunter. Eine Deutung ohne Beleg hat keine
-          Stufe unter sich und fällt herunter.
-      - type: definition
-        term: Beobachtung
-        explanation: Was im Text steht oder wie erzählt wird, noch ohne Schluss daraus.
-      - type: definition
-        term: Deutung
-        explanation: Was eine Stelle bedeutet. Du schließt es aus dem Text, und es braucht einen Beleg.
-      - type: table
-        caption: Die Deutungstreppe, von unten nach oben gelesen. Beispiel aus einer erfundenen Geschichte über eine Mutter, deren Sohn ausgezogen ist
-        header: [Stufe, Beispiel]
-        rows:
-          - [
-              "**4 · Hypothese:** Worum geht es im ganzen Text?",
-              "Die Geschichte zeigt, wie schwer es ist, einen Menschen ziehen zu lassen.",
-            ]
-          - ["**3 · Deutung:** Was bedeutet es?", "Die Mutter wartet noch immer darauf, dass ihr Sohn zurückkommt."]
-          - ["**2 · Beleg:** Wo steht es?", "„Sie stellte auch den Teller ihres Sohnes auf den Tisch“ (Z. 2)"]
-          - ["**1 · Beobachtung:** Was steht da?", "Die Mutter deckt jeden Abend auch für ihren Sohn."]
-      - type: definition
-        term: Beleg
-        explanation: Ein wörtliches Zitat mit Zeile, das zeigt, wo etwas steht.
-      - type: definition
-        term: Deutungshypothese
-        explanation: Ein Satz darüber, worum es im ganzen Text geht. Er ist vorläufig. Belege können ihn stützen, ihm widersprechen oder nichts zu ihm sagen.
-      - type: example
-        title: Typische Fehler
-        blocks:
-          - type: text
-            text: |
-              **Nacherzählung statt Deutung:** „Die Mutter deckt den Tisch“ sagt nur, was passiert. Das ist höchstens eine
-              Beobachtung (Stufe 1). Eine Deutung sagt, was es bedeutet.
-
-              **Deutung ohne Grundlage:** „Der Sohn ist im Ausland reich geworden.“ Dafür steht keine Zeile im Text.
-
-              **Hypothese zu eng:** „Es geht um einen Teller.“ Eine Hypothese erklärt den ganzen Text, nicht eine Stelle.
+  - type: text
+    text: |
+      Du kannst jetzt sagen, **wie** ein Text erzählt. Die spannendere Frage ist, was er **meint**. Nach einem Film sagt
+      jemand: „Da geht es doch nur darum, dass man nie genug hat.“ Damit dein Gegenüber das nicht einfach abtut, brauchst
+      du Stellen, auf die du zeigen kannst. Das lernst du hier Schritt für Schritt.
   - type: section
     id: text
     title: Der Text
     blocks:
       - type: text
         text: |
-          Franz Kafka schrieb diese sehr kurze Geschichte 1920. Lies sie zweimal. Die Zeilennummern brauchst du für die
-          Belege. Wenn du willst, markiere beim Lesen Stellen, die dir als Beobachtung oder Beleg wichtig sind. Das ist nur
-          für dich und wird nicht geprüft.
+          Franz Kafka schrieb diese sehr kurze Geschichte 1920. Lies sie zweimal. Eine Maus, eine Katze, neun Zeilen:
+          Und doch streiten Menschen bis heute darüber, was sie bedeutet. Wenn du willst, markiere Stellen, die dir
+          auffallen. Das ist nur für dich und wird nicht geprüft.
       - type: vue-component
         id: fabel-lesen
         component: TextReader
@@ -95,6 +54,34 @@ blocks:
             correct: true
             info: In Zeile 2 sagt sie, dass sie vor der Weite Angst hatte.
         explanation: Mehrere Deutungen können richtig sein, auch wenn sie in verschiedene Richtungen zeigen. Jede braucht eine Stelle im Text.
+  - type: section
+    id: prinzip
+    title: Von der Stelle zum Sinn
+    blocks:
+      - type: text
+        text: |
+          Du hast eben Sätze danach beurteilt, ob eine Stelle sie trägt. So entsteht eine Deutung: Du gehst von unten nach
+          oben, wie auf einer Treppe. Jede Stufe steht auf der darunter. Zum Beispiel in einer erfundenen Geschichte, in
+          der der Sohn einer Mutter ausgezogen ist:
+      - type: definition
+        term: Beobachtung
+        explanation: "Stufe 1: Was im Text steht oder wie erzählt wird, noch ohne Schluss daraus. „Die Mutter deckt jeden Abend auch für ihren Sohn.“"
+      - type: definition
+        term: Beleg
+        explanation: "Stufe 2: Ein wörtliches Zitat mit Zeile, das zeigt, wo es steht. „Sie stellte auch den Teller ihres Sohnes auf den Tisch“ (Z. 2)."
+      - type: definition
+        term: Deutung
+        explanation: "Stufe 3: Was die Stelle bedeutet. Du schließt es aus dem Text. „Die Mutter wartet noch immer darauf, dass ihr Sohn zurückkommt.“"
+      - type: definition
+        term: Deutungshypothese
+        explanation: "Stufe 4: Ein Satz darüber, worum es im ganzen Text geht. „Die Geschichte zeigt, wie schwer es ist, einen Menschen ziehen zu lassen.“ Er ist vorläufig."
+      - type: text
+        text: |
+          Fehlt eine Stufe, wackelt alles darüber. „Die Mutter deckt den Tisch“ erzählt nur nach und ist noch keine
+          Deutung. „Der Sohn ist im Ausland reich geworden“ hat gar keine Stufe unter sich, denn keine Zeile sagt das.
+          Und „Es geht um einen Teller“ erklärt nur eine Stelle, nicht den ganzen Text.
+
+          **Merke: Jede Deutung zeigt auf eine Zeile, und die Hypothese muss zum ganzen Text passen.**
       - type: single-choice
         id: deutung-oder-nacherzaehlung
         text: "In Kafkas „Kleiner Fabel“ läuft eine Maus zwischen Mauern auf eine Falle zu, am Ende frisst eine Katze sie. Welcher Satz ist eine Deutung, die am Text hält?"
