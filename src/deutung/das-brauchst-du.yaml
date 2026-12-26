@@ -12,20 +12,20 @@ blocks:
       ist es genauso, und in diesem Kapitel lernst du, darauf eine gute Antwort zu geben. Den Anfang kennst du vom
       Beschreiben einer Figur.
 
-      Du **beobachtest**, was die Figur tut: Ole gießt die Blumen der Nachbarin, obwohl niemand ihn darum bittet. Du
-      zeigst den **Beleg**, also die Stelle mit Zitat und Zeile: „Ole holte die Kanne, ohne dass jemand etwas sagte“
-      (Z. 4). Und du **deutest**, welche Eigenschaft dahintersteckt: Ole ist hilfsbereit.
+      Du **beobachtest**, was die Figur tut: Karl gießt die Blumen der Nachbarin, obwohl niemand ihn darum bittet. Du
+      zeigst den **Beleg**, also die Stelle mit Zitat und Zeile: „Karl holte die Kanne, ohne dass jemand etwas sagte“
+      (Z. 4). Und du **deutest**, welche Eigenschaft dahintersteckt: Karl ist hilfsbereit.
   - type: single-choice
     id: figur-beleg
-    text: "Im Text über Ole steht: „Ole schob die Brille hoch und zählte die Münzen noch einmal“ (Z. 8). Welche Eigenschaft belegt diese Stelle?"
+    text: "Im Text über Karl steht: „Karl schob die Brille hoch und zählte die Münzen noch einmal“ (Z. 8). Welche Eigenschaft belegt diese Stelle?"
     options:
-      - text: Ole ist gründlich.
+      - text: Karl ist gründlich.
         correct: true
         info: Er zählt ein zweites Mal. Das stützt „gründlich“.
-      - text: Ole ist geizig.
+      - text: Karl ist geizig.
         correct: false
         info: Dass er zählt, sagt nicht, dass er nichts abgeben will.
-      - text: Ole ist misstrauisch.
+      - text: Karl ist misstrauisch.
         correct: false
         info: Nirgends steht, dass er jemandem nicht glaubt. Er prüft nur seine eigene Zählung.
     explanation: Die Eigenschaft muss zu dem passen, was die Stelle zeigt, hier das Nachzählen.

@@ -56,12 +56,12 @@
       hinweis: Erfährst du etwas, das eine Kamera nicht aufnehmen könnte?
     - id: n-rufen
       fach: neutral
-      text: "„Hast du das gesehen?“, rief Ole. Mira zuckte mit den Schultern."
-      hinweis: Sagt dir die Stimme, was Ole oder Mira denken?
+      text: "„Hast du das gesehen?“, rief Nico. Clara zuckte mit den Schultern."
+      hinweis: Sagt dir die Stimme, was Nico oder Clara denken?
     - id: n-angst
       fach: neutral
-      text: "„Ich habe richtig Angst“, sagte Jule und zog die Decke bis ans Kinn."
-      hinweis: Wer sagt, dass Jule Angst hat, die Figur laut oder die Erzählstimme?
+      text: "„Ich habe richtig Angst“, sagte Greta und zog die Decke bis ans Kinn."
+      hinweis: Wer sagt, dass Greta Angst hat, die Figur laut oder die Erzählstimme?
       grenzfall: "Das Gefühl steht nur in der wörtlichen Rede. Die Erzählstimme berichtet, was man hört und sieht."
     - id: n-regen
       fach: neutral

@@ -18,11 +18,11 @@ blocks:
     blocks:
       - type: ordering
         id: schluessel-reihe
-        text: "So steht es im Text: „Mira schloss die Tür auf. Am Morgen hatte sie den Schlüssel im Topf versteckt. Sie trat in den Flur.“ Bringe die Ereignisse in die Reihenfolge, in der sie geschehen sind."
+        text: "So steht es im Text: „Sofie schloss die Tür auf. Am Morgen hatte sie den Schlüssel im Topf versteckt. Sie trat in den Flur.“ Bringe die Ereignisse in die Reihenfolge, in der sie geschehen sind."
         items:
-          - Mira versteckt den Schlüssel.
-          - Mira schließt die Tür auf.
-          - Mira tritt in den Flur.
+          - Sofie versteckt den Schlüssel.
+          - Sofie schließt die Tür auf.
+          - Sofie tritt in den Flur.
         explanation: Der Satz in der Mitte erzählt etwas, das vorher geschah.
   - type: section
     id: prinzip
@@ -45,7 +45,7 @@ blocks:
           ist **kein** Zeitsprung.
       - type: single-choice
         id: rueckblende-finden
-        text: "Drei Sätze: (1) „Mira schloss die Tür auf.“ (2) … (3) „Sie trat in den dunklen Flur.“ Welcher Satz macht an der Stelle von (2) eine Rückblende daraus?"
+        text: "Drei Sätze: (1) „Sofie schloss die Tür auf.“ (2) … (3) „Sie trat in den dunklen Flur.“ Welcher Satz macht an der Stelle von (2) eine Rückblende daraus?"
         options:
           - text: "„Ich hatte hier oben schon das Licht angemacht“, rief ihr Bruder von der Treppe."
             correct: false
