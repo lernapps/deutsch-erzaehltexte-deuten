@@ -5,10 +5,10 @@
   fassungen:
     - id: er-personal
       saetze:
-        - "Lina trug den Kuchen in den Klassenraum, und ihre Hände waren feucht."
+        - "Hanna trug den Kuchen in den Klassenraum, und ihre Hände waren feucht."
         - "Hoffentlich merkte keiner, dass die Mitte eingesunken war!"
-        - "Herr Öz hob die Haube an, und Lina hielt die Luft an."
-        - "„Sieht lecker aus“, sagte er, und Lina wurde warm vor Erleichterung."
+        - "Herr Öz hob die Haube an, und Hanna hielt die Luft an."
+        - "„Sieht lecker aus“, sagte er, und Hanna wurde warm vor Erleichterung."
       stellungen:
         - {
             regler: form,
@@ -22,10 +22,10 @@
           }
     - id: er-auktorial
       saetze:
-        - "Lina trug den Kuchen in den Klassenraum, ohne zu ahnen, dass er der Star des Tages werden sollte."
+        - "Hanna trug den Kuchen in den Klassenraum, ohne zu ahnen, dass er der Star des Tages werden sollte."
         - "Backen, das sei schon verraten, gehörte nicht zu ihren Stärken."
         - "Herr Öz hob die Haube an und dachte an seinen ersten Kuchen, den damals niemand probieren wollte."
-        - "„Sieht lecker aus“, sagte er, und Lina glaubte ihm kein Wort."
+        - "„Sieht lecker aus“, sagte er, und Hanna glaubte ihm kein Wort."
       stellungen:
         - {
             regler: form,
@@ -39,10 +39,10 @@
           }
     - id: er-neutral
       saetze:
-        - "Lina trug den Kuchen in den Klassenraum und stellte ihn auf das Pult."
+        - "Hanna trug den Kuchen in den Klassenraum und stellte ihn auf das Pult."
         - "In der Mitte war er eingesunken."
         - "Herr Öz hob die Haube an und beugte sich darüber."
-        - "„Sieht lecker aus“, sagte er, und Lina nickte."
+        - "„Sieht lecker aus“, sagte er, und Hanna nickte."
       stellungen:
         - {
             regler: form,
@@ -76,10 +76,10 @@
   fassungen:
     - id: er-personal
       saetze:
-        - "Tarek stand an der Haltestelle und starrte auf die Anzeige."
+        - "David stand an der Haltestelle und starrte auf die Anzeige."
         - "Schon wieder zehn Minuten Verspätung, ausgerechnet heute!"
         - "Hoffentlich wartete Herr Brandt mit dem Probetraining auf ihn."
-        - "„Kommt der Bus noch?“, fragte eine Frau, und Tarek fiel auf, wie kalt ihm war."
+        - "„Kommt der Bus noch?“, fragte eine Frau, und David fiel auf, wie kalt ihm war."
       stellungen:
         - {
             regler: form,
@@ -93,7 +93,7 @@
           }
     - id: er-auktorial
       saetze:
-        - "Tarek stand an der Haltestelle und ahnte nicht, dass dieser Bus nie kommen würde."
+        - "David stand an der Haltestelle und ahnte nicht, dass dieser Bus nie kommen würde."
         - "Wie so viele Menschen hielt er die Anzeige für verlässlich."
         - "Herr Brandt saß derweil zwei Stadtteile weiter und hatte das Probetraining längst vergessen."
         - "„Kommt der Bus noch?“, fragte eine Frau, die es genauso wenig wusste wie er."
@@ -110,7 +110,7 @@
           }
     - id: er-neutral
       saetze:
-        - "Tarek stand an der Haltestelle und sah auf die Anzeige."
+        - "David stand an der Haltestelle und sah auf die Anzeige."
         - "Dort stand: zehn Minuten Verspätung."
         - "Er zog das Handy heraus, tippte etwas und steckte es wieder ein."
         - "„Kommt der Bus noch?“, fragte eine Frau neben ihm."
@@ -147,10 +147,10 @@
   fassungen:
     - id: er-personal
       saetze:
-        - "Jonas las die Nachricht zum dritten Mal."
+        - "Luis las die Nachricht zum dritten Mal."
         - "„Bin heute leider raus“, stand da, kein Grund, kein Gruß."
         - "War Amir etwa sauer wegen gestern?"
-        - "Jonas legte das Handy weg und nahm es sofort wieder in die Hand."
+        - "Luis legte das Handy weg und nahm es sofort wieder in die Hand."
       stellungen:
         - {
             regler: form,
@@ -164,7 +164,7 @@
           }
     - id: er-auktorial
       saetze:
-        - "Jonas las die Nachricht zum dritten Mal, und er sollte sie an diesem Abend noch oft lesen."
+        - "Luis las die Nachricht zum dritten Mal, und er sollte sie an diesem Abend noch oft lesen."
         - "„Bin heute leider raus“, stand da."
         - "Dass Amir nur mit Fieber im Bett lag, konnte er natürlich nicht wissen."
         - "So geht es uns allen, wenn ein Gruß fehlt: Wir denken gleich das Schlimmste."
@@ -181,7 +181,7 @@
           }
     - id: er-neutral
       saetze:
-        - "Jonas las die Nachricht, scrollte nach oben und las sie noch einmal."
+        - "Luis las die Nachricht, scrollte nach oben und las sie noch einmal."
         - "„Bin heute leider raus“, stand da."
         - "Er tippte ein paar Wörter und löschte sie wieder."
         - "Dann legte er das Handy mit dem Bildschirm nach unten auf den Tisch."
@@ -343,7 +343,7 @@
           }
     - id: er-neutral
       saetze:
-        - "Ben stand neben dem Beamer und hielt drei Karteikarten."
+        - "Julian stand neben dem Beamer und hielt drei Karteikarten."
         - "Auf der Leinwand war nur ein blaues Rechteck."
         - "Frau Yildiz zog ein Kabel heraus und steckte es neu ein."
         - "„Fang ruhig an“, sagte sie."
@@ -360,7 +360,7 @@
           }
     - id: er-auktorial
       saetze:
-        - "Ben stand neben dem Beamer und war sicher, alles zu vergessen, doch darin sollte er sich täuschen."
+        - "Julian stand neben dem Beamer und war sicher, alles zu vergessen, doch darin sollte er sich täuschen."
         - "Auf der Leinwand war nur ein blaues Rechteck, und so würde es noch zehn Minuten bleiben."
         - "Frau Yildiz hatte, ohne es zu merken, das falsche Kabel eingesteckt."
         - "„Fang ruhig an“, sagte sie, was sich leichter sagt als tut."

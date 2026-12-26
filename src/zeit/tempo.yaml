@@ -137,7 +137,7 @@ blocks:
             ]
       - type: single-choice
         id: tempo-irrtum
-        text: "In einer Geschichte steht: „Ich warte seit einer Stunde“, sagte er. Ben meint: „Eine Stunde in einer Zeile, also Zeitraffung.“ Welche Antwort berichtigt Ben richtig?"
+        text: "In einer Geschichte steht: „Ich warte seit einer Stunde“, sagte er. Anton meint: „Eine Stunde in einer Zeile, also Zeitraffung.“ Welche Antwort berichtigt Anton richtig?"
         options:
           - text: Die Stunde wird nur erwähnt. Erzählt wird sein kurzer Satz, und der dauert etwa so lange wie das Lesen.
             correct: true

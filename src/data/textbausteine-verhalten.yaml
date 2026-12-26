@@ -3,7 +3,7 @@
   fach: auktorial
   saetze: ["{a} ahnte noch nicht, dass {b}.", "Noch wusste {a} nicht, dass {b}."]
   woerter:
-    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    a: [Lotta, Sam, Herr Koch, Frau Nowak, Emil]
     b:
       - der Tag ganz anders enden würde
       - das Fahrrad schon wieder einen Platten hatte
@@ -18,7 +18,7 @@
   saetze:
     ["{a} spürte, wie {b}. Hoffentlich merkte das keiner!", "{a} spürte, wie {b}. Was, wenn das jetzt schiefging?"]
   woerter:
-    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    a: [Lotta, Sam, Herr Koch, Frau Nowak, Emil]
     b:
       - das Herz bis zum Hals schlug
       - die Knie weich wurden
@@ -30,7 +30,7 @@
   fach: neutral
   saetze: ["{a} {b} und sah zur Tür.", "{a} {b}. Im Flur klingelte ein Telefon."]
   woerter:
-    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    a: [Lotta, Sam, Herr Koch, Frau Nowak, Emil]
     b:
       - stellte die Tasche ab
       - zog die Jacke aus
@@ -43,7 +43,7 @@
   fach: auktorial
   saetze: ["Wie die meisten Menschen glaubte {a}, {b}."]
   woerter:
-    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    a: [Lotta, Sam, Herr Koch, Frau Nowak, Emil]
     b:
       - dafür sei noch ewig Zeit
       - so etwas passiere nur anderen
@@ -54,7 +54,7 @@
   fach: auktorial
   saetze: ["Ihr werdet es kaum glauben, aber {a} {b}."]
   woerter:
-    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    a: [Lotta, Sam, Herr Koch, Frau Nowak, Emil]
     b:
       - fand den Haustürschlüssel im Kühlschrank
       - kam an diesem Tag zehn Minuten zu früh
@@ -66,7 +66,7 @@
   fach: personal
   saetze: ["{a} starrte auf die Uhr. {b}"]
   woerter:
-    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    a: [Lotta, Sam, Herr Koch, Frau Nowak, Emil]
     b:
       - Warum verging die Zeit heute bloß so langsam?
       - Wenn der Bus jetzt nur nicht ohne sie alle abfuhr!
@@ -77,7 +77,7 @@
   fach: personal
   saetze: ["{b}, dachte {a}."]
   woerter:
-    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    a: [Lotta, Sam, Herr Koch, Frau Nowak, Emil]
     b:
       - Bloß jetzt nicht auffallen
       - Das geht bestimmt wieder schief
@@ -88,7 +88,7 @@
   fach: neutral
   saetze: ["„{b}“, rief {a} durch den Flur."]
   woerter:
-    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    a: [Lotta, Sam, Herr Koch, Frau Nowak, Emil]
     b:
       - Wo ist mein Turnbeutel?
       - Das Essen ist fertig!
@@ -99,7 +99,7 @@
   fach: neutral
   saetze: ["{a} öffnete das Fenster und {b}."]
   woerter:
-    a: [Mira, Sam, Herr Koch, Frau Nowak, Emil]
+    a: [Lotta, Sam, Herr Koch, Frau Nowak, Emil]
     b:
       - sah auf die Straße hinunter
       - stellte die Blumen aufs Fensterbrett

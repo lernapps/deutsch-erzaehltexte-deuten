@@ -46,15 +46,15 @@
       hinweis: Achte auf die Jahreszeit und vergleiche mit den Monaten.
       voraus: { satz: "Noch ahnte sie nicht, dass es im Herbst den ersten Preis gewinnen würde.", zeilen: 1 }
 - id: probe
-  titel: Jonas und das Konzert
+  titel: Moritz und das Konzert
   ereignisse:
     - id: noten
-      satz: Am Montag schlug Jonas die neuen Noten zum ersten Mal auf.
+      satz: Am Montag schlug Moritz die neuen Noten zum ersten Mal auf.
       dauer: zwei Sekunden
       sekunden: 2
       zeilen: 1
       hinweis: Achte auf den Wochentag. Welche Tage stehen auf den anderen Karten?
-      rueck: { satz: Die neuen Noten hatte Jonas am Montag zum ersten Mal aufgeschlagen. }
+      rueck: { satz: Die neuen Noten hatte Moritz am Montag zum ersten Mal aufgeschlagen. }
     - id: ueben
       satz: Am Dienstag und Mittwoch übte er jeden Nachmittag.
       dauer: zwei Tage
@@ -74,7 +74,7 @@
       dauer: eine halbe Stunde
       sekunden: 1800
       zeilen: 2
-      hinweis: Achte auf den Tag und die Uhrzeit. Warum braucht Jonas etwas Neues?
+      hinweis: Achte auf den Tag und die Uhrzeit. Warum braucht Moritz etwas Neues?
     - id: buehne
       satz: Am Freitagabend spielte er auf der Bühne sein Stück.
       dauer: vier Minuten
@@ -90,7 +90,7 @@
       hinweis: Achte auf die Jahreszeit. Sie liegt nach dieser Woche.
       voraus: { satz: "Im Sommer würde er nur noch zum Spaß auf dem Balkon spielen." }
 - id: bus
-  titel: Ela verpasst den Bus
+  titel: Carla verpasst den Bus
   ereignisse:
     - id: wecker
       satz: Um sechs Uhr piepte der Wecker einmal kurz.
@@ -118,7 +118,7 @@
       dauer: fünf Sekunden
       sekunden: 5
       zeilen: 8
-      hinweis: Achte auf die Uhrzeit. Muss Ela schon unterwegs sein?
+      hinweis: Achte auf die Uhrzeit. Muss Carla schon unterwegs sein?
     - id: laufen
       satz: Bis acht Uhr lief sie den ganzen Weg zu Fuß.
       dauer: fast eine Stunde
@@ -134,10 +134,10 @@
       hinweis: Achte auf die Tageszeit. Die anderen Karten spielen am Morgen.
       voraus: { satz: "Am Nachmittag würde sie ihrer Oma lachend davon erzählen.", zeilen: 1 }
 - id: igel
-  titel: Pia und der Igel
+  titel: Ronja und der Igel
   ereignisse:
     - id: fund
-      satz: Im Oktober fand Pia einen frierenden Igel im Laub.
+      satz: Im Oktober fand Ronja einen frierenden Igel im Laub.
       dauer: ein paar Minuten
       sekunden: 300
       zeilen: 3

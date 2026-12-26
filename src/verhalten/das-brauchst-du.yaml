@@ -19,15 +19,15 @@ blocks:
       sagt die Form allein noch nicht. Genau darum geht es auf den nächsten Seiten.
   - type: single-choice
     id: rede-ich
-    text: "„Ich komme gleich“, rief Ben und suchte weiter nach seinem Schlüssel. In welcher Erzählform steht der Satz?"
+    text: "„Ich komme gleich“, rief Leon und suchte weiter nach seinem Schlüssel. In welcher Erzählform steht der Satz?"
     options:
       - text: Ich-Form, denn das erste Wort in den Anführungszeichen heißt ganz deutlich „Ich“.
         correct: false
-        info: Dieses „Ich“ steht in wörtlicher Rede. Es gehört zu dem, was Ben ruft.
-      - text: Er-/Sie-Form, denn außerhalb der Anführungszeichen wird von Ben erzählt.
+        info: Dieses „Ich“ steht in wörtlicher Rede. Es gehört zu dem, was Leon ruft.
+      - text: Er-/Sie-Form, denn außerhalb der Anführungszeichen wird von Leon erzählt.
         correct: true
-        info: "Außerhalb der wörtlichen Rede heißt die Figur „Ben“."
-      - text: Ich-Form, denn Ben spricht in diesem Satz über sich selbst und darüber, was er tut.
+        info: "Außerhalb der wörtlichen Rede heißt die Figur „Leon“."
+      - text: Ich-Form, denn Leon spricht in diesem Satz über sich selbst und darüber, was er tut.
         correct: false
         info: Figuren sprechen oft über sich selbst. Für die Erzählform zählt nur, was außerhalb der Rede steht.
     explanation: Für die Erzählform zählen nur die Sätze außerhalb der wörtlichen Rede.
