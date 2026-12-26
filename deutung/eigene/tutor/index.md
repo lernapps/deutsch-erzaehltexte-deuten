@@ -43,20 +43,20 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Belege markieren und eine eigene Deutungshypothese mit zwei Ketten formulieren.
 
-### Jetzt formulierst du selbst
+Du hast fremde Hypothesen geprüft. Jetzt wirst du selbst gefragt: Jemand behauptet etwas über einen Text, und du
+sagst, was du davon hältst. Dafür reicht „Sehe ich anders“ nicht. Du brauchst eigene Zeilen.
 
-Ich kann zu einem Erzähltext selbst eine **Deutungshypothese** formulieren und sie mit Belegen begründen.
-
-Es gibt nicht den einen richtigen Sinn. Deshalb zählt nicht, ob deine Deutung wie eine andere klingt. Es
-zählt, ob dein Beleg sie trägt. Prüfe deinen Satz mit drei Fragen:
-
-- Gilt er für den ganzen Text und nicht nur für eine Zeile?
-- Hast du zu jeder Kette ein Zitat mit Zeile und sagst, warum es die Deutung stützt?
-- Gibt es eine Stelle, die ihm widerspricht?
-
-### Belege finden
+### Welcher Satz trägt?
 
 - Aufgabe `ganzer-text` (unten)
+
+### Woran deine Hypothese gemessen wird
+
+Es gibt nicht den einen richtigen Sinn. Deshalb zählt nicht, ob deine Deutung wie eine andere klingt, sondern ob
+der Text sie trägt. Dein Satz muss für die ganze Fabel gelten, nicht nur für eine Zeile. Zu jedem Zitat sagst du
+mit „weil“, warum es deine Deutung stützt. Und du schaust, ob eine Stelle dagegen spricht.
+
+### Belege finden
 
 Jetzt suchst du zu vier Deutungen die Stelle, die sie belegt. Markiere die Wörter. Mit „Neue Aufgabe“ kommt die nächste.
 
@@ -64,13 +64,13 @@ Jetzt suchst du zu vier Deutungen die Stelle, die sie belegt. Markiere die Wört
 
 - Aufgabe `begruendung` (unten)
 
-### Deine Hypothese
+### Ist die Katze schuld?
 
 - Aufgabe `eigene-hypothese` (unten)
 
 ### Aufgabe ganzer-text
 
-- Aufgabe: Welcher Satz besteht die erste Probe und ist eine Hypothese zum ganzen Text?
+- Aufgabe: Welcher Satz ist eine Hypothese zum ganzen Text?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Fabel zeigt, wie sich eine Maus über zwei Mauern in der Ferne freuen kann. – Das gilt nur für die Zeilen 3 und 4. Weite, Falle und Ende fehlen.
@@ -109,16 +109,26 @@ Jetzt suchst du zu vier Deutungen die Stelle, die sie belegt. Markiere die Wört
 
 ### Aufgabe eigene-hypothese
 
-- Aufgabe: Lies die „Kleine Fabel“ noch einmal. Formuliere **deine** Deutungshypothese in einem Satz. Stütze sie mit zwei Ketten: jeweils Beobachtung, Beleg mit Zeile und Deutung. Sag bei jeder Kette mit „weil“, warum der Beleg die Deutung stützt. Du darfst auch anders deuten als andere.
+- Aufgabe: Im Klassenchat schreibt Noah: „Kafka ist doch einfach: An allem ist die Katze schuld. Ohne sie wäre die Maus gerettet.“ Antworte ihm in vier bis sechs Sätzen. Sag, was an seinem Satz stimmt, was der Text anders zeigt, und worum es in der Fabel **deiner** Meinung nach geht. Nenne die Zeilen.
 - Material:
-  - Zur Fabel auf der Seite „Die Deutungstreppe“
+  - Franz Kafka, Kleine Fabel (entstanden 1920, erschienen 1931): Jede Zahl ist eine Zeile:
+  - - Zeile | Wortlaut
+  - - 1 | „Ach“, sagte die Maus, „die Welt wird enger mit jedem Tag.
+  - - 2 | Zuerst war sie so breit, dass ich Angst hatte,
+  - - 3 | ich lief weiter und war glücklich, dass ich endlich
+  - - 4 | rechts und links in der Ferne Mauern sah,
+  - - 5 | aber diese langen Mauern eilen so schnell aufeinander zu,
+  - - 6 | dass ich schon im letzten Zimmer bin,
+  - - 7 | und dort im Winkel steht die Falle, in die ich laufe.“ –
+  - - 8 | „Du musst nur die Laufrichtung ändern“,
+  - - 9 | sagte die Katze und fraß sie.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Deine Hypothese gilt für den ganzen Text und erzählt nicht nur nach. Quelle: [/deutung/treppe/#prinzip](../../../deutung/treppe/#prinzip)
-  - P2 (Inhalt) Zu jeder Kette steht ein wörtliches Zitat mit Zeile. Quelle: [/deutung/treppe/#prinzip](../../../deutung/treppe/#prinzip)
-  - P3 (Inhalt) Jede Kette sagt mit „weil“, warum ihr Beleg die Deutung trägt. Quelle: [/deutung/eigene/#prinzip](../../../deutung/eigene/#prinzip)
-  - P4 (Inhalt) Keine Zeile widerspricht deiner Hypothese, oder du hast sie geändert. Quelle: [/deutung/hypothese/#prinzip](../../../deutung/hypothese/#prinzip)
-- Musterantwort: Zwei Beispiele, beide am Text vertretbar. Deine Hypothese darf ganz anders lauten: Prüfe nur, ob deine Belege sie tragen. **A:** „Die Maus gerät aus Angst vor der Freiheit selbst in die Enge.“ Kette 1: Die Maus fürchtet sich in der offenen Welt (Beobachtung). „Zuerst war sie so breit, dass ich Angst hatte“ (Z. 2). Die Weite beunruhigt sie (Deutung), weil sie selbst von Angst spricht. Kette 2: Die Maus freut sich über Mauern (Beobachtung). Sie „war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah“ (Z. 3–4). Sie sucht Halt (Deutung), weil gerade die Grenze sie froh macht. **B:** „Die Maus hat keine Chance, weil sich die Welt gegen sie zusammenzieht.“ Kette 1: Die Mauern rücken zusammen (Beobachtung): „diese langen Mauern eilen so schnell aufeinander zu“ (Z. 5). Die Enge kommt von außen (Deutung), weil die Mauern sich bewegen. Kette 2: Nach dem Rat wird die Maus gefressen (Beobachtung): „sagte die Katze und fraß sie“ (Z. 9). Es gibt keine Rettung (Deutung), weil auch der Ausweg, den die Katze nennt, nichts mehr nützt.
-- Tipp der App: Entscheide zuerst, was dich am meisten beschäftigt, die Angst, die Mauern oder das Ende. Suche dann die Stelle.
+  - P1 (Inhalt) Was stimmt: Die Katze frisst die Maus (Z. 9). Quelle: [/deutung/treppe/#prinzip](../../../deutung/treppe/#prinzip)
+  - P2 (Inhalt) Was der Text anders zeigt: Enge und Falle gibt es schon, bevor die Katze spricht (Z. 5–7). Dass die Maus ohne Katze gerettet wäre, steht nirgends. Quelle: [/deutung/hypothese/#prinzip](../../../deutung/hypothese/#prinzip)
+  - P3 (Inhalt) Ich zeige an einer Zeile, was die Maus selbst tut (Z. 3 „ich lief weiter“, Z. 7 „in die ich laufe“) oder was ihr geschieht (Z. 5, die Mauern „eilen“). Quelle: [/deutung/treppe/#prinzip](../../../deutung/treppe/#prinzip)
+  - P4 (Inhalt) Meine Hypothese gilt für die ganze Fabel, ich nenne eine Zeile dafür und sage mit „weil“, warum sie passt. Welche Hypothese, ist offen. Quelle: [/deutung/eigene/#prinzip](../../../deutung/eigene/#prinzip)
+- Musterantwort: Zwei Antworten, beide am Text vertretbar. Deine darf ganz anders lauten. **A:** „Du hast recht, dass die Katze sie am Ende frisst (Z. 9). Aber vorher steckt die Maus schon fest: Die Mauern eilen zusammen, und die Falle steht bereit (Z. 5–7). Dorthin ist sie selbst gelaufen, ‚ich lief weiter‘ (Z. 3). Für mich zeigt die Fabel, dass jemand aus Angst vor der Weite in die Enge gerät, weil die Maus in Z. 2 Angst hat und in Z. 3 über Mauern froh ist.“ **B:** „Die Katze frisst sie, das stimmt (Z. 9). Gerettet wäre die Maus ohne sie aber nicht unbedingt, denn die Falle wartet schon (Z. 7). Ich glaube, die Fabel zeigt eine Welt ohne Ausweg, weil die Mauern sich von selbst zusammenschieben (Z. 5) und auch der Rat (Z. 8) nichts mehr nützt.“
+- Tipp der App: Lies, was in den Zeilen 1 bis 7 schon passiert ist, bevor die Katze zum ersten Mal spricht.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-hypothese](../?via=tutor#eigene-hypothese)

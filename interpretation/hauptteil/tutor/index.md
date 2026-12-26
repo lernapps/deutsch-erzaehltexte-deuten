@@ -43,28 +43,30 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Deuten statt nacherzählen und Zitate richtig in Sätze einbauen.
 
+Du weißt, welche Teile dein Text hat. Am längsten ist der Hauptteil, und dort passiert leicht etwas, das du aus
+Gesprächen kennst: Jemand erzählt den ganzen Film nach, und du weißt immer noch nicht, was die Person davon hält.
+
+### Vier Sätze zur Maus
+
+Interaktiv: „Ach“, sagte die Maus, „die Welt wird enger mit jedem Tag. Zuerst war sie so breit, dass ich Angst hatte, ich lief weiter und war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah, aber diese langen Mauern eilen so schnell aufeinander zu, dass ich schon im letzten Zimmer bin, und dort im Winkel steht die Falle, in die ich laufe.“ – „Du musst nur die Laufrichtung ändern“, sagte die Katze und fraß sie.
+
+- Aufgabe `nur-nacherzaehlt` (unten)
+
 ### Ein Absatz mit drei Stufen
 
-Du kennst die Stufen aus der Deutungstreppe. Im Hauptteil wird aus jeder Kette ein Absatz: Ich kann in meinem
-Absatz **deuten** statt nur nachzuerzählen.
+Der gefundene Satz sagt nur, was in den Zeilen 6 und 7 steht, mit etwas anderen Worten. Er gibt wieder, was passiert. Ein Absatz
+deutet erst, wenn nach der Stelle auch gesagt wird, was sie bedeutet. Die Stufen aus der Deutungstreppe geben
+dir die Reihenfolge:
 
 Ein Absatz zur „Kleinen Fabel“, Satz für Satz:
 - Stufe | Satz im Absatz
 - **Beobachtung** | Die Maus ist froh, als sie Mauern sieht.
-- **Beleg** | Sie berichtet: „[Ich] war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah“ (Z. 3–4).
+- **Beleg** | Sie sagt, sie sei „glücklich“ gewesen, als sie „rechts und links in der Ferne Mauern sah“ (Z. 3–4).
 - **Deutung** | Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht.
 
 - **Nacherzählung**: Wiedergabe dessen, was in einem Text passiert. Sie sagt nicht, was es bedeutet.
 
-**Beispiel: Nacherzählen oder deuten?**
-
-**Nacherzählt:** „Die Maus sieht Mauern, läuft weiter und landet im letzten Zimmer.“ Alles steht so im
-Text. Der Satz sagt nicht, was es bedeutet.
-
-**Gedeutet:** „Die Mauern, die der Maus zuerst Halt geben, engen sie am Ende ein.“ Der Satz geht über die
-Ereignisse hinaus und bleibt am Text.
-
-**Probe:** Frag bei jedem Satz: Steht das so da, oder sage ich, was es bedeutet?
+**Merke: Frag bei jedem Satz: Steht das so da, oder sage ich, was es bedeutet?**
 
 ### Sätze zuordnen
 
@@ -72,13 +74,11 @@ Ordne jeden Satz seiner Stufe zu. Ein Beleg zeigt nur die Stelle. Eine Deutung s
 
 - Aufgabe `saetze-sortieren` (unten)
 
-- Aufgabe `nur-nacherzaehlt` (unten)
-
 - Aufgabe `absatz-deutet` (unten)
 
 ### Zitate einbauen
 
-Ein Zitat soll in deinen Satz passen und genau stimmen. Diese Regeln helfen.
+Im Absatz oben steht ein Zitat. Damit man dir glaubt, muss es genau stimmen und trotzdem in deinen Satz passen.
 
 - **Zitat**: Eine Stelle im Wortlaut des Textes, in Anführungszeichen und mit Zeilenangabe.
 
@@ -86,7 +86,7 @@ So baust du ein Zitat ein:
 - Regel | Beispiel
 - **Wortgetreu** in „…“, die Zeile in Klammern, der Punkt danach | Die Maus klagt, „die Welt wird enger mit jedem Tag“ (Z. 1).
 - **Grammatisch passend:** Dein Satz und das Zitat ergeben zusammen einen richtigen Satz | Die Maus merkt, dass „die Welt […] enger mit jedem Tag“ wird (Z. 1).
-- **Weglassen** zeigst du mit […], den Sinn änderst du nicht | Die Katze rät: „Du musst […] die Laufrichtung ändern“ (Z. 8).
+- **Weglassen** zeigst du mit […], den Sinn änderst du nicht | Die Maus freut sich über „rechts und links […] Mauern“ (Z. 4).
 - **Eigene Änderung** an Wort oder Wortform in [eckigen Klammern] | Die Maus sagt, dass sie „schon im letzten Zimmer [ist]“ (Z. 6).
 
 - Aufgabe `zitat-wortlaut` (unten)
@@ -96,6 +96,19 @@ So baust du ein Zitat ein:
 - Aufgabe `zitat-grammatik` (unten)
 
 - Aufgabe `zitat-aenderung` (unten)
+
+### Aufgabe nur-nacherzaehlt
+
+- Aufgabe: Welcher Satz über die „Kleine Fabel“ erzählt nur nach?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Enge, die die Maus spürt, steht für ein Leben ohne Wahl. – Von „Wahl“ steht nichts da.
+  - ✗ Der Rat der Katze kommt zu spät und wirkt deshalb wie Spott. – Wie der Rat wirkt, steht nicht da.
+  - ✓ Die Maus ist im letzten Zimmer, und in der Ecke steht die Falle. – Das gibt nur die Zeilen 6 und 7 wieder.
+  - ✗ Die Falle zeigt, dass der Weg der Maus kein gutes Ende haben kann. – Hier steht, was die Falle bedeutet.
+- Lösung: Die Maus ist im letzten Zimmer, und in der Ecke steht die Falle.
+- Erklärung: Nacherzählen wiederholt, was passiert. Deuten sagt, was es bedeutet.
+- Link: [../?via=tutor#nur-nacherzaehlt](../?via=tutor#nur-nacherzaehlt)
 
 ### Aufgabe saetze-sortieren
 
@@ -145,21 +158,7 @@ So baust du ein Zitat ein:
   - Nr. 37: Diese Sätze stammen aus Hauptteilen zur „Kleinen Fabel“. Auf welche Stufe der Treppe gehört jeder Satz? Beobachtung: Was steht da? · Beleg: Wo steht es? · Deutung: Was bedeutet es? - „Du musst nur die Laufrichtung ändern“ (Z. 8) - Die Maus sucht Halt und läuft gerade dadurch in die Enge. - Die Katze sagt der Maus, sie solle anders laufen. - Zuerst hat die Maus Angst vor der Weite, später sieht sie Mauern. - Der Rat der Katze wirkt wie Spott, weil er zu spät kommt. - In Zeile 7 heißt es: „dort im Winkel steht die Falle, in die ich laufe“. → Lösung: - „Du musst nur die Laufrichtung ändern“ (Z. 8) → Beleg: Wo steht es? - Die Maus sucht Halt und läuft gerade dadurch in die Enge. → Deutung: Was bedeutet es? - Die Katze sagt der Maus, sie solle anders laufen. → Beobachtung: Was steht da? - Zuerst hat die Maus Angst vor der Weite, später sieht sie Mauern. → Beobachtung: Was steht da? - Der Rat der Katze wirkt wie Spott, weil er zu spät kommt. → Deutung: Was bedeutet es? - In Zeile 7 heißt es: „dort im Winkel steht die Falle, in die ich laufe“. → Beleg: Wo steht es?
   - Nr. 38: Diese Sätze stammen aus Hauptteilen zur „Kleinen Fabel“. Auf welche Stufe der Treppe gehört jeder Satz? Beobachtung: Was steht da? · Beleg: Wo steht es? · Deutung: Was bedeutet es? - Dass die Maus „glücklich“ ist (Z. 3), zeigt, wie sehr die Weite sie bedrückt hat. - „Du musst nur die Laufrichtung ändern“ (Z. 8) - „die Welt wird enger mit jedem Tag“ (Z. 1) - Die Mauern, über die sich die Maus freut, werden ihr zum Gefängnis. - In Zeile 7 heißt es: „dort im Winkel steht die Falle, in die ich laufe“. - Am Ende frisst die Katze die Maus. → Lösung: - Dass die Maus „glücklich“ ist (Z. 3), zeigt, wie sehr die Weite sie bedrückt hat. → Deutung: Was bedeutet es? - „Du musst nur die Laufrichtung ändern“ (Z. 8) → Beleg: Wo steht es? - „die Welt wird enger mit jedem Tag“ (Z. 1) → Beleg: Wo steht es? - Die Mauern, über die sich die Maus freut, werden ihr zum Gefängnis. → Deutung: Was bedeutet es? - In Zeile 7 heißt es: „dort im Winkel steht die Falle, in die ich laufe“. → Beleg: Wo steht es? - Am Ende frisst die Katze die Maus. → Beobachtung: Was steht da?
   - Nr. 39: Diese Sätze stammen aus Hauptteilen zur „Kleinen Fabel“. Auf welche Stufe der Treppe gehört jeder Satz? Beobachtung: Was steht da? · Beleg: Wo steht es? · Deutung: Was bedeutet es? - Zuerst hat die Maus Angst vor der Weite, später sieht sie Mauern. - Die Katze sagt der Maus, sie solle anders laufen. - Die Mauern, über die sich die Maus freut, werden ihr zum Gefängnis. - Die Maus sucht Halt und läuft gerade dadurch in die Enge. - Am Ende frisst die Katze die Maus. - „Du musst nur die Laufrichtung ändern“ (Z. 8) → Lösung: - Zuerst hat die Maus Angst vor der Weite, später sieht sie Mauern. → Beobachtung: Was steht da? - Die Katze sagt der Maus, sie solle anders laufen. → Beobachtung: Was steht da? - Die Mauern, über die sich die Maus freut, werden ihr zum Gefängnis. → Deutung: Was bedeutet es? - Die Maus sucht Halt und läuft gerade dadurch in die Enge. → Deutung: Was bedeutet es? - Am Ende frisst die Katze die Maus. → Beobachtung: Was steht da? - „Du musst nur die Laufrichtung ändern“ (Z. 8) → Beleg: Wo steht es?
-  - Nr. 40: Diese Sätze stammen aus Hauptteilen zur „Kleinen Fabel“. Auf welche Stufe der Treppe gehört jeder Satz? Beobachtung: Was steht da? · Beleg: Wo steht es? · Deutung: Was bedeutet es? - Am Ende frisst die Katze die Maus. - Zuerst hat die Maus Angst vor der Weite, später sieht sie Mauern. - „war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah“ (Z. 3–4) - In Zeile 7 heißt es: „dort im Winkel steht die Falle, in die ich laufe“. - Die Maus sucht Halt und läuft gerade dadurch in die Enge. - Die Mauern, über die sich die Maus freut, werden ihr zum Gefängnis. → Lösung: - Am Ende frisst die Katze die Maus. → Beobachtung: Was steht da? - Zuerst hat die Maus Angst vor der Weite, später sieht sie Mauern. → Beobachtung: Was steht da? - „war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah“ (Z. 3–4) → Beleg: Wo steht es? - In Zeile 7 heißt es: „dort im Winkel steht die Falle, in die ich laufe“. → Beleg: Wo steht es? - Die Maus sucht Halt und läuft gerade dadurch in die Enge. → Deutung: Was bedeutet es? - Die Mauern, über die sich die Maus freut, werden ihr zum Gefängnis. → Deutung: Was bedeutet es?
-- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe nur-nacherzaehlt
-
-- Aufgabe: Welcher Satz über die „Kleine Fabel“ erzählt nur nach?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Enge, die die Maus spürt, steht für ein Leben ohne Wahl. – Von „Wahl“ steht nichts da.
-  - ✗ Der Rat der Katze kommt zu spät und wirkt deshalb wie Spott. – Wie der Rat wirkt, steht nicht da.
-  - ✓ Die Maus ist im letzten Zimmer, und in der Ecke steht die Falle. – Das gibt nur die Zeilen 6 und 7 wieder.
-  - ✗ Die Falle zeigt, dass der Weg der Maus kein gutes Ende haben kann. – Hier steht, was die Falle bedeutet.
-- Lösung: Die Maus ist im letzten Zimmer, und in der Ecke steht die Falle.
-- Erklärung: Nacherzählen wiederholt, was passiert. Deuten sagt, was es bedeutet.
-- Link: [../?via=tutor#nur-nacherzaehlt](../?via=tutor#nur-nacherzaehlt)
+- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe absatz-deutet
 
@@ -169,6 +168,7 @@ So baust du ein Zitat ein:
   - ✓ Der Rat der Katze klingt am Ende wie Spott. – Das schließt du aus Zeile 8 und 9.
   - ✓ Die Maus hat keine Richtung mehr, die sie retten könnte. – Das folgt aus Falle und Katze.
   - ✗ Die Maus sagt, die Welt werde jeden Tag enger. – Das gibt nur Zeile 1 wieder.
+  - ✗ Am Ende zeigt sich, dass die Katze die Maus frisst. – Das klingt nach einem Ergebnis, gibt aber nur Zeile 9 wieder.
   - ✓ Die Mauern sind für die Maus zuerst Schutz und dann Gefahr. – Er sagt, was die Mauern bedeuten.
 - Lösung: Der Rat der Katze klingt am Ende wie Spott.; Die Maus hat keine Richtung mehr, die sie retten könnte.; Die Mauern sind für die Maus zuerst Schutz und dann Gefahr.
 - Erklärung: Eine Deutung sagt mehr, als wörtlich dasteht.
@@ -195,7 +195,7 @@ So baust du ein Zitat ein:
   - ✗ Die Maus sagt: „die Welt wird mit jedem Tag“ (Z. 1). – Das Wort „enger“ fehlt ohne Zeichen, und der Sinn ändert sich.
   - ✓ Die Maus sagt: „die Welt wird enger […]“ (Z. 1). – […] zeigt die Lücke, der Sinn bleibt.
   - ✗ Die Maus sagt: „die […] wird“ (Z. 1). – So bleibt kein Sinn übrig.
-  - ✗ Die Maus sagt: „die Welt wird enger“ mit jedem Tag (Z. 1). – „Mit jedem Tag“ gehört mit ins Zitat.
+  - ✗ Die Maus sagt: „die Welt wird […] jedem Tag“ (Z. 1). – Die Lücke ist markiert, aber ohne „enger mit“ ergibt das Zitat keinen Sinn mehr.
 - Lösung: Die Maus sagt: „die Welt wird enger […]“ (Z. 1).
 - Erklärung: Lücken zeigt […], der Sinn bleibt.
 - Link: [../?via=tutor#zitat-auslassung](../?via=tutor#zitat-auslassung)
@@ -218,10 +218,10 @@ So baust du ein Zitat ein:
 - Aufgabe: In Zeile 2 sagt die Maus: „dass ich Angst hatte“. Du schreibst über die Maus. Welcher Satz ändert „ich“ richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Welt war so breit, „dass sie Angst hatte“ (Z. 2). – Deine Änderung ist nicht markiert.
-  - ✗ Die Welt war so breit, „dass (sie) Angst hatte“ (Z. 2). – Runde Klammern zeigen keine Änderung.
-  - ✗ Die Welt war so breit, „dass […] Angst hatte“ (Z. 2). – Jetzt fehlt, wer Angst hatte.
-  - ✓ Die Welt war so breit, „dass [sie] Angst hatte“ (Z. 2). – Du zeigst: Das Wort hast du eingesetzt.
-- Lösung: Die Welt war so breit, „dass [sie] Angst hatte“ (Z. 2).
+  - ✗ Die Maus berichtet, die Welt sei so breit gewesen, „dass sie Angst hatte“ (Z. 2). – Deine Änderung ist nicht markiert.
+  - ✗ Die Maus berichtet, die Welt sei so breit gewesen, „dass (sie) Angst hatte“ (Z. 2). – Runde Klammern zeigen keine Änderung.
+  - ✗ Die Maus berichtet, die Welt sei so breit gewesen, „dass […] Angst hatte“ (Z. 2). – Jetzt fehlt, wer Angst hatte.
+  - ✓ Die Maus berichtet, die Welt sei so breit gewesen, „dass [sie] Angst hatte“ (Z. 2). – Du zeigst: Das Wort hast du eingesetzt.
+- Lösung: Die Maus berichtet, die Welt sei so breit gewesen, „dass [sie] Angst hatte“ (Z. 2).
 - Erklärung: Eigene Änderungen stehen in eckigen Klammern.
 - Link: [../?via=tutor#zitat-aenderung](../?via=tutor#zitat-aenderung)

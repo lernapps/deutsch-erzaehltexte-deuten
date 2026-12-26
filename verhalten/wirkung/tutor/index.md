@@ -43,19 +43,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Kamera verschieben, die Wirkung beschreiben und eine Beobachtung mit Beleg formulieren.
 
+Du kannst das Erzählverhalten am Text erkennen. Aber wozu ist das gut? Wenn du selbst eine Geschichte schreibst,
+entscheidest du damit, ob deine Leser mitzittern, lächeln oder rätseln. Und wenn du eine liest, merkst du, wie sie
+dieses Gefühl macht.
+
 ### Verschieb die Kamera
 
-Die Szene „Der Kuchen“ startet personal. Stell auf **auktorial** und lies noch einmal. Was weißt du jetzt, was Lina nicht wissen kann? Stell dann auf **neutral**: Was fehlt dir nun? Unterstrichen sind die Wörter, die gegenüber der Fassung davor neu sind.
+Lina hat gebacken, und der Kuchen ist in der Mitte eingesunken. Stell von **personal** auf **auktorial** und
+lies noch einmal: Hast du noch dasselbe Gefühl für Lina? Stell dann auf **neutral**. Unterstrichen sind die
+Wörter, die gegenüber der Fassung davor neu sind.
 
 Interaktiv: Die Szene „Der Kuchen“ in drei Fassungen. Personal: „Hoffentlich merkte keiner, dass die Mitte eingesunken war!“ Auktorial: „Backen, das sei schon verraten, gehörte nicht zu ihren Stärken.“ Neutral: „In der Mitte war er eingesunken.“
 
-### Die Wirkung
+### Was sich mit der Kamera ändert
 
-Was ein Erzählverhalten oft bewirkt:
-- Erzählverhalten | Wirkung
-- auktorial | Du hast den Überblick und hältst etwas Abstand. Vorauswissen und Kommentare lenken, wie du alles verstehst.
-- personal | Du erlebst mit der Figur mit. Weil du nicht mehr weißt als sie, kannst du dich mit ihr irren.
-- neutral | Niemand erklärt dir etwas. Du musst aus Verhalten und Rede selbst schließen, was in den Figuren vorgeht.
+Lina hofft, dass keiner den Kuchen bemerkt. Solange du personal in ihrem Kopf bist, hoffst du mit, und weil du
+nicht mehr weißt als sie, kannst du dich auch mit ihr irren. Sagt dir eine auktoriale Stimme, dass Backen nicht
+ihre Stärke war, lehnst du dich zurück: Du hast den Überblick und hältst etwas Abstand. Und neutral erklärt dir
+niemand etwas. Du siehst nur den eingesunkenen Kuchen und musst selbst schließen, wie es Lina geht. Das sind
+häufige Wirkungen, keine festen: Ob sie eintreten, zeigt die einzelne Stelle.
+
+**Merke: Frag bei der Wirkung, was du weißt und was die Figur weiß.**
 
 - Aufgabe `welche-wirkung` (unten)
 
@@ -65,13 +73,10 @@ Was erlebst du beim Lesen? Ordne jedem Satz die passende Wirkung zu.
 
 ### Von der Erzählweise zur Beobachtung
 
-Wenn du später einen Text deutest, beginnst du mit **Beobachtungen**: Was steht da, und wie wird erzählt? Eine gute Beobachtung zum Erzählverhalten nennt das Verhalten, das **Signal** und die **Zeile**. Sie urteilt noch nicht und erzählt nicht nur nach.
-
-**Beispiel: Ein Beispiel**
-
-Text, Zeile 1: „Milo zählte das Geld noch einmal.“ Zeile 2: „Ob es wirklich reichte?“
-
-Beobachtung: „Der Erzähler verhält sich personal, denn in Zeile 2 steht Milos Frage: ‚Ob es wirklich reichte?‘“
+Wenn du später einen Text deutest, beginnst du mit **Beobachtungen**: Was steht da, und wie wird erzählt? Damit
+man deine Beobachtung nachprüfen kann, zeigst du gleich den **Beleg**: das Signal mit Zeile. Steht in Zeile 2
+„Ob es wirklich reichte?“, schreibst du: „Der Erzähler verhält sich personal, denn in Zeile 2 steht Milos Frage:
+‚Ob es wirklich reichte?‘“ Geurteilt oder nur nacherzählt wird dabei nicht.
 
 - Aufgabe `gute-beobachtung` (unten)
 
@@ -157,25 +162,25 @@ Beobachtung: „Der Erzähler verhält sich personal, denn in Zeile 2 steht Milo
 
 ### Aufgabe wirkung-beschreiben
 
-- Aufgabe: Vergleiche die beiden Fassungen. Beschreibe in zwei bis drei Sätzen, was sich an der **Wirkung** ändert, wenn die Kamera von personal zu auktorial wechselt. Schreib danach **eine Beobachtung** zum Erzählverhalten in Fassung B, mit Zeile.
+- Aufgabe: Deine Freundin Leyla schreibt eine Geschichte für die Schülerzeitung und schickt dir zwei Anfänge. Ihre Nachricht: „Die Leser sollen bis zum Schluss mit Jule mitzittern. Welchen Anfang soll ich nehmen? Beide sind in der Er-Form, also ist es doch egal, oder?“ Antworte ihr in vier bis fünf Sätzen: Welchen Anfang, warum, und was macht der andere mit dem Zittern?
 - Material:
-  - Fassung A: Jede Zahl ist eine Zeile:
+  - Anfang A: Jede Zahl ist eine Zeile:
   - - Zeile | Wortlaut
   - - 1 | Jule klopfte an die Tür des Nachbarn.
   - - 2 | Hoffentlich war er nicht wütend wegen der Scheibe!
   - - 3 | Schritte kamen näher, und Jules Mund wurde trocken.
-  - Fassung B: Jede Zahl ist eine Zeile:
+  - Anfang B: Jede Zahl ist eine Zeile:
   - - Zeile | Wortlaut
   - - 1 | Jule klopfte an die Tür des Nachbarn.
   - - 2 | Dass er über die Scheibe nur lachen würde, ahnte sie nicht.
   - - 3 | So ist es oft: Vor der Tür ist die Angst am größten.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du sagst, was die Leser in Fassung B wissen, was Jule nicht weiß. Quelle: [/verhalten/wirkung/#wirkung](../../../verhalten/wirkung/#wirkung)
-  - P2 (Inhalt) Du beschreibst, wie sich das Miterleben und die Spannung ändern. Quelle: [/verhalten/wirkung/#wirkung](../../../verhalten/wirkung/#wirkung)
-  - P3 (Inhalt) Deine Beobachtung nennt das Verhalten, ein Signal und die Zeile. Quelle: [/verhalten/wirkung/#beobachtung](../../../verhalten/wirkung/#beobachtung)
-  - P4 (Form) Du schreibst ganze Sätze und begründest mit „weil“ oder „denn“.
-- Musterantwort: Zum Beispiel: „In Fassung A bange ich mit Jule, weil ich nur ihre Sorge kenne. In Fassung B weiß ich schon, dass der Nachbar lachen wird. Deshalb bin ich weniger angespannt und schaue mit etwas Abstand auf ihre Angst.“ Beobachtung: „Der Erzähler verhält sich in Fassung B auktorial, denn in Zeile 2 weiß er, was Jule noch nicht ahnt.“ Auch ein Kommentar aus Zeile 3 ist ein gutes Signal. Andere Formulierungen der Wirkung passen ebenfalls, wenn du sie begründest.
-- Tipp der App: Frag dich zuerst, ob du beim Lesen von Fassung B noch Angst um Jule hast.
+  - P1 (Inhalt) Ich rate zu A: In Zeile 2 steht Jules Sorge, und die Leser wissen nicht mehr als sie (personal). Quelle: [/verhalten/wirkung/#wirkung](../../../verhalten/wirkung/#wirkung)
+  - P2 (Inhalt) B verrät in Zeile 2, dass der Nachbar lachen wird. Wer das weiß, zittert kaum noch mit. Quelle: [/verhalten/wirkung/#wirkung](../../../verhalten/wirkung/#wirkung)
+  - P3 (Inhalt) In Zeile 3 von B kommentiert die Stimme („So ist es oft“): Das schafft Abstand, sie ist auktorial. Quelle: [/verhalten/drei-arten/#regel](../../../verhalten/drei-arten/#regel)
+  - P4 (Inhalt) Es ist nicht egal: Beide Anfänge haben die Er-Form, aber ein verschiedenes Erzählverhalten. Quelle: [/verhalten/drei-arten/#regel](../../../verhalten/drei-arten/#regel)
+- Musterantwort: „Nimm Anfang A. In Zeile 2 steht Jules Sorge, und deine Leser wissen nicht mehr als sie, also bangen sie mit. In B verrätst du schon in Zeile 2, dass der Nachbar lachen wird, dann ist die Spannung weg. Außerdem kommentiert die Stimme in Zeile 3 und hält die Leser auf Abstand. Egal ist es also nicht: Beide stehen in der Er-Form, aber A ist personal und B auktorial.“
+- Tipp der App: Frag dich bei jedem Anfang, ob du beim Lesen noch Angst um Jule hast.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#wirkung-beschreiben](../?via=tutor#wirkung-beschreiben)

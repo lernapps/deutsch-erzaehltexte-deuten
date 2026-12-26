@@ -45,14 +45,14 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Ich-Erzähler oder Er- bzw. Sie-Erzähler.
 
-Kannst du das schon? Ich kann bestimmen, ob ein Ich-Erzähler oder ein Er- bzw. Sie-Erzähler erzählt, und die Wirkung beschreiben.
+Eine Freundin schreibt dir: „Gestern hat mich der Nachbar angeschrien.“ Dein Bruder erzählt später: „Der Nachbar
+hat sie angeschrien.“ Dasselbe Ereignis, aber eine andere Stimme. In diesem Kapitel fragst du, wie so eine Stimme
+in einer Geschichte lenkt, was du erfährst. Zuerst brauchst du die Frage, **wer** erzählt.
 
-So findest du die **Erzählform**: Lass in Gedanken alles weg, was in Anführungszeichen steht. Heißt die Hauptfigur in den übrigen Sätzen „ich“, ist es die Ich-Form. Heißt sie „er“, „sie“ oder beim Namen, ist es die Er-/Sie-Form.
-
-Dieselbe Sekunde in zwei Erzählformen:
-- Erzählform | Satz | Wirkung
-- Ich-Form | Ich drückte auf die Klingel und wartete. | Die Figur erzählt selbst. Das wirkt oft nah.
-- Er-/Sie-Form | Maja drückte auf die Klingel und wartete. | Eine Erzählstimme nennt die Figur. Wie nah du ihr bist, sagt die Form allein noch nicht.
+Das ist die **Erzählform**. Lass in Gedanken alles weg, was in Anführungszeichen steht. Heißt die Hauptfigur in
+den übrigen Sätzen „ich“, ist es die Ich-Form: „Ich drückte auf die Klingel und wartete.“ Heißt sie „er“, „sie“
+oder beim Namen, ist es die Er-/Sie-Form: „Maja drückte auf die Klingel und wartete.“ Wie nah du der Figur kommst,
+sagt die Form allein noch nicht. Genau darum geht es auf den nächsten Seiten.
 
 - Aufgabe `rede-ich` (unten)
 

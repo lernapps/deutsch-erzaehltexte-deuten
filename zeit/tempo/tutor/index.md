@@ -43,17 +43,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Zeitraffung, Zeitdeckung und Zeitdehnung an Textstellen erkennen.
 
+Du kannst die beiden Uhren getrennt ablesen. Jetzt vergleichst du sie. Das brauchst du, sobald du sagen willst,
+warum eine Szene wie in Zeitlupe wirkt oder warum ein ganzer Sommer so schnell vorbei ist.
+
+### Zum Nachspielen
+
+- Aufgabe `nachspielen` (unten)
+
 ### Drei Tempos
 
-Nach dieser Seite kannst du sagen: **Ich kann Zeitraffung, Zeitdeckung und Zeitdehnung erkennen.**
-
-Vergleiche immer die beiden Uhren: die erzählte Zeit in der Geschichte und die Erzählzeit beim Lesen.
-
-Woran erkennst du die drei Tempos?:
-- Tempo | Beispiel
-- **Zeitraffung** | „Die Jahre vergingen.“
-- **Zeitdeckung** | „Komm her“, sagte sie.
-- **Zeitdehnung** | Ein Blinzeln in fünf Sätzen
+Bei „Die Jahre vergingen“ läuft die Uhr in der Geschichte weit voraus, beim Ball und den vielen Gedanken läuft
+deine Lese-Uhr länger, bei „Komm mal her“ gehen beide etwa gleich. Diese drei Fälle heißen so:
 
 - **Zeitraffung**: Die erzählte Zeit ist länger als die Erzählzeit.
 
@@ -61,20 +61,15 @@ Woran erkennst du die drei Tempos?:
 
 - **Zeitdehnung**: Die Erzählzeit ist länger als die erzählte Zeit.
 
-**Merke: Die Probe**
-
-Spiel die Stelle nach und lies dabei laut mit. Bist du viel früher fertig als das Geschehen, ist es Raffung. Bist du gleichzeitig fertig, Deckung. Liest du noch, wenn alles schon passiert ist, Dehnung.
-
-### Das Tempo einstellen
-
 - Aufgabe `tempo-bestimmen` (unten)
 
-**Beispiel: Der typische Fehler**
+Viel Zeit heißt nicht Dehnung. „Über viele Jahre hinweg wuchs der Baum.“ erzählt von Jahren in einer Zeile:
+Gerade deshalb ist es **Raffung**.
 
-„Über viele Jahre hinweg wuchs der Baum.“ Jemand sagt: „Viel Zeit, also Dehnung.“
+**Merke: Spiel die Stelle nach und lies dabei mit. Bist du früher fertig als das Spiel, ist es Raffung; liest du
+noch, wenn alles passiert ist, ist es Dehnung.**
 
-Falsch herum: Dehnung heißt, das **Erzählen** dauert länger als das Geschehen. Hier vergehen Jahre in einem Satz,
-das ist **Raffung**.
+### Das Tempo einstellen
 
 - Aufgabe `tempo-waehlen` (unten)
 
@@ -83,6 +78,18 @@ das ist **Raffung**.
 - Aufgabe `tempo-sortieren` (unten)
 
 - Aufgabe `tempo-irrtum` (unten)
+
+### Aufgabe nachspielen
+
+- Aufgabe: Du liest eine Stelle laut und jemand spielt dabei nach, was geschieht. Bei welcher seid ihr etwa gleichzeitig fertig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Die Jahre vergingen, und aus dem kleinen Kind wurde eine Frau.“ – Das Vorlesen dauert Sekunden, das Nachspielen würde Jahre dauern.
+  - ✓ „Komm mal her und setz dich zu mir“, sagte sie ganz leise. – Der Satz, den sie sagt, dauert beim Sprechen etwa so lange wie beim Lesen.
+  - ✗ Sie sah den Ball kommen, dachte an gestern, an morgen, an Mama. – Der Ball ist im Nu da. Für all die Gedanken brauchst du beim Lesen länger.
+- Lösung: „Komm mal her und setz dich zu mir“, sagte sie ganz leise.
+- Erklärung: Die erzählte Zeit und die Erzählzeit können gleich lang sein, müssen es aber nicht.
+- Link: [../?via=tutor#nachspielen](../?via=tutor#nachspielen)
 
 ### Aufgabe tempo-bestimmen
 
@@ -136,8 +143,7 @@ das ist **Raffung**.
   - Nr. 20: Der Regler steht fest. Wähle die Fassung, die zu diesem Tempo passt. Tempo: Zeitraffung **Fassung 1** 1. „Ist er fertig?“, fragte Ida. 2. „Noch nicht“, sagte Ole und öffnete die Ofentür. 3. Er stach mit einem Holzstab in die Mitte. 4. „Da klebt noch Teig dran.“ **Fassung 2** 1. Die Form glitt aus dem Lappen. 2. Ole sah, wie sie sich langsam drehte, wie ein Rand sich hob. 3. Er dachte an die Eier, an die Butter, an Idas Gesicht. 4. Noch hatte der Kuchen den Boden nicht berührt. **Fassung 3** 1. Drei Wochen lang probierte Ole jeden Samstag ein neues Rezept. 2. Zweimal brannte der Kuchen an, einmal fiel er zusammen. 3. Erst im Mai gelang ihm einer, den alle essen wollten. 4. Danach buk er das ganze Jahr über nichts anderes. → Lösung: Fassung 3
   - Nr. 21: Der Regler steht fest. Wähle die Fassung, die zu diesem Tempo passt. Tempo: Zeitdehnung **Fassung 1** 1. Drei Wochen lang probierte Ole jeden Samstag ein neues Rezept. 2. Zweimal brannte der Kuchen an, einmal fiel er zusammen. 3. Erst im Mai gelang ihm einer, den alle essen wollten. 4. Danach buk er das ganze Jahr über nichts anderes. **Fassung 2** 1. „Ist er fertig?“, fragte Ida. 2. „Noch nicht“, sagte Ole und öffnete die Ofentür. 3. Er stach mit einem Holzstab in die Mitte. 4. „Da klebt noch Teig dran.“ **Fassung 3** 1. Die Form glitt aus dem Lappen. 2. Ole sah, wie sie sich langsam drehte, wie ein Rand sich hob. 3. Er dachte an die Eier, an die Butter, an Idas Gesicht. 4. Noch hatte der Kuchen den Boden nicht berührt. → Lösung: Fassung 3
   - Nr. 22: Der Regler steht fest. Wähle die Fassung, die zu diesem Tempo passt. Tempo: Zeitdehnung **Fassung 1** 1. Nuri schob das Boot ins Wasser. 2. „Halt das Seil fest!“, rief er. 3. Mia wickelte es zweimal um ihre Hand. 4. „Ich hab es. Steig ein.“ **Fassung 2** 1. Den ganzen Winter über baute Nuri an dem Boot. 2. Er sägte, schliff und strich, Abend für Abend. 3. Im Frühling war der Rumpf dicht. 4. Im Sommer fuhr er damit bis ans Ende des Sees. **Fassung 3** 1. Sein Fuß rutschte auf dem nassen Brett. 2. Der Himmel kippte, weiß und sehr weit. 3. Er konnte jeden Tropfen sehen, der von seinem Schuh flog. 4. Er überlegte in aller Ruhe, ob das Wasser wohl kalt sei. → Lösung: Fassung 3
-  - Nr. 23: Der Regler steht fest. Wähle die Fassung, die zu diesem Tempo passt. Tempo: Zeitraffung **Fassung 1** 1. Nuri schob das Boot ins Wasser. 2. „Halt das Seil fest!“, rief er. 3. Mia wickelte es zweimal um ihre Hand. 4. „Ich hab es. Steig ein.“ **Fassung 2** 1. Sein Fuß rutschte auf dem nassen Brett. 2. Der Himmel kippte, weiß und sehr weit. 3. Er konnte jeden Tropfen sehen, der von seinem Schuh flog. 4. Er überlegte in aller Ruhe, ob das Wasser wohl kalt sei. **Fassung 3** 1. Den ganzen Winter über baute Nuri an dem Boot. 2. Er sägte, schliff und strich, Abend für Abend. 3. Im Frühling war der Rumpf dicht. 4. Im Sommer fuhr er damit bis ans Ende des Sees. → Lösung: Fassung 3
-- Hier stehen die Nummern 1 bis 23 von 54. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 22 von 54. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe tempo-sortieren
 

@@ -43,32 +43,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Zu einer Geschichte Angaben zu Entstehungszeit, Epoche und Leben unterscheiden.
 
-### Eine Säule neben der Treppe
-
-Ich kann einen Erzähltext mit seiner **Entstehungszeit** und mit dem **Leben** seiner Autorin oder seines Autors
-in Beziehung setzen.
-
-Neben die Belege aus dem Text kommt Wissen von außen, der **Kontext**. Er hilft dir zu verstehen, warum eine
-Stelle so wirkt.
-
-Welche Arten von Kontext gibt es?:
-- Art | Frage
-- **Entstehungszeit** | Wann und unter welchen Umständen entstand der Text?
-- **Epoche** | Welche Art zu schreiben hatten damals mehrere gemeinsam?
-- **Leben** | Was weiß man über die Autorin oder den Autor?
-
-- **Kontext**: Wissen von außen zum Text, etwa zur Entstehungszeit, zur Epoche oder zum Leben. Er kann eine Deutung stützen, ersetzt aber keinen Beleg.
-
-**Beispiel: Der typische Fehler**
-
-„Der Autor war im Krieg, also war auch der Erzähler im Krieg.“ Der **Erzähler** gehört zum Text, die
-**Autorin** oder der **Autor** lebt in unserer Welt.
+Bisher zählte nur, was im Text steht. Manche Stellen versteht man aber erst, wenn man weiß, woher ein Text kommt.
+So ist es auch, wenn ein alter Mensch sagt: „Wir hatten damals nichts.“ Was das heißt, verstehst du erst, wenn du
+weißt, von welcher Zeit die Rede ist.
 
 ### Die Geschichte
 
-Lies zuerst die Geschichte, ohne Wissen über den Autor. Borchert setzt bei wörtlicher Rede keine Anführungszeichen.
+Ein Junge hält tagelang an einer Ruine Wache. Lies zuerst die Geschichte, ohne Wissen über den Autor. Borchert setzt bei wörtlicher Rede keine Anführungszeichen.
 
 Interaktiv: Das hohle Fenster in der vereinsamten Mauer gähnte blaurot voll früher Abendsonne. Staubgewölke flimmerte zwischen den steilgereckten Schornsteinresten. Die Schuttwüste döste. Er hatte die Augen zu. Mit einmal wurde es noch dunkler. Er merkte, dass jemand gekommen war und nun vor ihm stand, dunkel, leise. Jetzt haben sie mich! dachte er. Aber als er ein bisschen blinzelte, sah er nur zwei etwas ärmlich behoste Beine. Die standen ziemlich krumm vor ihm, dass er zwischen ihnen hindurchsehen konnte. Er riskierte ein kleines Geblinzel an den Hosenbeinen hoch und erkannte einen älteren Mann. Der hatte ein Messer und einen Korb in der Hand. Und etwas Erde an den Fingerspitzen. Du schläfst hier wohl, was? fragte der Mann und sah von oben auf das Haargestrüpp herunter. Jürgen blinzelte zwischen den Beinen des Mannes hindurch in die Sonne und sagte: Nein, ich schlafe nicht. Ich muss hier aufpassen. Der Mann nickte: So, dafür hast du wohl den großen Stock da? Ja, antwortete Jürgen mutig und hielt den Stock fest. Worauf passt du denn auf? Das kann ich nicht sagen. Er hielt die Hände fest um den Stock. Wohl auf Geld, was? Der Mann setzte den Korb ab und wischte das Messer an seinem Hosenboden hin und her. Nein, auf Geld überhaupt nicht, sagte Jürgen verächtlich. Auf ganz etwas anderes. Na, was denn? Ich kann es nicht sagen. Was anderes eben. Na, denn nicht. Dann sage ich dir natürlich auch nicht, was ich hier im Korb habe. Der Mann stieß mit dem Fuß an den Korb und klappte das Messer zu. Pah, kann mir denken, was in dem Korb ist, meinte Jürgen geringschätzig, Kaninchenfutter. Donnerwetter, ja! sagte der Mann verwundert, bist ja ein fixer Kerl. Wie alt bist du denn? Neun. Oha, denk mal an, neun also. Dann weißt du ja auch, wie viel drei mal neun sind, wie? Klar, sagte Jürgen und um Zeit zu gewinnen, sagte er noch: Das ist ja ganz leicht. Und er sah durch die Beine des Mannes hindurch. Dreimal neun, nicht? fragte er noch mal, siebenundzwanzig. Das wusste ich gleich. Stimmt, sagte der Mann, genau so viel Kaninchen habe ich. Jürgen machte einen runden Mund: Siebenundzwanzig? Du kannst sie sehen. Viele sind noch ganz jung. Willst du? Ich kann doch nicht. Ich muss doch aufpassen, sagte Jürgen unsicher. Immerzu? fragte der Mann, nachts auch? Nachts auch. Immerzu. Immer. Jürgen sah an den krummen Beinen hoch. Seit Sonnabend schon, flüsterte er. Aber gehst du denn gar nicht nach Hause? Du musst doch essen. Jürgen hob einen Stein hoch. Da lag ein halbes Brot. Und eine Blechschachtel. Du rauchst? fragte der Mann, hast du denn eine Pfeife? Jürgen fasste seinen Stock fest an und sagte zaghaft: Ich drehe. Pfeife mag ich nicht. Schade, der Mann bückte sich zu seinem Korb, die Kaninchen hättest du ruhig mal ansehen können. Vor allem die Jungen. Vielleicht hättest du dir eines ausgesucht. Aber du kannst hier ja nicht weg. Nein, sagte Jürgen traurig, nein nein. Der Mann nahm den Korb und richtete sich auf. Na ja, wenn du hierbleiben musst – schade. Und er drehte sich um. Wenn du mich nicht verrätst, sagte Jürgen da schnell, es ist wegen den Ratten. Die krummen Beine kamen einen Schritt zurück: Wegen den Ratten? Ja, die essen doch von Toten. Von Menschen. Da leben sie doch von. Wer sagt das? Unser Lehrer. Und du passt nun auf die Ratten auf? fragte der Mann. Auf die doch nicht! Und dann sagte er ganz leise: Mein Bruder, der liegt nämlich da unten. Da. Jürgen zeigte mit dem Stock auf die zusammengesackten Mauern. Unser Haus kriegte eine Bombe. Mit einmal war das Licht weg im Keller. Und er auch. Wir haben noch gerufen. Er war viel kleiner als ich. Erst vier. Er muss hier ja noch sein. Er ist doch viel kleiner als ich. Der Mann sah von oben auf das Haargestrüpp. Aber dann sagte er plötzlich: Ja, hat euer Lehrer euch denn nicht gesagt, dass die Ratten nachts schlafen? Nein, flüsterte Jürgen und sah mit einmal ganz müde aus, das hat er nicht gesagt. Na, sagte der Mann, das ist aber ein Lehrer, wenn er das nicht mal weiß. Nachts schlafen die Ratten doch. Nachts kannst du ruhig nach Hause gehen. Nachts schlafen sie immer. Wenn es dunkel wird, schon. Jürgen machte mit seinem Stock kleine Kuhlen in den Schutt. Lauter kleine Betten sind das, dachte er, alles kleine Betten. Da sagte der Mann (und seine krummen Beine waren ganz unruhig dabei): Weißt du was? Jetzt füttere ich schnell meine Kaninchen und wenn es dunkel wird, hole ich dich ab. Vielleicht kann ich eins mitbringen. Ein kleines oder, was meinst du? Jürgen machte kleine Kuhlen in den Schutt. Lauter kleine Kaninchen. Weiße, graue, weißgraue. Ich weiß nicht, sagte er leise und sah auf die krummen Beine, wenn sie wirklich nachts schlafen. Der Mann stieg über die Mauerreste weg auf die Straße. Natürlich, sagte er von da, euer Lehrer soll einpacken, wenn er das nicht mal weiß. Da stand Jürgen auf und fragte: Wenn ich eins kriegen kann? Ein weißes vielleicht? Ich will mal versuchen, rief der Mann schon im Weggehen, aber du musst hier so lange warten. Ich gehe dann mit dir nach Hause, weißt du? Ich muss deinem Vater doch sagen, wie so ein Kaninchenstall gebaut wird. Denn das müsst ihr ja wissen. Ja, rief Jürgen, ich warte. Ich muss ja noch aufpassen, bis es dunkel wird. Ich warte bestimmt. Und er rief: Wir haben auch noch Bretter zu Hause. Kistenbretter, rief er. Aber das hörte der Mann schon nicht mehr. Er lief mit seinen krummen Beinen auf die Sonne zu. Die war schon rot vom Abend und Jürgen konnte sehen, wie sie durch die Beine hindurchschien, so krumm waren sie. Und der Korb schwenkte aufgeregt hin und her. Kaninchenfutter war da drin. Grünes Kaninchenfutter, das war etwas grau vom Schutt.
+
+- Aufgabe `offene-frage` (unten)
+
+### Wissen, das neben dem Text steht
+
+Die Geschichte erzählt von einer Bombe und einer Ruine, aber nicht, in welchem Jahr. Wer sie 1947 las, musste
+das nicht fragen. Du heute schon. Solches Wissen von außen heißt **Kontext**. Es kann zeigen, **wann** und unter
+welchen Umständen ein Text entstand (Entstehungszeit), was damals **viele** Texte gemeinsam hatten (Epoche), oder
+was man über die **Autorin oder den Autor** weiß (Leben). Vorsicht beim letzten: Ein Autor kann im Krieg gewesen
+sein, ohne dass eine seiner Figuren es war.
+
+**Merke: Frag bei jeder Angabe, ob sie von der Zeit, von vielen Texten oder von einer Person spricht.**
+
+- **Kontext**: Wissen von außen zum Text, etwa zur Entstehungszeit, zur Epoche oder zum Leben. Er kann eine Deutung stützen, ersetzt aber keinen Beleg.
 
 ### Was man von außen weiß
 
@@ -80,14 +77,14 @@ französischer Gefangenschaft und kam schwer krank nach Hamburg zurück. Er star
 ([LeMO, Biografie Wolfgang Borchert](https://www.hdg.de/lemo/biografie/wolfgang-borchert),
 [Wikipedia, Wolfgang Borchert](https://de.wikipedia.org/wiki/Wolfgang_Borchert))
 
-Hamburg war seit 1943 durch Luftangriffe stark zerstört
-([Wikipedia, Operation Gomorrha](https://de.wikipedia.org/wiki/Operation_Gomorrha)).
-
 **Entstehungszeit:** Die Geschichte entstand im Januar 1947 und erschien im selben Jahr in dem Buch „An diesem
 Dienstag“ ([Wikipedia, Nachts schlafen die Ratten doch](https://de.wikipedia.org/wiki/Nachts_schlafen_die_Ratten_doch)).
 Viele Menschen lebten damals in Trümmern. Der Hunger war groß, Wohnungen und Dinge des täglichen Bedarfs
 fehlten, und der Krieg hatte Familien auseinandergerissen
 ([LeMO, Alltag nach 1945](https://www.hdg.de/lemo/kapitel/nachkriegsjahre/alltag)).
+
+Hamburg war seit 1943 durch Luftangriffe stark zerstört
+([Wikipedia, Operation Gomorrha](https://de.wikipedia.org/wiki/Operation_Gomorrha)).
 
 **Epoche:** Die Geschichte gilt als bekanntes Beispiel der Trümmerliteratur, wie auch Texte von Böll
 ([Wikipedia, Trümmerliteratur](https://de.wikipedia.org/wiki/Tr%C3%BCmmerliteratur)).
@@ -103,6 +100,18 @@ fehlten, und der Krieg hatte Familien auseinandergerissen
 - Aufgabe `wo-spielt` (unten)
 
 - Aufgabe `fehlt-was` (unten)
+
+### Aufgabe offene-frage
+
+- Aufgabe: Welche Frage kann die Geschichte allein nicht beantworten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Warum Jürgen an der Ruine Wache hält. – Das sagt Jürgen dem Mann. Sein Bruder liegt unter den Mauern (Z. 71–72), und er fürchtet die Ratten.
+  - ✓ Welcher Krieg so viele Häuser zerstört hat. – Der Text spricht von einer Bombe (Z. 73–74), nennt aber weder Krieg noch Jahr. Das weiß man nur von außen.
+  - ✗ Was der fremde Mann in seinem Korb trägt. – Das steht im Text, am Ende heißt es „Kaninchenfutter war da drin“.
+- Lösung: Welcher Krieg so viele Häuser zerstört hat.
+- Erklärung: Manches versteht man erst richtig mit Wissen, das nicht im Text steht.
+- Link: [../?via=tutor#offene-frage](../?via=tutor#offene-frage)
 
 ### Aufgabe art-sortieren
 
@@ -157,8 +166,7 @@ fehlten, und der Krieg hatte Familien auseinandergerissen
   - Nr. 42: Es geht um Wolfgang Borchert und seine Geschichte „Nachts schlafen die Ratten doch“. Worüber sagt die Angabe etwas? Entstehungszeit · Epoche · Leben - Viele Familien sind durch den Krieg getrennt. - Als Borchert seine Geschichte schreibt, leben viele Menschen in Trümmern. - 1945 ist der Krieg zu Ende, und in den zerstörten Städten herrscht Wohnungsnot. - 1945 kehrt Borchert schwer krank nach Hamburg zurück. - Wegen seiner Äußerungen kommt der Autor ins Gefängnis. - Auch Heinrich Böll schreibt in dieser Zeit über Krieg und Heimkehr. → Lösung: - Viele Familien sind durch den Krieg getrennt. → Entstehungszeit - Als Borchert seine Geschichte schreibt, leben viele Menschen in Trümmern. → Entstehungszeit - 1945 ist der Krieg zu Ende, und in den zerstörten Städten herrscht Wohnungsnot. → Entstehungszeit - 1945 kehrt Borchert schwer krank nach Hamburg zurück. → Leben - Wegen seiner Äußerungen kommt der Autor ins Gefängnis. → Leben - Auch Heinrich Böll schreibt in dieser Zeit über Krieg und Heimkehr. → Epoche
   - Nr. 43: Es geht um Wolfgang Borchert und seine Geschichte „Nachts schlafen die Ratten doch“. Worüber sagt die Angabe etwas? Entstehungszeit · Epoche · Leben - Auch Heinrich Böll schreibt in dieser Zeit über Krieg und Heimkehr. - Der Hunger gehört in diesen Jahren zum Alltag. - Die Trümmerliteratur beginnt gleich nach 1945. - Nach 1945 schreiben mehrere Autoren über zerstörte Städte und Heimkehrer. - Viele Familien sind durch den Krieg getrennt. - Wegen seiner Äußerungen kommt der Autor ins Gefängnis. → Lösung: - Auch Heinrich Böll schreibt in dieser Zeit über Krieg und Heimkehr. → Epoche - Der Hunger gehört in diesen Jahren zum Alltag. → Entstehungszeit - Die Trümmerliteratur beginnt gleich nach 1945. → Epoche - Nach 1945 schreiben mehrere Autoren über zerstörte Städte und Heimkehrer. → Epoche - Viele Familien sind durch den Krieg getrennt. → Entstehungszeit - Wegen seiner Äußerungen kommt der Autor ins Gefängnis. → Leben
   - Nr. 44: Es geht um Wolfgang Borchert und seine Geschichte „Nachts schlafen die Ratten doch“. Worüber sagt die Angabe etwas? Entstehungszeit · Epoche · Leben - Die Trümmerliteratur beginnt gleich nach 1945. - Nach 1945 schreiben mehrere Autoren über zerstörte Städte und Heimkehrer. - Wegen seiner Äußerungen kommt der Autor ins Gefängnis. - Viele Familien sind durch den Krieg getrennt. - 1945 kehrt Borchert schwer krank nach Hamburg zurück. - Als Kind hat der Autor keine Geschwister. → Lösung: - Die Trümmerliteratur beginnt gleich nach 1945. → Epoche - Nach 1945 schreiben mehrere Autoren über zerstörte Städte und Heimkehrer. → Epoche - Wegen seiner Äußerungen kommt der Autor ins Gefängnis. → Leben - Viele Familien sind durch den Krieg getrennt. → Entstehungszeit - 1945 kehrt Borchert schwer krank nach Hamburg zurück. → Leben - Als Kind hat der Autor keine Geschwister. → Leben
-  - Nr. 45: Es geht um Wolfgang Borchert und seine Geschichte „Nachts schlafen die Ratten doch“. Worüber sagt die Angabe etwas? Entstehungszeit · Epoche · Leben - Wegen seiner Äußerungen kommt der Autor ins Gefängnis. - Borcherts Geschichte gilt als bekanntes Beispiel der Trümmerliteratur. - Viele Familien sind durch den Krieg getrennt. - Der Hunger gehört in diesen Jahren zum Alltag. - Auch Heinrich Böll schreibt in dieser Zeit über Krieg und Heimkehr. - Die Trümmerliteratur beginnt gleich nach 1945. → Lösung: - Wegen seiner Äußerungen kommt der Autor ins Gefängnis. → Leben - Borcherts Geschichte gilt als bekanntes Beispiel der Trümmerliteratur. → Epoche - Viele Familien sind durch den Krieg getrennt. → Entstehungszeit - Der Hunger gehört in diesen Jahren zum Alltag. → Entstehungszeit - Auch Heinrich Böll schreibt in dieser Zeit über Krieg und Heimkehr. → Epoche - Die Trümmerliteratur beginnt gleich nach 1945. → Epoche
-- Hier stehen die Nummern 1 bis 45 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 44 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe wo-spielt
 

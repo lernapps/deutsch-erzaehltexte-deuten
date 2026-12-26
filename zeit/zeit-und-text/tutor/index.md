@@ -43,29 +43,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Erzählzeit und erzählte Zeit unterscheiden und vergleichen.
 
+Bisher ging es darum, wer erzählt und wie viel diese Stimme weiß. Jetzt geht es um etwas, das du selbst ständig
+tust: Vom Urlaub erzählst du drei Wochen in einem Satz und die eine Rutschpartie fünf Minuten lang. Eine
+Geschichte macht das auch. Wenn du merkst, wo sie sich Zeit nimmt, merkst du, was ihr wichtig ist.
+
 ### Zwei Sätze
 
 - Aufgabe `mehr-zeit` (unten)
 
 ### Zwei Uhren
 
-Nach dieser Seite kannst du sagen: **Ich kann Erzählzeit und erzählte Zeit unterscheiden.**
+Der kurze Satz A erzählt von zehn Jahren, der lange Satz B von einem Augenblick. Das geht, weil zwei Uhren
+laufen. Die eine läuft **in der Geschichte**: Sie misst, wie lange das Geschehen dauert. Die andere läuft **bei
+dir**: Sie misst, wie lange du zum Lesen brauchst. Statt Sekunden beim Lesen kannst du auch Zeilen oder Seiten
+zählen.
 
-Stell dir zwei Uhren vor. Die eine läuft **in der Geschichte**: Sie misst, wie lange das Geschehen dauert. Die
-andere läuft **bei dir**: Sie misst, wie lange du zum Lesen brauchst oder wie viele Zeilen der Text dafür hat.
+- **Erzählte Zeit**: Die Zeit, die das Geschehen in der Geschichte dauert.
 
-- **Erzählte Zeit**: Die Zeit, die das Geschehen in der Geschichte dauert, zum Beispiel drei Sekunden oder zehn Jahre.
+- **Erzählzeit**: Die Zeit, die das Erzählen oder Lesen braucht, gemessen auch in Zeilen oder Seiten.
 
-- **Erzählzeit**: Die Zeit, die man zum Erzählen oder Lesen braucht. Du kannst sie auch in Zeilen oder Seiten messen.
+Die beiden Uhren hängen nicht fest zusammen. „Er war zwölf Jahre auf See.“ braucht eine Zeile. Ein Sturz vom
+Stuhl, mit allen Gedanken dabei, kann zehn Zeilen füllen.
 
-Wie viel Erzählzeit und wie viel erzählte Zeit haben diese Stellen?:
-- Stelle | erzählte Zeit | Erzählzeit
-- „Er war zwölf Jahre auf See.“ | zwölf Jahre | 1 Zeile
-- Ein Sturz vom Stuhl mit allen Gedanken | 1 Sekunde | 10 Zeilen
-
-**Merke: Merke**
-
-Viel erzählte Zeit heißt nicht viel Erzählzeit. Du musst beide Uhren einzeln ablesen. Je mehr erzählte Zeit auf eine Zeile kommt, desto stärker wird gerafft.
+**Merke: Lies beide Uhren einzeln ab. Je mehr erzählte Zeit auf eine Zeile kommt, desto stärker ist sie zusammengedrängt, man sagt: gerafft.**
 
 ### Übung
 
@@ -96,9 +96,9 @@ Viel erzählte Zeit heißt nicht viel Erzählzeit. Du musst beide Uhren einzeln 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ein Text mit drei Seiten kann von einer einzigen Minute erzählen. – Dann ist die Erzählzeit lang und die erzählte Zeit kurz.
   - ✗ Wenn eine Geschichte über hundert Jahre geht, ist auch die Erzählzeit sehr lang. – Hundert Jahre passen auch in einen Satz. Die Länge des Textes ist eine eigene Sache.
-  - ✓ Die Erzählzeit kann man an Zeilen oder Seiten messen. – Mehr Zeilen bedeuten mehr Zeit zum Lesen.
+  - ✗ Wer schneller liest als andere, macht damit die erzählte Zeit kürzer. – Dein Lesetempo ändert nur, wie lange du liest. Was in der Geschichte geschieht, dauert gleich lang.
   - ✓ Auch ein einziger kurzer Satz kann von vielen Jahren erzählen. – „Zwanzig Jahre vergingen.“ ist schnell gelesen und umfasst viel erzählte Zeit.
-- Lösung: Ein Text mit drei Seiten kann von einer einzigen Minute erzählen.; Die Erzählzeit kann man an Zeilen oder Seiten messen.; Auch ein einziger kurzer Satz kann von vielen Jahren erzählen.
+- Lösung: Ein Text mit drei Seiten kann von einer einzigen Minute erzählen.; Auch ein einziger kurzer Satz kann von vielen Jahren erzählen.
 - Erklärung: Die erzählte Zeit gehört zur Geschichte, die Erzählzeit zum Erzählen und Lesen.
 - Link: [../?via=tutor#aussagen](../?via=tutor#aussagen)
 

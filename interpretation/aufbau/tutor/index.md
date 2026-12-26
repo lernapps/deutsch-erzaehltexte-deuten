@@ -43,31 +43,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Einleitung, Hauptteil und Schluss kennen, ordnen und das Schreiben planen.
 
-### Der Bauplan
+Du kannst eine Hypothese mit Ketten aufbauen. Im Kopf ist sie klar, für jemanden, der den Text nicht so gut kennt,
+noch nicht. Du brauchst eine Reihenfolge, so wie beim Erklären eines Spiels: erst worum es geht, dann die Schritte,
+am Ende das Fazit.
 
-Du kannst eine Deutungshypothese aufbauen. Jetzt schreibst du sie auf: Ich kann die Teile einer
-**Interpretation** ordnen und mein Schreiben planen. Eine Interpretation ist ein eigener Text, in dem du
-sagst, was ein Erzähltext bedeutet, und es am Text zeigst. Die Deutungstreppe ist dafür dein Plan.
-
-Welcher Teil hat welche Aufgabe?:
-- Teil | Was steht darin?
-- **Einleitung** | Basissatz und deine Deutungshypothese
-- **Hauptteil** | Je Kette ein Absatz: Beobachtung, Zitat mit Zeile, Deutung
-- **Schluss** | Hält die Hypothese? Dazu deine Bewertung des Textes
-
-- **Interpretation**: Ein eigener Text, der sagt, was ein literarischer Text bedeutet, und es mit Belegen zeigt. Er steht im Präsens.
-
-**Merke: Merke**
-
-Schreibe im **Präsens**: „Die Maus sucht Halt“, nicht „Die Maus suchte Halt“. Der Text ist immer noch so, wie du ihn liest.
-
-Im Basissatz steht das **Erscheinungsjahr**. Die „Kleine Fabel“ ist um 1920 entstanden und 1931 erschienen, also steht dort 1931.
-
-### Bauteile ordnen
+### Die Geschichte
 
 Lies zuerst die Geschichte „Der Schal“. Sie ist für diese App geschrieben, Autorin und Figuren sind erfunden.
 
 Interaktiv: Den Schal hatte seine Schwester Nele gestrickt, bevor sie zum Studium wegzog. Jonas trug ihn noch im Juni, als alle anderen kurze Hosen anhatten. „Schwitzt du nicht?“, fragte Ben auf dem Schulhof. Jonas schüttelte den Kopf und zog den Schal ein Stück höher. Abends setzte er sich in Neles Zimmer, in dem nur noch das Bett stand. Die Wolle roch schon lange nicht mehr nach ihr. Er legte den Schal trotzdem nicht in den Schrank. Wenn das Telefon klingelte, war er als Erster dran. Er hatte den Schal nie mehr abgelegt, als Nele im Dezember heimkam. „Du hast ihn ja noch an“, sagte sie, und Jonas wurde rot.
+
+- Aufgabe `sagt-mehr` (unten)
+
+### Aus der Treppe wird ein Text
+
+Der Satz „Mit dem Schal hält Jonas an seiner Schwester fest“ ist eine Deutung. Damit ein Gegenüber sie glaubt,
+braucht es drei Dinge in dieser Reihenfolge. Zuerst die **Einleitung**: Sie beginnt mit dem Basissatz (Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr, Thema) und nennt deine Hypothese. Dann den **Hauptteil**: Aus jeder Kette deiner Treppe wird ein Absatz mit Beobachtung, Zitat und
+Deutung. Am Ende den **Schluss**: Hält die Hypothese, und was hältst du vom Text? Geschrieben wird im
+**Präsens**, denn die Geschichte steht ja noch so da, während du sie liest: „Die Maus sucht Halt“.
+
+- **Interpretation**: Ein eigener Text, der sagt, was ein literarischer Text bedeutet, und es mit Belegen zeigt.
+
+Beim Erscheinungsjahr zählt, wann der Text herauskam: Die „Kleine Fabel“ ist 1920 entstanden und 1931
+erschienen. Im Basissatz steht deshalb 1931.
+
+**Merke: Jeder Teil hat eine Aufgabe: ankündigen, zeigen, prüfen.**
 
 - Aufgabe `teile-ordnen` (unten)
 
@@ -80,18 +80,13 @@ Die „Kleine Fabel“ von Franz Kafka kennst du aus dem Kapitel Deutungshypothe
 **Einleitung:** In der Fabel „Kleine Fabel“ von Franz Kafka (1931) geht es um eine Maus, deren
 Welt immer enger wird. Die Fabel zeigt, wie jemand aus Angst vor der Weite selbst in die Enge gerät.
 
-**Hauptteil:** Zu Beginn ist die Maus froh über die Mauern. Sie sagt, sie sei „glücklich“ gewesen (Z. 3), als sie
-endlich Mauern sah. Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht.
+**Hauptteil:** Zuerst fürchtet die Maus die Weite. Als sie Mauern sieht, ist sie, wie sie sagt,
+„glücklich“ (Z. 3). Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht.
 
 **Schluss:** Die Hypothese hält, denn die Mauern führen die Maus in die Falle. Ich finde das Ende hart,
 weil es keinen Ausweg lässt.
 
-**Typischer Fehler:** „Die Maus läuft und läuft, dann kommt die Katze und frisst sie.“ Das ist nur
-**nacherzählt**. Eine Interpretation sagt, was das bedeutet.
-
 ### Übung
-
-- **Basissatz**: Der erste Satz der Einleitung. Er nennt Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema, ohne Wertung.
 
 - Aufgabe `einleitung-waehlen` (unten)
 
@@ -99,12 +94,23 @@ weil es keinen Ausweg lässt.
 
 ### Der Schreibfahrplan
 
-Eine Interpretation entsteht nicht in einem Zug. Der **Schreibfahrplan** hat vier Stationen: Du klärst Ziel und
-Adressat, planst (hier mit der Deutungstreppe), schreibst und überarbeitest. Tippe eine Karte an, dann eine Station.
+Eine Interpretation entsteht nicht in einem Zug. Dafür gibt es den Schreibfahrplan. Dein Plan ist die Deutungstreppe. Tippe eine Karte an, dann eine Station.
 
 - **Schreibfahrplan**: Vier Stationen beim Schreiben: Ziel und Adressat klären, planen, schreiben, überarbeiten.
 
 - Aufgabe `fahrplan-interpretation` (unten)
+
+### Aufgabe sagt-mehr
+
+- Aufgabe: Drei Sätze über „Der Schal“. Welcher sagt mehr, als dasteht, und lässt sich trotzdem am Text zeigen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Jonas trägt den Schal noch, als alle kurze Hosen anhaben. – Das steht in Zeile 2 so da.
+  - ✓ Mit dem Schal hält Jonas an seiner Schwester Nele fest. – Kein Satz sagt das. Du schließt es aus den Zeilen, etwa aus Zeile 7.
+  - ✗ Jonas ist wütend auf Nele, weil sie ihn allein gelassen hat. – Das sagt mehr, als dasteht, aber keine Zeile zeigt Wut.
+- Lösung: Mit dem Schal hält Jonas an seiner Schwester Nele fest.
+- Erklärung: Eine Deutung sagt mehr als der Wortlaut und hängt trotzdem an einer Zeile.
+- Link: [../?via=tutor#sagt-mehr](../?via=tutor#sagt-mehr)
 
 ### Aufgabe teile-ordnen
 

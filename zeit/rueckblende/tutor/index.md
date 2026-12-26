@@ -43,23 +43,26 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Reihenfolge des Geschehens von der Reihenfolge des Erzählens unterscheiden.
 
+Bisher ging es darum, wie schnell eine Geschichte erzählt. Sie kann aber auch die Reihenfolge ändern, so wie du,
+wenn du „Ach ja, vorher hatte ich …“ dazwischenschiebst. Wenn du solche Sprünge erkennst, verlierst du den Faden
+nicht und kannst fragen, warum gerade hier etwas nachgeholt wird.
+
+### Was war zuerst?
+
+- Aufgabe `schluessel-reihe` (unten)
+
 ### Außer der Reihe
 
-Nach dieser Seite kannst du sagen: **Ich kann erkennen, wo ein Text zurück- oder vorausspringt.**
+Der zweite Satz steht an zweiter Stelle, geschehen ist er aber zuerst. Die Stimme springt kurz zurück und holt
+etwas nach. „hatte … versteckt“ (Plusquamperfekt) zeigt dir den Sprung. Auch ein Wort wie „damals“ kann das.
+Genauso kann die Stimme nach vorn schauen: „Noch ahnte sie nicht …“ oder „Er sollte es bereuen“.
 
-In welcher Reihenfolge geschieht es, und in welcher wird erzählt?:
-- Erzählt als | Satz | Geschehen als
-- 1. | Mira schloss die Tür auf. | 2.
-- 2. | Am Morgen hatte sie den Schlüssel im Topf versteckt. | 1.
-- 3. | Sie trat in den Flur. | 3.
+- **Rückblende**: Die Erzählstimme springt zurück und holt Früheres nach.
 
-- **Rückblende**: Der Text springt zurück und holt Früheres nach, oft im Plusquamperfekt („Sie hatte … versteckt“).
+- **Vorausdeutung**: Die Erzählstimme weist auf Späteres hin.
 
-- **Vorausdeutung**: Der Text weist auf Späteres hin, zum Beispiel „Noch ahnte sie nicht …“ oder „Er sollte es bereuen“.
-
-**Merke: Figuren dürfen reden**
-
-„Morgen fahre ich weg“, sagte Ali. Das ist **kein** Zeitsprung: Die Erzählstimme bleibt im Jetzt, nur die Figur spricht über später.
+Entscheidend ist, wer springt. Sagt eine Figur „Morgen fahre ich weg“, bleibt die Erzählstimme im Jetzt. Das
+ist **kein** Zeitsprung.
 
 - Aufgabe `rueckblende-finden` (unten)
 
@@ -79,6 +82,14 @@ ob sie in der Reihe erzählt wird. Darunter siehst du, wie viele Zeilen jede Ste
 Sie hat mit der Lage auf dem Strahl nichts zu tun. Unten fragt dich die Aufgabe danach.
 
 - Aufgabe `zeitstrahl` (unten)
+
+### Aufgabe schluessel-reihe
+
+- Aufgabe: So steht es im Text: „Mira schloss die Tür auf. Am Morgen hatte sie den Schlüssel im Topf versteckt. Sie trat in den Flur.“ Bringe die Ereignisse in die Reihenfolge, in der sie geschehen sind.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Mira versteckt den Schlüssel., 2. Mira schließt die Tür auf., 3. Mira tritt in den Flur.
+- Erklärung: Der Satz in der Mitte erzählt etwas, das vorher geschah.
+- Link: [../?via=tutor#schluessel-reihe](../?via=tutor#schluessel-reihe)
 
 ### Aufgabe rueckblende-finden
 

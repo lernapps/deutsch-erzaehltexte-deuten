@@ -43,13 +43,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 In einer kurzen Geschichte die Zeit untersuchen und eine Vermutung zur Wirkung begründen.
 
+Du kennst die drei Tempos und die Sprünge. Einzeln sagen sie noch wenig. Spannend wird es, wenn eine ganze
+Geschichte sie nutzt: Ein Sprung vom Turm dauert zwei Sekunden, das Üben davor einen ganzen Sommer. Die
+Geschichte verteilt den Platz genau umgekehrt. Sagt dir jemand, eine Stelle sei langweilig, weil „nichts passiert“,
+kannst du danach zeigen, wozu sie da ist.
+
 ### Der Text
 
-Nach dieser Seite kannst du sagen: **Ich kann in einer Geschichte zeigen, wie sie mit der Zeit umgeht, und
-vermuten, wozu.**
-
-Lies die Geschichte einmal ganz. Markiere dann die Stellen, nach denen der Auftrag fragt. Mit „Neue Aufgabe“
-kommt der nächste Auftrag zum selben Text.
+Lies die Geschichte einmal ganz. Such dabei: Wo braucht sie viele Sätze, wo nur einen? Markiere dann die
+Stellen, nach denen der Auftrag fragt. Mit „Neue Aufgabe“ kommt der nächste Auftrag zum selben Text.
 
 - Aufgabe `sprung-markieren` (unten)
 
@@ -58,6 +60,10 @@ kommt der nächste Auftrag zum selben Text.
 - Aufgabe `sprung-tempo` (unten)
 
 ### Wozu das Tempo?
+
+Den Sommer mit all dem Üben erledigt die Geschichte in zwei Sätzen, den Augenblick in der Luft zieht sie in die
+Länge. Gedehnt wird oft, was für die Figur gerade zählt: Du bekommst Zeit, ihre Wahrnehmungen und Gedanken
+mitzuerleben. Gerafft wird oft, was man nur wissen muss. Ob das hier so ist, zeigt nur der Text.
 
 - Aufgabe `tempo-wirkung` (unten)
 
@@ -71,7 +77,7 @@ kommt der nächste Auftrag zum selben Text.
   - F2: Es ist eine Stelle markiert, die nicht zum Auftrag gehört, oder eine Markierung ist viel zu lang.
 - Link zu Nummer n: `../?sprung-markieren=n&via=tutor#sprung-markieren`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Markiere den ganzen Abschnitt, in dem der Sprung gedehnt erzählt wird: alle Sätze nach „Sie sprang.“ bis kurz vor dem Eintauchen. Lina stand ganz oben auf dem Zehnmeterturm. Unten am Beckenrand wartete Kai. „Na los!“, rief Kai. „Gleich“, sagte Lina. Im Juni hatte sie sich zum ersten Mal auf das Einmeterbrett getraut. Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. Jetzt beugte sie die Knie. Sie sprang. Ihre Zehen lösten sich von der Kante, eine nach der anderen. Sie sah das Wasser, blau und glatt wie ein Teller. Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte. Eine Mücke schien neben ihr in der Luft stillzustehen. Und noch immer war sie nicht auf der Höhe des Fünfers. Dann schlug das Wasser über ihr zusammen. Noch ahnte sie nicht, dass sie im nächsten Sommer jeden Tag von ganz oben springen würde. → Lösung: - Z. 8: „Ihre Zehen lösten sich von der Kante, eine nach der anderen.“ - Z. 9: „Sie sah das Wasser, blau und glatt wie ein Teller.“ - Z. 10: „Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte.“ - Z. 11: „Eine Mücke schien neben ihr in der Luft stillzustehen.“ - Z. 12: „Und noch immer war sie nicht auf der Höhe des Fünfers.“
+  - Nr. 1: Markiere den ganzen Abschnitt, in dem die Zeit gedehnt wird. Lina stand ganz oben auf dem Zehnmeterturm. Unten am Beckenrand wartete Kai. „Na los!“, rief Kai. „Gleich“, sagte Lina. Im Juni hatte sie sich zum ersten Mal auf das Einmeterbrett getraut. Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. Jetzt beugte sie die Knie. Sie sprang. Ihre Zehen lösten sich von der Kante, eine nach der anderen. Sie sah das Wasser, blau und glatt wie ein Teller. Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte. Eine Mücke schien neben ihr in der Luft stillzustehen. Und noch immer war sie nicht auf der Höhe des Fünfers. Dann schlug das Wasser über ihr zusammen. Noch ahnte sie nicht, dass sie im nächsten Sommer jeden Tag von ganz oben springen würde. → Lösung: - Z. 8: „Ihre Zehen lösten sich von der Kante, eine nach der anderen.“ - Z. 9: „Sie sah das Wasser, blau und glatt wie ein Teller.“ - Z. 10: „Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte.“ - Z. 11: „Eine Mücke schien neben ihr in der Luft stillzustehen.“ - Z. 12: „Und noch immer war sie nicht auf der Höhe des Fünfers.“
   - Nr. 2: Markiere beide Sätze der Rückblende. Lina stand ganz oben auf dem Zehnmeterturm. Unten am Beckenrand wartete Kai. „Na los!“, rief Kai. „Gleich“, sagte Lina. Im Juni hatte sie sich zum ersten Mal auf das Einmeterbrett getraut. Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. Jetzt beugte sie die Knie. Sie sprang. Ihre Zehen lösten sich von der Kante, eine nach der anderen. Sie sah das Wasser, blau und glatt wie ein Teller. Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte. Eine Mücke schien neben ihr in der Luft stillzustehen. Und noch immer war sie nicht auf der Höhe des Fünfers. Dann schlug das Wasser über ihr zusammen. Noch ahnte sie nicht, dass sie im nächsten Sommer jeden Tag von ganz oben springen würde. → Lösung: - Z. 4: „Im Juni hatte sie sich zum ersten Mal auf das Einmeterbrett getraut.“ - Z. 5: „Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer.“
   - Nr. 3: Markiere die Vorausdeutung. Lina stand ganz oben auf dem Zehnmeterturm. Unten am Beckenrand wartete Kai. „Na los!“, rief Kai. „Gleich“, sagte Lina. Im Juni hatte sie sich zum ersten Mal auf das Einmeterbrett getraut. Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. Jetzt beugte sie die Knie. Sie sprang. Ihre Zehen lösten sich von der Kante, eine nach der anderen. Sie sah das Wasser, blau und glatt wie ein Teller. Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte. Eine Mücke schien neben ihr in der Luft stillzustehen. Und noch immer war sie nicht auf der Höhe des Fünfers. Dann schlug das Wasser über ihr zusammen. Noch ahnte sie nicht, dass sie im nächsten Sommer jeden Tag von ganz oben springen würde. → Lösung: - Z. 14: „Noch ahnte sie nicht, dass sie im nächsten Sommer jeden Tag von ganz oben springen würde.“
   - Nr. 4: Markiere beide Sätze des Gesprächs, bei dem Erzählzeit und erzählte Zeit etwa gleich sind. Lina stand ganz oben auf dem Zehnmeterturm. Unten am Beckenrand wartete Kai. „Na los!“, rief Kai. „Gleich“, sagte Lina. Im Juni hatte sie sich zum ersten Mal auf das Einmeterbrett getraut. Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. Jetzt beugte sie die Knie. Sie sprang. Ihre Zehen lösten sich von der Kante, eine nach der anderen. Sie sah das Wasser, blau und glatt wie ein Teller. Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte. Eine Mücke schien neben ihr in der Luft stillzustehen. Und noch immer war sie nicht auf der Höhe des Fünfers. Dann schlug das Wasser über ihr zusammen. Noch ahnte sie nicht, dass sie im nächsten Sommer jeden Tag von ganz oben springen würde. → Lösung: - Z. 3: „„Na los!“, rief Kai.“ - Z. 3: „„Gleich“, sagte Lina.“
@@ -147,20 +153,28 @@ kommt der nächste Auftrag zum selben Text.
   - Nr. 52: Diese Sätze stehen in „Der Sprung“. Wie geht die Geschichte an jeder Stelle mit der Zeit um? Zeitraffung · Zeitdeckung · Zeitdehnung - „Na los!“, rief Kai. „Gleich“, sagte Lina. - Ihre Zehen lösten sich von der Kante, eine nach der anderen. - Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. - Dann schlug das Wasser über ihr zusammen. - Eine Mücke schien neben ihr in der Luft stillzustehen. → Lösung: - „Na los!“, rief Kai. „Gleich“, sagte Lina. → Zeitdeckung - Ihre Zehen lösten sich von der Kante, eine nach der anderen. → Zeitdehnung - Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. → Zeitraffung - Dann schlug das Wasser über ihr zusammen. → Zeitdeckung - Eine Mücke schien neben ihr in der Luft stillzustehen. → Zeitdehnung
   - Nr. 53: Diese Sätze stehen in „Der Sprung“. Wie geht die Geschichte an jeder Stelle mit der Zeit um? Zeitraffung · Zeitdeckung · Zeitdehnung - Ihre Zehen lösten sich von der Kante, eine nach der anderen. - Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. - Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte. (Sie ist dabei noch in der Luft.) - „Na los!“, rief Kai. „Gleich“, sagte Lina. - Und noch immer war sie nicht auf der Höhe des Fünfers. → Lösung: - Ihre Zehen lösten sich von der Kante, eine nach der anderen. → Zeitdehnung - Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. → Zeitraffung - Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte. (Sie ist dabei noch in der Luft.) → Zeitdehnung - „Na los!“, rief Kai. „Gleich“, sagte Lina. → Zeitdeckung - Und noch immer war sie nicht auf der Höhe des Fünfers. → Zeitdehnung
   - Nr. 54: Diese Sätze stehen in „Der Sprung“. Wie geht die Geschichte an jeder Stelle mit der Zeit um? Zeitraffung · Zeitdeckung · Zeitdehnung - Sie sprang. - Ihre Zehen lösten sich von der Kante, eine nach der anderen. - Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. - Dann schlug das Wasser über ihr zusammen. - Eine Mücke schien neben ihr in der Luft stillzustehen. → Lösung: - Sie sprang. → Zeitdeckung - Ihre Zehen lösten sich von der Kante, eine nach der anderen. → Zeitdehnung - Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. → Zeitraffung - Dann schlug das Wasser über ihr zusammen. → Zeitdeckung - Eine Mücke schien neben ihr in der Luft stillzustehen. → Zeitdehnung
-  - Nr. 55: Diese Sätze stehen in „Der Sprung“. Wie geht die Geschichte an jeder Stelle mit der Zeit um? Zeitraffung · Zeitdeckung · Zeitdehnung - Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. - Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte. (Sie ist dabei noch in der Luft.) - Ihre Zehen lösten sich von der Kante, eine nach der anderen. - Eine Mücke schien neben ihr in der Luft stillzustehen. - Jetzt beugte sie die Knie. → Lösung: - Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. → Zeitraffung - Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte. (Sie ist dabei noch in der Luft.) → Zeitdehnung - Ihre Zehen lösten sich von der Kante, eine nach der anderen. → Zeitdehnung - Eine Mücke schien neben ihr in der Luft stillzustehen. → Zeitdehnung - Jetzt beugte sie die Knie. → Zeitdeckung
-  - Nr. 56: Diese Sätze stehen in „Der Sprung“. Wie geht die Geschichte an jeder Stelle mit der Zeit um? Zeitraffung · Zeitdeckung · Zeitdehnung - „Na los!“, rief Kai. „Gleich“, sagte Lina. - Dann schlug das Wasser über ihr zusammen. - Jetzt beugte sie die Knie. - Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. - Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte. (Sie ist dabei noch in der Luft.) → Lösung: - „Na los!“, rief Kai. „Gleich“, sagte Lina. → Zeitdeckung - Dann schlug das Wasser über ihr zusammen. → Zeitdeckung - Jetzt beugte sie die Knie. → Zeitdeckung - Den ganzen Juli hatte sie vom Dreier geübt, den ganzen August vom Fünfer. → Zeitraffung - Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte. (Sie ist dabei noch in der Luft.) → Zeitdehnung
-- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe tempo-wirkung
 
-- Aufgabe: Such die Stelle, an der die Geschichte am langsamsten erzählt. **Vermute**, warum sie das gerade dort tut. Nenne mindestens ein Zitat mit Zeile und sage in zwei bis vier Sätzen, was dieses Tempo bei dir bewirkt.
+- Aufgabe: Dein Mitschüler Mats hat die Geschichte „Der Sprung“ gelesen und schreibt dir: „Die Stelle in der Luft ist langweilig. Da passiert fünf Sätze lang nichts. Z. 8–12 kann man streichen.“ Antworte ihm in drei bis fünf Sätzen: Was würde beim Streichen verloren gehen? Zeig es ihm an den Zeilen, nenne das Tempo beim Namen und vergleiche damit, wie die Geschichte den Sommer davor erzählt. Du darfst ihm auch in einem Punkt recht geben.
+- Material:
+  - Die Zeilen, um die es geht:
+  - - Zeile | Wortlaut
+  - - 7 | Sie sprang.
+  - - 8 | Ihre Zehen lösten sich von der Kante, eine nach der anderen.
+  - - 9 | Sie sah das Wasser, blau und glatt wie ein Teller.
+  - - 10 | Sie dachte an Kai, an Mama, an das Eis, das sie sich versprochen hatte.
+  - - 11 | Eine Mücke schien neben ihr in der Luft stillzustehen.
+  - - 12 | Und noch immer war sie nicht auf der Höhe des Fünfers.
+  - - 13 | Dann schlug das Wasser über ihr zusammen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du nennst das Tempo beim Namen (Zeitdehnung) und vergleichst beide Zeiten. Quelle: [/zeit/tempo/#prinzip](../../../zeit/tempo/#prinzip)
-  - P2 (Inhalt) Du belegst deine Vermutung mit einem Zitat und der Zeile. Quelle: [/zeit/ganzer-text/#text](../../../zeit/ganzer-text/#text)
-  - P3 (Inhalt) Deine Vermutung sagt, wozu die Stelle so erzählt wird, und erzählt nicht nur nach. Quelle: [/zeit/ganzer-text/#vermutung](../../../zeit/ganzer-text/#vermutung)
-  - P4 (Form) Ganze Sätze mit einer Begründung (weil …).
-- Musterantwort: Eine mögliche Vermutung: In den Zeilen 8 bis 12 dehnt der Text den Sprung, weil er der Höhepunkt ist. Linas Gedanken („an Kai, an Mama, an das Eis“, Z. 10) brauchen viel Erzählzeit, obwohl kaum Zeit vergeht. So fühlt man mit, wie lang dieser Augenblick für sie ist. Andere Vermutungen sind auch möglich, wenn eine Stelle sie stützt.
-- Tipp der App: Frag dich, was Lina in den gedehnten Zeilen wahrnimmt und denkt.
+  - P1 (Inhalt) Außen passiert wenig, aber in Lina viel: In Z. 10 denkt sie an Kai, Mama und das Eis, in Z. 11 scheint die Mücke stillzustehen. Quelle: [/zeit/ganzer-text/#vermutung](../../../zeit/ganzer-text/#vermutung)
+  - P2 (Inhalt) Es ist Zeitdehnung: Der Fall dauert einen Augenblick, die Geschichte braucht dafür fünf Sätze. Quelle: [/zeit/tempo/#prinzip](../../../zeit/tempo/#prinzip)
+  - P3 (Inhalt) Zum Vergleich Z. 4–5: Einen ganzen Sommer rafft die Geschichte in zwei Sätze. Viel Platz bekommt der Sprung selbst. Quelle: [/zeit/ganzer-text/#vermutung](../../../zeit/ganzer-text/#vermutung)
+  - P4 (Inhalt) Ohne Z. 8–12 käme nach „Sie sprang.“ gleich das Wasser (Z. 13). Dann erlebt man nicht mit, wie lang der Augenblick für sie ist. Quelle: [/zeit/ganzer-text/#vermutung](../../../zeit/ganzer-text/#vermutung)
+- Musterantwort: „Mats, außen passiert wirklich nicht viel, sie fällt ja nur. Aber in Lina passiert viel: Sie denkt an Kai, an Mama und an das Eis (Z. 10), und die Mücke scheint stillzustehen (Z. 11). Das ist Zeitdehnung: Die Geschichte dehnt den Augenblick auf fünf Sätze, den ganzen Sommer davor erzählt sie in zwei (Z. 4–5). Streichst du Z. 8–12, folgt auf ‚Sie sprang.‘ sofort das Wasser, und du erlebst nicht mit, wie lang dieser Moment für sie ist.“
+- Tipp der App: Frag dich, was du aus Z. 8–12 über Lina erfährst, das sonst nirgends steht.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#tempo-wirkung](../?via=tutor#tempo-wirkung)

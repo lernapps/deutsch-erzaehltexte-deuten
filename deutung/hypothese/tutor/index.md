@@ -43,35 +43,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine Hypothese an Belegen prüfen und sie halten, ändern oder verwerfen.
 
-### Hält die Hypothese?
+Oben auf deiner Treppe steht ein Satz über den ganzen Text. Er klingt schnell gut. Ob er hält, merkst du erst, wenn
+du nach Stellen suchst, die dagegen sprechen. So geht es auch, wenn du sicher bist, dass jemand „immer“ zu spät
+kommt: Du erinnerst dich an die drei Male, nicht an die zehn, an denen die Person pünktlich war.
 
-Ich kann eine **Deutungshypothese** am Text prüfen. Sie ist erst einmal nur ein Vorschlag, deshalb suchst du
-nicht nur Stellen, die zu ihr passen. Du suchst auch Stellen, die dagegen sprechen.
+### Drei Vorschläge
 
-Für jede Stelle stellst du dir eine Frage: Was sagt sie zu meiner Hypothese?
-
-Drei mögliche Urteile über einen Beleg. Beispiel ist die erfundene Geschichte von der Mutter mit der Hypothese „Die Mutter wartet noch auf ihren Sohn“:
-- Urteil | Beleg und Grund
-- **stützt** | „Sie stellte auch den Teller ihres Sohnes auf den Tisch.“ Sie rechnet mit ihm.
-- **widerspricht** | „Sie räumte sein Zimmer aus und verschenkte das Bett.“ Wer wartet, tut das kaum.
-- **sagt nichts dazu** | „Draußen begann es zu regnen.“ Mit dem Warten hat das nichts zu tun.
-
-Danach entscheidest du. Für diese Übung gilt als Faustregel:
-
-- Kein Beleg widerspricht: Du **hältst** die Hypothese.
-- Ein Beleg widerspricht, ein anderer stützt sie: Du **änderst** sie so, dass auch die Gegenstelle passt.
-- Ein Beleg widerspricht und keiner stützt sie: Du **verwirfst** sie.
-
-**Beispiel: Der typische Fehler**
-
-Jemand sucht nur Stellen, die passen, und übersieht die Zeile, die widerspricht. Dann wirkt jede Hypothese
-richtig. Genauso falsch: eine Zeile, die nichts zum Thema sagt, als Stütze zu zählen.
-
-### Welche Hypothese passt zum ganzen Text?
+Drei Leute haben die „Kleine Fabel“ gelesen und sagen drei verschiedene Dinge. Nur eines davon übersteht einen zweiten Blick in den Text.
 
 Interaktiv: „Ach“, sagte die Maus, „die Welt wird enger mit jedem Tag. Zuerst war sie so breit, dass ich Angst hatte, ich lief weiter und war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah, aber diese langen Mauern eilen so schnell aufeinander zu, dass ich schon im letzten Zimmer bin, und dort im Winkel steht die Falle, in die ich laufe.“ – „Du musst nur die Laufrichtung ändern“, sagte die Katze und fraß sie.
 
 - Aufgabe `hypothese-waehlen` (unten)
+
+### Hält die Hypothese?
+
+Die Sätze „Weite macht Angst, Mauern geben Halt“ passen gut zum Anfang der Fabel. Erst der Schluss spricht
+dagegen. Deshalb fragst du bei jeder Stelle: Was sagt sie zu meiner Hypothese? Sie kann sie **stützen**, ihr
+**widersprechen** oder **gar nichts** dazu sagen. In der Geschichte von der Mutter, die auf ihren Sohn wartet,
+stützt der gedeckte Teller die Hypothese, ein verschenktes Bett widerspricht ihr, und der Regen draußen sagt
+nichts dazu.
+
+Danach entscheidest du, hier nach dieser Faustregel: Widerspricht nichts, **hältst** du die Hypothese.
+Widerspricht eine Stelle, während eine andere sie stützt, **änderst** du sie, bis beide passen. Widerspricht
+eine Stelle und keine stützt sie, **verwirfst** du sie.
+
+**Merke: Such nicht nur, was passt, sondern auch, was dagegen spricht.**
 
 ### Belege beurteilen und entscheiden
 
@@ -166,7 +162,7 @@ Zu jeder Hypothese stehen einige Stellen. Urteile bei jeder und entscheide dann.
 
 ### Aufgabe hypothese-aendern-zwei
 
-- Aufgabe: „Man kann seine Lage jederzeit selbst ändern.“ In Kafkas „Kleiner Fabel“ rät die Katze zu einer neuen Richtung (Z. 8), dann frisst sie die Maus (Z. 9). Welche Änderungen passen? Wähle alle aus.
+- Aufgabe: Die Hypothese „Man kann seine Lage jederzeit selbst ändern“ hält nicht: In Kafkas „Kleiner Fabel“ rät die Katze zu einer neuen Richtung (Z. 8), dann frisst sie die Maus (Z. 9). Welche Änderungen passen? Wähle alle aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ein Weg zur Änderung wird zwar genannt, doch für die Maus ist es dafür schon zu spät. – Der Rat aus Zeile 8 bleibt im Satz, und das Ende in Zeile 9 passt auch.

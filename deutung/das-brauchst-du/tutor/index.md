@@ -45,15 +45,13 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Wiederholung, wie du eine Figur mit Belegen beschreibst.
 
-Kannst du das schon? Ich kann eine literarische Figur mit Belegen aus dem Text charakterisieren.
+„Die ist voll egoistisch.“ Sagst du so etwas über jemanden, kommt sofort: „Woran siehst du das?“ Bei Geschichten
+ist es genauso, und in diesem Kapitel lernst du, darauf eine gute Antwort zu geben. Den Anfang kennst du vom
+Beschreiben einer Figur.
 
-Dabei sind es drei Schritte: Du **beobachtest**, was die Figur tut oder sagt. Du zeigst den **Beleg**, also die Stelle mit Zitat und Zeile. Du **deutest**, welche Eigenschaft dahintersteckt. Auf diesen drei Schritten baut die Deutungstreppe auf der nächsten Seite auf.
-
-Ein Beispiel aus einer erfundenen Geschichte über Ole:
-- Schritt | Beispiel
-- Beobachtung | Ole gießt die Blumen der Nachbarin, obwohl niemand ihn darum bittet.
-- Beleg | „Ole holte die Kanne, ohne dass jemand etwas sagte“ (Z. 4)
-- Deutung | Ole ist hilfsbereit.
+Du **beobachtest**, was die Figur tut: Ole gießt die Blumen der Nachbarin, obwohl niemand ihn darum bittet. Du
+zeigst den **Beleg**, also die Stelle mit Zitat und Zeile: „Ole holte die Kanne, ohne dass jemand etwas sagte“
+(Z. 4). Und du **deutest**, welche Eigenschaft dahintersteckt: Ole ist hilfsbereit.
 
 - Aufgabe `figur-beleg` (unten)
 
@@ -64,7 +62,7 @@ Ein Beispiel aus einer erfundenen Geschichte über Ole:
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ole ist gründlich. – Er zählt ein zweites Mal. Das stützt „gründlich“.
   - ✗ Ole ist geizig. – Dass er zählt, sagt nicht, dass er nichts abgeben will.
-  - ✗ Ole ist kurzsichtig. – Kurzsichtig ist keine Charaktereigenschaft, und das Nachzählen belegt es nicht.
+  - ✗ Ole ist misstrauisch. – Nirgends steht, dass er jemandem nicht glaubt. Er prüft nur seine eigene Zählung.
 - Lösung: Ole ist gründlich.
 - Erklärung: Die Eigenschaft muss zu dem passen, was die Stelle zeigt, hier das Nachzählen.
 - Link: [../?via=tutor#figur-beleg](../?via=tutor#figur-beleg)

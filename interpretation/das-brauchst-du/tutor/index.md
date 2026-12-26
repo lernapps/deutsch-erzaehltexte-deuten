@@ -45,14 +45,13 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Wiederholung zum Basissatz und zum Zitieren.
 
-Kannst du das schon? Ich kann einen **Basissatz** mit Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und
-Thema eines Textes formulieren. Ich kann Textstellen wörtlich **zitieren** und mit Anführungszeichen und
-Zeilenangabe richtig in meinen Text einbauen.
+Du hast eine Meinung zu einer Geschichte und Stellen dafür. Wer das lesen soll, war vielleicht nicht dabei, als
+du nachgedacht hast. Deshalb muss dein Text zuerst sagen, **worum** es geht, und jede Stelle so zeigen, dass man
+sie wiederfindet. Beides kennst du schon.
 
-Zwei Muster zur Geschichte „Der Schal“, die du auf der nächsten Seite liest:
-- Was? | Beispiel
-- Basissatz | In der Kurzgeschichte „Der Schal“ (2026) von Ina Holm geht es um das Vermissen.
-- Zitat mit Zeile | Der Erzähler sagt, Jonas habe „den Schal nie mehr abgelegt“ (Z. 9).
+Der **Basissatz** nennt Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema: „In der Kurzgeschichte
+‚Der Schal‘ (2026) von Ina Holm geht es um das Vermissen.“ Ein **Zitat** steht wortgetreu in Anführungszeichen
+mit der Zeile: Der Erzähler sagt, Jonas habe „den Schal nie mehr abgelegt“ (Z. 9).
 
 - Aufgabe `basissatz-vollstaendig` (unten)
 
