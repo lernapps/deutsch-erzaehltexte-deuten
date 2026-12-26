@@ -6,34 +6,14 @@ scope: |
   Kontext stützt eine Deutung, wenn er zu einer Textstelle passt und erklärt, warum die Stelle so wirkt. Er ist
   unpassend, wenn er zwar stimmt, aber mit der Deutung nichts zu tun hat. Der Beleg bleibt im Text.
 blocks:
+  - type: text
+    text: |
+      Du kennst jetzt drei Arten von Kontext. Nicht jede Angabe, die stimmt, hilft dir auch. Fragt dich jemand, warum
+      deine Freundin heute so still ist, hilft „Ihr Hund ist weggelaufen“ mehr als „Sie ist im Mai geboren“, obwohl beides
+      stimmt.
   - type: section
-    id: prinzip
-    title: Passt der Kontext?
-    blocks:
-      - type: text
-        text: |
-          Ich kann beurteilen, was ein Stück Kontext zu einer Deutung beiträgt.
-
-          Eine wahre Angabe ist nicht gleich eine passende Angabe. Frage deshalb dreimal:
-
-          - Zu welcher Textstelle gehört meine Deutung?
-          - Was erklärt die Angabe an dieser Stelle?
-          - Trägt die Deutung auch dann noch, wenn man nur den Text hat?
-      - type: table
-        caption: Ein Beispiel zur Deutung „Jürgen übernimmt eine Aufgabe, die für ein Kind zu schwer ist.“
-        header: [Angabe, Beitrag]
-        rows:
-          - [
-              "„Der Krieg hat Familien auseinandergerissen.“",
-              "**Passt:** Sie erklärt, warum ein Neunjähriger allein bei seinem toten Bruder wacht.",
-            ]
-          - [
-              "„Borchert schrieb mit 15 Jahren Gedichte.“",
-              "**Passt nicht:** Sie stimmt, sagt aber nichts über Jürgens Wache.",
-            ]
-  - type: section
-    id: uebung
-    title: Übung
+    id: einstieg
+    title: Drei wahre Angaben
     blocks:
       - type: vue-component
         id: ratten-nachlesen
@@ -57,6 +37,23 @@ blocks:
             correct: true
             info: Sie erklärt, warum Menschen damals solche Ruinen kannten. Den Beleg liefert die Textstelle.
         explanation: Ein passender Kontext erklärt genau das, was die Textstelle zeigt.
+  - type: section
+    id: prinzip
+    title: Passt der Kontext?
+    blocks:
+      - type: text
+        text: |
+          Die drei Angaben oben sind alle wahr. Nur eine erklärt, was die Stelle zeigt. Genau darauf kommt es an: Nimm die
+          Textstelle, an der deine Deutung hängt, und frag, was die Angabe **an dieser Stelle** erklärt. Deutest du etwa
+          „Jürgen übernimmt eine Aufgabe, die für ein Kind zu schwer ist“, dann erklärt „Der Krieg hat Familien
+          auseinandergerissen“, warum ein Neunjähriger allein bei seinem toten Bruder wacht. „Borchert schrieb mit 15
+          Jahren Gedichte“ erklärt an der Wache nichts.
+
+          **Merke: Ein passender Kontext erklärt eine Stelle, die Deutung trägt aber der Text.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: passt-oder-nicht
         component: Sortieren
