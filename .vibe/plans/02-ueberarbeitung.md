@@ -180,12 +180,14 @@ Quellen: keine neuen Fakten; die bisherigen Quellen der Seiten bleiben, neue Tex
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Recherche und Plan bestätigt, Vorschau-PR offen. Merge macht der Orchestrator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+0 (Checkpoints beantwortet der Orchestrator: ein Ja zu Bestand und Plan).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Branch `ueberarbeitung` statt `increment/…` (Auftrag).
+- Ein Musterseiten-Halt entfiel („bis Fertig ohne Zwischenstopp“).
+- Ein neuer Fakt: „Parabel“ zur Kleinen Fabel (Wikipedia).

@@ -14,7 +14,7 @@ blocks:
   - type: text
     text: |
       Jetzt kommt alles zusammen. Eure Klasse legt eine Lesemappe an, und dein Text über „Unser Zelt“ soll hinein. Wer
-      die Geschichte gelesen hat, aber anders sieht als du, soll verstehen, wie du darauf kommst.
+      die Geschichte gelesen hat, aber sie anders sieht als du, soll verstehen, wie du darauf kommst.
   - type: section
     id: weg
     title: Vom Plan zum Text
@@ -52,23 +52,6 @@ blocks:
         nojs: |
           Vier Stationen: Ziel und Adressat, Plan (die Deutungstreppe), Schreiben, Überarbeiten. Beim Überarbeiten hilft
           die Checkliste unter der Aufgabe.
-      - type: single-choice
-        id: absatz-ueberarbeiten
-        text: "Vor dem Abgeben prüfst du diesen Absatz: „Die Maus sah Mauern und war froh. Sie sagte, sie sei ‚glücklich‘ (Z. 3) gewesen.“ Was ändert die Überarbeitung?"
-        options:
-          - text: Die Verben kommen ins Präsens, und es fehlt noch die Deutung.
-            correct: true
-            info: "„sah“ und „war“ stehen in der Vergangenheit, und kein Satz sagt, was das bedeutet."
-          - text: Nur das Zitat fällt weg, weil man Belege nur im Schluss nennt.
-            correct: false
-            info: Belege gehören in den Hauptteil, zu jeder Deutung.
-          - text: Es ist nichts zu ändern, weil der Absatz mit dem Text übereinstimmt.
-            correct: false
-            info: Er erzählt nur nach und steht in der Vergangenheit.
-          - text: Ein Basissatz muss an den Anfang dieses Absatzes.
-            correct: false
-            info: Der Basissatz steht einmal in der Einleitung, nicht in jedem Absatz.
-        explanation: "Die Checkliste fragt nach Präsens und nach Beobachtung, Zitat und Deutung in jedem Absatz."
   - type: section
     id: text
     title: Der Text
@@ -193,7 +176,24 @@ blocks:
           - ["**Absatz**", "Zu Beginn … Im Text heißt es „…“ (Z. …). Das zeigt, dass …"]
           - ["**Schluss**", "Die Hypothese hält (nicht), weil … Ich finde den Text …, weil …"]
       - type: text
-        text: Tipp für den Start. Schreib zuerst nur einen Absatz und prüf ihn. Dann folgen Einleitung, weitere Absätze und Schluss. Schau auch, wie erzählt wird.
+        text: "Tipp für den Start: Schreib zuerst nur einen Absatz und prüf ihn. Dann folgen Einleitung, weitere Absätze und Schluss. Schau auch, wie erzählt wird."
+      - type: single-choice
+        id: absatz-ueberarbeiten
+        text: "Vor dem Abgeben prüfst du diesen Absatz: „Die Maus sah Mauern und war froh. Sie sagte, sie sei ‚glücklich‘ (Z. 3) gewesen.“ Was ändert die Überarbeitung?"
+        options:
+          - text: Die Verben kommen ins Präsens, und es fehlt noch die Deutung.
+            correct: true
+            info: "„sah“ und „war“ stehen in der Vergangenheit, und kein Satz sagt, was das bedeutet."
+          - text: Nur das Zitat fällt weg, weil man Belege nur im Schluss nennt.
+            correct: false
+            info: Belege gehören in den Hauptteil, zu jeder Deutung.
+          - text: Es ist nichts zu ändern, weil der Absatz mit dem Text übereinstimmt.
+            correct: false
+            info: Er erzählt nur nach und steht in der Vergangenheit.
+          - text: Ein Basissatz muss an den Anfang dieses Absatzes.
+            correct: false
+            info: Der Basissatz steht einmal in der Einleitung, nicht in jedem Absatz.
+        explanation: "Die Checkliste fragt nach Präsens und nach Beobachtung, Zitat und Deutung in jedem Absatz."
       - type: open-task
         id: eigene-interpretation
         task: |
@@ -224,7 +224,9 @@ blocks:
           wieder (Z. 3). Das zeigt, dass ihr der erste Schritt schwerfällt.
 
           **Hauptteil, Absatz 2:** Lena wischt das Foto ab und stellt es „etwas weiter nach vorn“ (Z. 5). Damit holt sie
-          die alte Nähe hervor, und deshalb wagt sie einen zweiten Versuch.
+          die alte Nähe hervor, und deshalb wagt sie einen zweiten Versuch. Der Erzähler sagt nie, was Lena fühlt.
+          Er zeigt nur, was sie tut: „Sie sah lange auf das kleine Wort ‚Senden‘“ (Z. 8). Ihr Zögern muss ich selbst
+          erschließen.
 
           **Schluss:** Die Hypothese hält, denn Lena geht „ohne die Nachricht zu löschen“ (Z. 12). Ela meint, Lena
           schickt sie nie. Das steht so nicht da: Das Handy liegt „mit dem Bildschirm nach oben“ (Z. 11), sie kann jederzeit

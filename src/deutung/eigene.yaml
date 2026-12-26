@@ -12,17 +12,8 @@ blocks:
       Du hast fremde Hypothesen geprüft. Jetzt wirst du selbst gefragt: Jemand behauptet etwas über einen Text, und du
       sagst, was du davon hältst. Dafür reicht „Sehe ich anders“ nicht. Du brauchst eigene Zeilen.
   - type: section
-    id: prinzip
-    title: Jetzt formulierst du selbst
-    blocks:
-      - type: text
-        text: |
-          Es gibt nicht den einen richtigen Sinn. Deshalb zählt nicht, ob deine Deutung wie eine andere klingt, sondern ob
-          der Text sie trägt. Dein Satz muss für die ganze Fabel gelten, nicht nur für eine Zeile. Zu jedem Zitat sagst du
-          mit „weil“, warum es deine Deutung stützt. Und du schaust, ob eine Stelle dagegen spricht.
-  - type: section
-    id: belege
-    title: Belege finden
+    id: einstieg
+    title: Welcher Satz trägt?
     blocks:
       - type: single-choice
         id: ganzer-text
@@ -38,6 +29,19 @@ blocks:
             correct: true
             info: Der Satz verbindet Weite, Mauern und Ende und deutet sie.
         explanation: Eine Hypothese gilt für alle Teile des Textes und sagt, was sie bedeuten.
+  - type: section
+    id: prinzip
+    title: Woran deine Hypothese gemessen wird
+    blocks:
+      - type: text
+        text: |
+          Es gibt nicht den einen richtigen Sinn. Deshalb zählt nicht, ob deine Deutung wie eine andere klingt, sondern ob
+          der Text sie trägt. Dein Satz muss für die ganze Fabel gelten, nicht nur für eine Zeile. Zu jedem Zitat sagst du
+          mit „weil“, warum es deine Deutung stützt. Und du schaust, ob eine Stelle dagegen spricht.
+  - type: section
+    id: belege
+    title: Belege finden
+    blocks:
       - type: text
         text: Jetzt suchst du zu vier Deutungen die Stelle, die sie belegt. Markiere die Wörter. Mit „Neue Aufgabe“ kommt die nächste.
       - type: vue-component
@@ -88,7 +92,7 @@ blocks:
       - type: open-task
         id: eigene-hypothese
         task: |
-          Im Klassenchat schreibt Jonas: „Kafka ist doch einfach: An allem ist die Katze schuld. Ohne sie wäre die Maus
+          Im Klassenchat schreibt Noah: „Kafka ist doch einfach: An allem ist die Katze schuld. Ohne sie wäre die Maus
           gerettet.“ Antworte ihm in vier bis sechs Sätzen. Sag, was an seinem Satz stimmt, was der Text anders zeigt, und
           worum es in der Fabel **deiner** Meinung nach geht. Nenne die Zeilen.
         material:
@@ -110,7 +114,7 @@ blocks:
             source: /deutung/treppe/#prinzip
           - text: "Was der Text anders zeigt: Enge und Falle gibt es schon, bevor die Katze spricht (Z. 5–7). Dass die Maus ohne Katze gerettet wäre, steht nirgends."
             source: /deutung/hypothese/#prinzip
-          - text: "Die Maus ist selbst in die Enge gelaufen: „ich lief weiter“ (Z. 3), die Falle, „in die ich laufe“ (Z. 7)."
+          - text: "Ich zeige an einer Zeile, was die Maus selbst tut (Z. 3 „ich lief weiter“, Z. 7 „in die ich laufe“) oder was ihr geschieht (Z. 5, die Mauern „eilen“)."
             source: /deutung/treppe/#prinzip
           - text: "Meine Hypothese gilt für die ganze Fabel, ich nenne eine Zeile dafür und sage mit „weil“, warum sie passt. Welche Hypothese, ist offen."
             source: /deutung/eigene/#prinzip
@@ -123,6 +127,6 @@ blocks:
           und in Z. 3 über Mauern froh ist.“
 
           **B:** „Die Katze frisst sie, das stimmt (Z. 9). Gerettet wäre die Maus ohne sie aber nicht unbedingt, denn die
-          Falle wartet schon (Z. 7), und gelaufen ist sie selbst dorthin (Z. 3). Ich glaube, die Fabel zeigt eine Welt ohne
+          Falle wartet schon (Z. 7). Ich glaube, die Fabel zeigt eine Welt ohne
           Ausweg, weil die Mauern sich von selbst zusammenschieben (Z. 5) und auch der Rat (Z. 8) nichts mehr nützt.“
         hint: Lies, was in den Zeilen 1 bis 7 schon passiert ist, bevor die Katze zum ersten Mal spricht.

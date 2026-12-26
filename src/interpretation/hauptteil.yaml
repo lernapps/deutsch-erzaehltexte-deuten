@@ -16,6 +16,14 @@ blocks:
     id: einstieg
     title: Vier Sätze zur Maus
     blocks:
+      - type: vue-component
+        id: fabel-nachlesen
+        component: TextNachlesen
+        props:
+          titel: Die „Kleine Fabel“ zum Nachlesen aufklappen
+          text: { file: kleine-fabel }
+          credit: { file: kleine-fabel, as: credit }
+        nojs: { file: kleine-fabel, as: markdown }
       - type: single-choice
         id: nur-nacherzaehlt
         text: Welcher Satz über die „Kleine Fabel“ erzählt nur nach?
@@ -49,7 +57,7 @@ blocks:
           - ["**Beobachtung**", "Die Maus ist froh, als sie Mauern sieht."]
           - [
               "**Beleg**",
-              "Sie berichtet: „[Ich] war glücklich, dass ich endlich rechts und links in der Ferne Mauern sah“ (Z. 3–4).",
+              "Sie sagt, sie sei „glücklich“ gewesen, als sie „rechts und links in der Ferne Mauern sah“ (Z. 3–4).",
             ]
           - ["**Deutung**", "Das zeigt, dass sie Halt sucht und sich die Grenzen selbst wünscht."]
       - type: definition
@@ -113,7 +121,7 @@ blocks:
     title: Zitate einbauen
     blocks:
       - type: text
-        text: Im Absatz oben steckt ein Zitat mitten im Satz. Damit man dir glaubt, muss es genau stimmen und trotzdem in deinen Satz passen.
+        text: Im Absatz oben steht ein Zitat. Damit man dir glaubt, muss es genau stimmen und trotzdem in deinen Satz passen.
       - type: definition
         term: Zitat
         explanation: Eine Stelle im Wortlaut des Textes, in Anführungszeichen und mit Zeilenangabe.
@@ -131,7 +139,7 @@ blocks:
             ]
           - [
               "**Weglassen** zeigst du mit […], den Sinn änderst du nicht",
-              "Die Maus war glücklich, als sie „rechts und links […] Mauern“ sah (Z. 4).",
+              "Die Maus freut sich über „rechts und links […] Mauern“ (Z. 4).",
             ]
           - [
               "**Eigene Änderung** an Wort oder Wortform in [eckigen Klammern]",

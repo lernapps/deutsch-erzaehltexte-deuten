@@ -52,16 +52,12 @@ blocks:
       - type: text
         text: |
           Der Satz „Mit dem Schal hält Jonas an seiner Schwester fest“ ist eine Deutung. Damit ein Gegenüber sie glaubt,
-          braucht es drei Dinge in dieser Reihenfolge. Zuerst die **Einleitung**: Sie sagt, worum es geht, und nennt deine
-          Hypothese. Dann den **Hauptteil**: Aus jeder Kette deiner Treppe wird ein Absatz mit Beobachtung, Zitat und
+          braucht es drei Dinge in dieser Reihenfolge. Zuerst die **Einleitung**: Sie beginnt mit dem Basissatz (Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr, Thema) und nennt deine Hypothese. Dann den **Hauptteil**: Aus jeder Kette deiner Treppe wird ein Absatz mit Beobachtung, Zitat und
           Deutung. Am Ende den **Schluss**: Hält die Hypothese, und was hältst du vom Text? Geschrieben wird im
           **Präsens**, denn die Geschichte steht ja noch so da, während du sie liest: „Die Maus sucht Halt“.
       - type: definition
         term: Interpretation
         explanation: "Ein eigener Text, der sagt, was ein literarischer Text bedeutet, und es mit Belegen zeigt."
-      - type: definition
-        term: Basissatz
-        explanation: "Der erste Satz der Einleitung. Er nennt Autorin oder Autor, Titel, Textsorte, Erscheinungsjahr und Thema, ohne Wertung."
       - type: text
         text: |
           Beim Erscheinungsjahr zählt, wann der Text herauskam: Die „Kleine Fabel“ ist 1920 entstanden und 1931
@@ -97,10 +93,6 @@ blocks:
 
               **Schluss:** Die Hypothese hält, denn die Mauern führen die Maus in die Falle. Ich finde das Ende hart,
               weil es keinen Ausweg lässt.
-      - type: text
-        text: |
-          **Typischer Fehler:** „Die Maus läuft und läuft, dann kommt die Katze und frisst sie.“ Das ist nur
-          **nacherzählt**. Eine Interpretation sagt, was das bedeutet.
   - type: section
     id: uebung
     title: Übung
@@ -145,8 +137,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Eine Interpretation entsteht nicht in einem Zug. Der **Schreibfahrplan** hat vier Stationen: Du klärst Ziel und
-          Adressat, planst (hier mit der Deutungstreppe), schreibst und überarbeitest. Tippe eine Karte an, dann eine Station.
+          Eine Interpretation entsteht nicht in einem Zug. Dafür gibt es den Schreibfahrplan. Dein Plan ist die Deutungstreppe. Tippe eine Karte an, dann eine Station.
       - type: definition
         term: Schreibfahrplan
         explanation: "Vier Stationen beim Schreiben: Ziel und Adressat klären, planen, schreiben, überarbeiten."

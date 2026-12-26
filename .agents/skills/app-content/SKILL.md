@@ -35,7 +35,7 @@ Vorbild: Kapitel „Wandel“ in `lernapps/deutsch-sprache-und-wirkung`. Jede Se
 4. Üben als Begründen und Anwenden. Eine Übung steht früh, lange Textketten vermeiden.
 5. Am Kapitelende eine `open-task`: Lage mit Adressat und gedrucktem Material, die eine voreilige Behauptung prüfen lässt; drei bis vier Checkpunkte mit dem Inhalt (Zeilen), nicht der Form; welche vertretbare Deutung gewählt wird, bleibt offen; Musterlösung erfüllt genau diese Punkte.
 
-Die fünf offenen Aufgaben: Miras zwei Anfänge (`verhalten`), Bens „streichen“ (`zeit`), Jonas „die Katze ist schuld“ (`deutung`), Samis Referatssatz (`kontext`), Elas „Die Freundschaft ist vorbei“ (`interpretation`).
+Die fünf offenen Aufgaben: Leylas zwei Anfänge (`verhalten`), Mats’ „streichen“ (`zeit`), Noahs „die Katze ist schuld“ (`deutung`), Finjas Referatssatz (`kontext`), Elas „Die Freundschaft ist vorbei“ (`interpretation`).
 
 Wiederholungsseiten beginnen ebenfalls mit Lage und Wozu.
 

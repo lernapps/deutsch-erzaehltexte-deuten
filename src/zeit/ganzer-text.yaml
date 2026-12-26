@@ -10,8 +10,9 @@ blocks:
   - type: text
     text: |
       Du kennst die drei Tempos und die Sprünge. Einzeln sagen sie noch wenig. Spannend wird es, wenn eine ganze
-      Geschichte sie nutzt: Ein Sprung vom Turm dauert zwei Sekunden, den Sommer davor braucht man Wochen. Die
-      Geschichte verteilt den Platz genau umgekehrt. Am Ende kannst du jemandem erklären, warum.
+      Geschichte sie nutzt: Ein Sprung vom Turm dauert zwei Sekunden, das Üben davor einen ganzen Sommer. Die
+      Geschichte verteilt den Platz genau umgekehrt. Sagt dir jemand, eine Stelle sei langweilig, weil „nichts passiert“,
+      kannst du danach zeigen, wozu sie da ist.
   - type: section
     id: text
     title: Der Text
@@ -108,7 +109,7 @@ blocks:
       - type: open-task
         id: tempo-wirkung
         task: |
-          Dein Mitschüler Ben hat die Geschichte „Der Sprung“ gelesen und schreibt dir: „Die Stelle in der Luft ist
+          Dein Mitschüler Mats hat die Geschichte „Der Sprung“ gelesen und schreibt dir: „Die Stelle in der Luft ist
           langweilig. Da passiert fünf Sätze lang nichts. Z. 8–12 kann man streichen.“ Antworte ihm in drei bis fünf
           Sätzen: Was würde beim Streichen verloren gehen? Zeig es ihm an den Zeilen, nenne das Tempo beim Namen und
           vergleiche damit, wie die Geschichte den Sommer davor erzählt. Du darfst ihm auch in einem Punkt
@@ -135,7 +136,7 @@ blocks:
           - text: "Ohne Z. 8–12 käme nach „Sie sprang.“ gleich das Wasser (Z. 13). Dann erlebt man nicht mit, wie lang der Augenblick für sie ist."
             source: /zeit/ganzer-text/#vermutung
         solution: |
-          „Ben, außen passiert wirklich nicht viel, sie fällt ja nur. Aber in Lina passiert viel: Sie denkt an Kai, an Mama
+          „Mats, außen passiert wirklich nicht viel, sie fällt ja nur. Aber in Lina passiert viel: Sie denkt an Kai, an Mama
           und an das Eis (Z. 10), und die Mücke scheint stillzustehen (Z. 11). Das ist Zeitdehnung: Die Geschichte dehnt den Augenblick auf fünf
           Sätze, den ganzen Sommer davor erzählt sie in zwei (Z. 4–5). Streichst du Z. 8–12, folgt auf ‚Sie sprang.‘ sofort
           das Wasser, und du erlebst nicht mit, wie lang dieser Moment für sie ist.“
