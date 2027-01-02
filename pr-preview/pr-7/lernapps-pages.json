@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "verhalten/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/erzaehlform"
+    },
+    {
+      "path": "verhalten/drei-arten/",
+      "title": "Drei Arten zu erzählen",
+      "competencies": [
+        "erzaehlverhalten"
+      ]
+    },
+    {
+      "path": "verhalten/einstellen/",
+      "title": "Stell die Kamera ein",
+      "competencies": [
+        "erzaehlverhalten"
+      ]
+    },
+    {
+      "path": "verhalten/wirkung/",
+      "title": "Was das Verhalten bewirkt",
+      "competencies": [
+        "erzaehlverhalten"
+      ]
+    },
+    {
+      "path": "zeit/zeit-und-text/",
+      "title": "Zeit und Text",
+      "competencies": [
+        "erzaehlzeit-und-erzaehlte-zeit"
+      ]
+    },
+    {
+      "path": "zeit/tempo/",
+      "title": "Raffen, decken, dehnen",
+      "competencies": [
+        "erzaehlzeit-und-erzaehlte-zeit"
+      ]
+    },
+    {
+      "path": "zeit/rueckblende/",
+      "title": "Rückblende und Vorausdeutung",
+      "competencies": [
+        "erzaehlzeit-und-erzaehlte-zeit"
+      ]
+    },
+    {
+      "path": "zeit/ganzer-text/",
+      "title": "Ein ganzer Text",
+      "competencies": [
+        "erzaehlzeit-und-erzaehlte-zeit"
+      ]
+    },
+    {
+      "path": "deutung/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/figur-charakterisieren"
+    },
+    {
+      "path": "deutung/treppe/",
+      "title": "Die Deutungstreppe",
+      "competencies": [
+        "deutungshypothese"
+      ]
+    },
+    {
+      "path": "deutung/hypothese/",
+      "title": "Hypothese prüfen",
+      "competencies": [
+        "deutungshypothese"
+      ]
+    },
+    {
+      "path": "deutung/eigene/",
+      "title": "Deine eigene Hypothese",
+      "competencies": [
+        "deutungshypothese"
+      ]
+    },
+    {
+      "path": "kontext/aussen/",
+      "title": "Wissen von außen",
+      "competencies": [
+        "text-und-kontext"
+      ]
+    },
+    {
+      "path": "kontext/stuetzen/",
+      "title": "Was trägt der Kontext bei?",
+      "competencies": [
+        "text-und-kontext"
+      ]
+    },
+    {
+      "path": "kontext/text-zuerst/",
+      "title": "Zuerst der Text",
+      "competencies": [
+        "text-und-kontext"
+      ]
+    },
+    {
+      "path": "interpretation/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/basissatz",
+        "deutsch/zitieren"
+      ]
+    },
+    {
+      "path": "interpretation/aufbau/",
+      "title": "So ist eine Interpretation gebaut",
+      "competencies": [
+        "interpretation-schreiben"
+      ]
+    },
+    {
+      "path": "interpretation/hauptteil/",
+      "title": "Der Hauptteil",
+      "competencies": [
+        "interpretation-schreiben"
+      ]
+    },
+    {
+      "path": "interpretation/schreiben/",
+      "title": "Deine Interpretation",
+      "competencies": [
+        "interpretation-schreiben"
+      ]
+    }
+  ]
+}
